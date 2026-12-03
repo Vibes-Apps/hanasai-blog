@@ -121,7 +121,7 @@ What the Hanas website states, as read on 17 November 2026:
 - It reads details back before it sends a request. If the owner keeps approval with staff, nothing is confirmed to a guest until staff say yes; the owner can also set Hanas to confirm automatically.
 - If it cannot answer, it offers to pass the question on and creates a callback request for staff.
 - "Quality differs by language and we do not guarantee any language", and "a name, a number or an accent can still be misheard".
-- Transcripts are stored in Ireland and deleted after 30 days by default. The speech provider, ElevenLabs, processes calls in the US.
+- Transcripts are stored in Ireland and deleted after 30 days by default. The speech provider processes calls in the US.
 
 ![Tiles summarising what the Hanas website states: AI disclosure, read-back, staff approval, callback request, 30-day transcript deletion](/blog/images/foreign-language-callers-small-hotel-hanas-language-limits.png)
 

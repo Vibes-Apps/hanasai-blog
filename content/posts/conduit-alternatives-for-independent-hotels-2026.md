@@ -116,7 +116,7 @@ Currencies are as each vendor shows them. The D3x figure assumes 20 rooms (€5 
 | Payment on calls | Not stated | Not stated |
 | PMS | Opera, Mews, Cloudbeds, Apaleo and others named | None yet; Mews, Cloudbeds, Little Hotelier, Guestline and eviivo on the roadmap |
 | Languages | Long list in docs for voice | Seven in the demo; no language guaranteed |
-| Security statements | SOC 2 Type II stated | Transcripts stored in Ireland, 30-day deletion by default; ElevenLabs processes calls in the US; no certification stated |
+| Security statements | SOC 2 Type II stated | Transcripts stored in Ireland, 30-day deletion by default; speech provider processes calls in the US; no certification stated |
 | Track record | Customer quotes on its site | Early access; no customer reviews or case studies yet |
 
 **Where Conduit is the stronger choice.** If you want the AI to read live reservation data, answer by text and WhatsApp as well as phone today (Hanas is rolling out those channels in early access), or hand work to housekeeping and maintenance, Conduit does far more than Hanas. It also states SOC 2 Type II. Hanas has no PMS integration yet, so your staff enter bookings themselves.

@@ -167,7 +167,7 @@ Do not rely on an AI. Guests should know to call 999 and then your direct number
 
 ### Is it safe for guests' data?
 
-Hanas says transcripts and requests are stored in Ireland, that transcripts are deleted after 30 days by default, and that its speech provider, ElevenLabs, processes calls in the US. Read the [privacy notice](https://gethanas.com/privacy) and decide for yourself. This is not legal advice.
+Hanas says transcripts and requests are stored in Ireland, that transcripts are deleted after 30 days by default, and that its speech provider processes calls in the US. Read the [privacy notice](https://gethanas.com/privacy) and decide for yourself. This is not legal advice.
 
 ## About this article
 
