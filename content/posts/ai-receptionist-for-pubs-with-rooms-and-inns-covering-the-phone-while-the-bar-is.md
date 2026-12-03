@@ -92,7 +92,7 @@ _Five steps before you go live_
 4. **Write the late-arrival and key rules** into the profile word for word.
 5. **Name who approves requests,** with a cover and a response target.
 6. **Keep a manual route for food and events,** such as a booking form on your website.
-7. **Check the data and legal side.** Hanas states that it says it is an AI and that calls are recorded. Transcripts and requests are stored in Ireland, deleted after 30 days by default, and its speech provider, ElevenLabs, processes calls in the US. Our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) is general information, not legal advice.
+7. **Check the data and legal side.** Hanas states that it says it is an AI and that calls are recorded. Transcripts and requests are stored in Ireland, deleted after 30 days by default, and its speech provider processes calls in the US. Our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) is general information, not legal advice.
 8. **Run the trial on your own number.** Hanas states a 14-day or 60-minute trial, whichever comes first, on your own phone number. Test a table call and an event call.
 
 ## Cost

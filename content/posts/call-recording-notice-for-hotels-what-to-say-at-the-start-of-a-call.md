@@ -65,7 +65,7 @@ A spoken sentence cannot carry everything. Put the rest in a privacy notice on y
 - Where recordings and transcripts are stored.
 - How long you keep them, and how a caller can ask about their data.
 
-Hanas publishes some of this for its own service. According to its site (read 21 November 2026), call transcripts and booking requests are stored in Ireland, its speech provider ElevenLabs processes calls in the US, and transcripts are deleted after 30 days by default, with a shorter period available on request. That is what the vendor states, and it describes the current set-up; check the live page before relying on it.
+Hanas publishes some of this for its own service. According to its site (read 21 November 2026), call transcripts and booking requests are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default, with a shorter period available on request. That is what the vendor states, and it describes the current set-up; check the live page before relying on it.
 
 ## If an AI answers the call
 

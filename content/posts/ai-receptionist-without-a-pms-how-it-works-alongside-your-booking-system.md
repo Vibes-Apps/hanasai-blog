@@ -145,7 +145,7 @@ None yet. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the road
 
 ### Is my guests' data safe if the AI is not connected to my PMS?
 
-A request-based set-up passes less data between systems, but the AI still handles call content. Hanas stores transcripts in Ireland, and its speech provider, ElevenLabs, processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
+A request-based set-up passes less data between systems, but the AI still handles call content. Hanas stores transcripts in Ireland, and its speech provider processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
 
 ## About this article
 

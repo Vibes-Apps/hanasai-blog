@@ -63,7 +63,7 @@ An AI voice agent is software that answers a phone call and holds a conversation
 
 - **A caller needs judgement or empathy.** Complaints, weddings and group bookings suit a person.
 - **You need the booking written into your PMS on the call.** Hanas can confirm a booking itself if the owner sets it to, but it does not yet connect to a PMS, so staff enter bookings themselves. Other vendors do offer PMS-connected booking, which we cover in our [comparison of seven AI receptionists](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
-- **Data location matters to you.** Hanas stores transcripts in Ireland and deletes them after 30 days by default, but its speech provider, ElevenLabs, processes calls in the US. It is also an early-access product with no published customer case studies yet.
+- **Data location matters to you.** Hanas stores transcripts in Ireland and deletes them after 30 days by default, but its speech provider processes calls in the US. It is also an early-access product with no published customer case studies yet.
 
 ## The human answering service: who it suits
 
