@@ -148,4 +148,4 @@ All pages were read on 15 November 2026.
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every regulatory claim links to a primary source, we label our own interpretations, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@vibesapps.co](mailto:support@vibesapps.co). More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every regulatory claim links to a primary source, we label our own interpretations, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).

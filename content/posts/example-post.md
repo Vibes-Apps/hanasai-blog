@@ -72,7 +72,7 @@ draft: true
 - A link to another page on our site: [how hanas.ai works](/#how).
 - For prices, link to the [pricing section](/#pricing) instead of writing figures in the post.
 - An external source, with the date you read it: [the ICO website](https://ico.org.uk/) (accessed 15 November 2026).
-- An email link: [support@vibesapps.co](mailto:support@vibesapps.co).
+- An email link: [support@gethanas.com](mailto:support@gethanas.com).
 
 Facts and claims about other companies always need a source and a date, as on our comparison pages.
 

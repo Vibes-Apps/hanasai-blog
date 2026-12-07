@@ -127,4 +127,4 @@ HOTREC table references: the weighted channel shares are in the "Market shares o
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every figure links to its source, we label estimates and examples, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@vibesapps.co](mailto:support@vibesapps.co). More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every figure links to its source, we label estimates and examples, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).

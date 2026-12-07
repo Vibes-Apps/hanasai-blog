@@ -152,4 +152,4 @@ All pages were read on 17 November 2026, except the ICO's automated decision-mak
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every legal or regulatory point links to a primary source, we label our own interpretations, vendor claims are attributed and dated, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We correct errors promptly. To report an error, email [support@vibesapps.co](mailto:support@vibesapps.co). More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every legal or regulatory point links to a primary source, we label our own interpretations, vendor claims are attributed and dated, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We correct errors promptly. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).

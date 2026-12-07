@@ -142,7 +142,7 @@ Not entirely. It answers calls and takes details. It does not handle in-person g
 
 ### How often is this list updated?
 
-We plan to re-check prices and features at least every 90 days and update the date at the top. If a vendor's price or feature has changed, email [support@vibesapps.co](mailto:support@vibesapps.co) and we will correct it.
+We plan to re-check prices and features at least every 90 days and update the date at the top. If a vendor's price or feature has changed, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
 
 ## Related reads
 
