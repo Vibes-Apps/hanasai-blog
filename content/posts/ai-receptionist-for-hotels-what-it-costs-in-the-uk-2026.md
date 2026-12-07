@@ -136,7 +136,7 @@ On published prices, usually yes for call cover alone. Our estimate for one over
 
 ### How often is this article updated?
 
-We plan to re-check prices at least every 90 days, and whenever our own pricing changes. If a price here is out of date, email [support@vibesapps.co](mailto:support@vibesapps.co) and we will correct it.
+We plan to re-check prices at least every 90 days, and whenever our own pricing changes. If a price here is out of date, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
 
 ## Related reads
 
@@ -147,7 +147,7 @@ We plan to re-check prices at least every 90 days, and whenever our own pricing 
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every price links to the vendor's own page and carries the date we read it, we label estimates and examples, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. Prices are the vendors' own published figures, read on 15 November 2026. To report an error, email [support@vibesapps.co](mailto:support@vibesapps.co). More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every price links to the vendor's own page and carries the date we read it, we label estimates and examples, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. Prices are the vendors' own published figures, read on 15 November 2026. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 
