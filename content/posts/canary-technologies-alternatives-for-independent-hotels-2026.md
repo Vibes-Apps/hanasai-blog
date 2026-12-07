@@ -130,7 +130,7 @@ None of the Canary pages we read state a location. Among the others, only HiJiff
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

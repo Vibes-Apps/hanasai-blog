@@ -149,7 +149,7 @@ Count them for a few weeks, as we explain in [How many calls does a small hotel 
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. To report an error, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it. More: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. To report an error, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it. More: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

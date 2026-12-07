@@ -130,7 +130,7 @@ Listen to or read a few calls each week at first, then quarterly, or whenever op
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, say where Hanas is limited, attribute vendor claims to the vendor's own page with a date, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, say where Hanas is limited, attribute vendor claims to the vendor's own page with a date, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

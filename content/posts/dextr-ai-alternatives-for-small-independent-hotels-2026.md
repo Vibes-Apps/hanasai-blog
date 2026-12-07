@@ -138,7 +138,7 @@ Among these, only HiJiffy (Ireland) and Hanas (transcripts in Ireland, speech pr
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Every vendor claim is attributed to the vendor's own page and dated 17 November 2026, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Every vendor claim is attributed to the vendor's own page and dated 17 November 2026, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We plan to re-check prices at least every 90 days. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 
