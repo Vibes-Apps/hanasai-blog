@@ -129,7 +129,7 @@ Check your phone provider's call log for unanswered calls around check-in time, 
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

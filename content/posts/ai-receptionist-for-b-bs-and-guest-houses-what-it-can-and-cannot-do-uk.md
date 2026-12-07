@@ -171,7 +171,7 @@ Hanas says transcripts and requests are stored in Ireland, that transcripts are 
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: we attribute vendor claims to the vendor's own page and date them, we say where Hanas is the weaker choice, and we disclose that we make Hanas. The checklist is our suggestion, not a tested result, and we quote no B&B call-volume statistics because we have no reliable source for one. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: we attribute vendor claims to the vendor's own page and date them, we say where Hanas is the weaker choice, and we disclose that we make Hanas. The checklist is our suggestion, not a tested result, and we quote no B&B call-volume statistics because we have no reliable source for one. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

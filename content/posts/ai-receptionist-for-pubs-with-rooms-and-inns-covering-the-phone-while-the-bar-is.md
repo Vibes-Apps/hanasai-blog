@@ -161,7 +161,7 @@ Hanas says it tells callers it is an AI and that the call is recorded. The legal
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We have not tested Hanas in a pub, and the set-up checklist and late-arrival options are our suggestions, not tested results. We cite no industry statistics in this article. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every vendor claim is attributed to the vendor's own page and dated, we say "not stated" where a page did not answer, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We have not tested Hanas in a pub, and the set-up checklist and late-arrival options are our suggestions, not tested results. We cite no industry statistics in this article. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

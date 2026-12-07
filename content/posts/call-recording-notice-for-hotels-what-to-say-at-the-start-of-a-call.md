@@ -121,7 +121,7 @@ Do hotels record phone calls? Some do, and some do not. We do not have figures o
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We cite primary sources with the date we read them, say where we extend them, attribute vendor claims to the vendor's own page and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We cite primary sources with the date we read them, say where we extend them, attribute vendor claims to the vendor's own page and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

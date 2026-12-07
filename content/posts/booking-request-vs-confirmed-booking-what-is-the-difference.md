@@ -108,7 +108,7 @@ Only if the hotel says so. A clear sentence on the call, such as "we are not hol
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We describe categories in general terms, attribute vendor claims to the vendor's own page with a date, say where Hanas is limited, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We describe categories in general terms, attribute vendor claims to the vendor's own page with a date, say where Hanas is limited, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

@@ -112,7 +112,7 @@ This guide covers the UK GDPR. Other countries have their own rules, which we ha
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

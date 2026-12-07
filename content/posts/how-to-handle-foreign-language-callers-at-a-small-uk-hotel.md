@@ -163,7 +163,7 @@ Not stated on its website. It describes sending booking requests and callback re
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: statistics come from primary sources read on 17 November 2026, vendor claims are attributed to the vendor's own page, we say "not stated" where a page did not answer, and we disclose that we make Hanas. This is general information, not legal advice. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about). Data handling is described in the [Hanas privacy page](https://gethanas.com/privacy).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: statistics come from primary sources read on 17 November 2026, vendor claims are attributed to the vendor's own page, we say "not stated" where a page did not answer, and we disclose that we make Hanas. This is general information, not legal advice. We correct errors promptly. More about us: [About Hanas](https://gethanas.com/about). Data handling is described in the [Hanas privacy page](https://gethanas.com/privacy).
 
 ## Sources
 

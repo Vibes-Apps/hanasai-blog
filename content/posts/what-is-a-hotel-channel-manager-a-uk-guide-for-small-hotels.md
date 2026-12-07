@@ -118,4 +118,4 @@ It depends on the vendor, the number of rooms and channels, and whether it is bu
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any channel manager for this guide. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any channel manager for this guide. More about us: [About Hanas](https://gethanas.com/about).

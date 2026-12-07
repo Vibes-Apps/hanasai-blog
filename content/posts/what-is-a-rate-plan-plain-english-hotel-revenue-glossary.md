@@ -110,4 +110,4 @@ Usually in your PMS or booking engine, and sometimes in a channel manager. Check
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any rate management product for this guide. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any rate management product for this guide. More about us: [About Hanas](https://gethanas.com/about).

@@ -122,7 +122,7 @@ Only if the system can really continue in those languages. See our guide to [for
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, attribute vendor claims to the vendor's own page with a date, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, attribute vendor claims to the vendor's own page with a date, and disclose that we make Hanas. More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 

@@ -151,4 +151,4 @@ Our own workings: [What an AI receptionist costs in the UK](https://gethanas.com
 
 ## About this article
 
-Written and checked by the Hanas team at Vibesapps, the company behind Hanas. Editorial standards: vendor claims come from the vendor's own page and carry the date we read it, we label estimates, we say where Hanas is the weaker choice and we disclose that we make Hanas. We correct errors promptly. Prices were checked on 17 November 2026 and may change. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: vendor claims come from the vendor's own page and carry the date we read it, we label estimates, we say where Hanas is the weaker choice and we disclose that we make Hanas. We correct errors promptly. Prices were checked on 17 November 2026 and may change. More about us: [About Hanas](https://gethanas.com/about).
