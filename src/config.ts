@@ -20,7 +20,7 @@ export const FEED_TITLE = `${BRAND} blog`;
 // Yönetim ekranındaki varsayılan da buradan gelir (cms/config.ts); CMS bir sonraki deploy'unda güncellenir.
 export const DEFAULT_AUTHOR = `The ${BRAND} team`;
 // Yazı sonundaki kutu landing'deki erken erişim formuna gider (aynı alan adı).
-export const CTA_URL = "/#early-access";
+export const CTA_URL = "/#start";
 export const WORDS_PER_MINUTE = 200;
 
 // Gövdedeki görseller yalnızca bu kökenden ya da göreli yoldan olabilir (CSP img-src 'self').
