@@ -65,7 +65,7 @@ describe("derleme çıktısı", () => {
     expect(html).toContain('<meta name="twitter:card" content="summary">');
     expect(html).toContain('Updated <time datetime="2026-11-12">12 November 2026</time>');
     expect(html).toContain("By The Hanas team");
-    expect(html).toContain('<a class="btn btn--primary" href="/#early-access">Get early access</a>');
+    expect(html).toContain('<a class="btn btn--primary" href="/#start">Start free trial</a>');
     const related = html.slice(html.indexOf('id="related-h"'));
     expect(related.indexOf("/blog/late-arrivals")).toBeGreaterThan(-1);
     expect(related.indexOf("/blog/breakfast")).toBeGreaterThan(-1);

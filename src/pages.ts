@@ -228,7 +228,7 @@ ${p.html}</div>
 <aside class="post-cta" aria-labelledby="cta-h">
 <h2 id="cta-h">Set up your receptionist</h2>
 <p>Tell us your website. We set up a receptionist you can try from your browser, and nothing goes to guests until you ask us to switch it on. No card and no sales call needed.</p>
-<div class="doc-actions"><a class="btn btn--primary" href="${CTA_URL}">Get early access</a></div>
+<div class="doc-actions"><a class="btn btn--primary" href="${CTA_URL}">Start free trial</a></div>
 </aside>
 ${rel}`,
   );
