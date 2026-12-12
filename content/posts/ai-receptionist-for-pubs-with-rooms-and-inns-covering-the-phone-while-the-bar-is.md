@@ -107,7 +107,7 @@ Prices below come from gethanas.com, re-checked on 13 December 2026. They exclud
 
 Hanas states that minutes count only calls answered on your phone number, and that you are emailed at 80% and 100% usage. Table and event calls also use minutes if the AI answers them. For other vendors' prices see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
-![Table card listing the three Hanas plans: Starter £49 with 150 minutes, Pro £99 with 400 minutes and Premium £199 with 1,000 minutes, early-access prices excluding VAT](/blog/images/ai-receptionist-pub-with-rooms-inn-uk-hanas-plan-prices-chart.png)
+![Table card listing the three Hanas plans: Starter £49 with 150 minutes, Pro £99 with 400 minutes and Premium £199 with 1,000 minutes, prices excluding VAT](/blog/images/ai-receptionist-pub-with-rooms-inn-uk-hanas-plan-prices-chart.png)
 
 _Hanas plans, per month excluding VAT, 13 December 2026_
 
@@ -124,6 +124,19 @@ _Hanas plans, per month excluding VAT, 13 December 2026_
 
 If the website does not say, ask by email and keep the reply.
 
+## How to choose
+
+Look at what your phone actually carries before you look at any product.
+
+| Most of your calls are about | Fit | What to do |
+| --- | --- | --- |
+| Rooms: rates, dogs, parking, check-in | Good fit | Run a trial on your own number |
+| Table bookings | Weak fit | Keep a website form or a restaurant booking tool; test what the AI does with a table call |
+| Events and functions | Needs a person | Have the AI take a name, number and note for a manager |
+| Late arrivals and keys | Process first | Set up a key safe or a named person, then write the rule into the profile |
+
+Work out the mix by [measuring your own calls](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs), and list what must be covered after the bar closes with [our out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels). If you are new to the idea, [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) is a plain-English start.
+
 ## Who it suits, and who it does not
 
 An AI receptionist is more likely to suit you if:
@@ -139,25 +152,57 @@ It is more likely to be the wrong choice if:
 - you take events and functions through the phone and want instant answers on availability and price;
 - you need a PMS, till or booking-platform connection now.
 
-Hanas is in early access, so there are no customer reviews or case studies, and we will not suggest otherwise. For a comparison across vendors, see [seven AI receptionists for small UK hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). Hanas also has a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+Hanas is a new product, so there are no customer reviews or case studies, and we will not suggest otherwise. For a comparison across vendors, see [seven AI receptionists for small UK hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). Hanas also has a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+
+## Do this week
+
+1. Log your calls for seven days in three columns: rooms, food and events.
+2. Write the late-arrival and key rules in plain words: latest check-in, key safe or named person.
+3. Write the room facts and the rates you will quote, following [the one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+4. Start the free trial on your own number and test four calls: a room question, a table call, an event enquiry and a late arrival.
+5. Decide who approves room requests and how fast, after reading [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+6. Add a line about the AI assistant to your website and confirmations ([call recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)), and review transcripts within the 30-day window.
+
+## What this will not do (the risk nobody mentions)
+
+- It will not take table bookings reliably. Hanas's site does not list them, and we have not verified it, so keep a manual route for food.
+- It will not hand over a key or open a door. A guest at 11.30pm needs a process that works without the phone.
+- It cannot be trusted with allergen questions. Send those to staff. It only knows what you wrote, and a wrong answer carries real risk.
+- It cannot see availability, because Hanas has no booking-system connection today. A room request can be for a night already taken, so keep approval with staff until you have reviewed several weeks of calls. For a similar owner-run property, see [AI receptionists for B&Bs](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk).
+- Table and event calls use minutes too, so a busy food service can push the bill up.
 
 ## Frequently asked questions
 
 ### Can an AI receptionist take table bookings for a pub?
 
-Hanas's site does not list table bookings as a feature. Whether a call about a table is handled depends on the profile you write, and you should test it in the trial. If table bookings are your main need, a tool built for restaurant bookings may suit you better.
+Hanas's site does not list table bookings as a feature. Whether a call about a table is handled depends on the profile you write, so test it in the trial. If table bookings are your main need, a tool built for restaurant bookings may suit you better. Keep a booking form on your website as a manual route.
 
 ### Will the AI confirm a room booking while we are busy?
 
-That is your setting. If you keep approval with staff, nothing is confirmed to the guest until they approve it; you can instead set Hanas to confirm automatically.
+That is your setting. If you keep approval with staff, nothing is confirmed to the guest until they approve it. You can instead set Hanas to confirm automatically within the rules you give it. Because Hanas cannot see a calendar or PMS today, keeping approval on at first is the cautious choice.
 
 ### What about guests who arrive after the bar closes?
 
-The AI can state your policy but cannot hand over a key. You need a key safe, a named person or a latest check-in time.
+The AI can state your policy and pass an expected arrival time to staff, but it cannot hand over a key. You need a key safe, a named person on call or a fixed latest check-in time, written into the profile. Our [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) lists the questions to settle.
 
 ### Is it allowed to record calls?
 
-Hanas says it tells callers it is an AI and that the call is recorded. The legal position depends on your use, so read our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) and the Hanas [privacy notice](https://gethanas.com/privacy).
+Hanas says it tells callers it is an AI and that the call is recorded. The legal position depends on how you use recordings, so read our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) and the Hanas [privacy notice](https://gethanas.com/privacy). The ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is the official starting point. This is not legal advice.
+
+### What does it cost for a pub with rooms?
+
+Hanas lists Starter at £49 a month (150 minutes, then £0.30 a minute), Pro at £99 and Premium at £199, all excluding VAT, with a 14-day free trial of up to 60 minutes. Table and event calls use minutes too if the AI answers them, so test your own mix. See [what it costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+
+### Do I need a PMS?
+
+No. Most pubs with rooms have no PMS, and Hanas does not connect to one today, so staff enter confirmed bookings in their own diary or system. The trade-off is that the AI cannot check live availability. Read [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) for a simple daily routine.
+
+## Related reads
+
+- [AI receptionist for B&Bs and guest houses](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk): the owner-run version of this problem.
+- [Out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels): what to cover after the bar closes.
+- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): the wider market.
+- [How to set up an AI receptionist in one week](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week): a day-by-day plan.
 
 ## About this article
 
@@ -166,5 +211,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 ## Sources
 
 Pages read on 17 November 2026: [Hanas](https://gethanas.com), [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels), [About Hanas](https://gethanas.com/about), [Hanas privacy notice](https://gethanas.com/privacy).
+
+External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
 
 **Last updated: 13 December 2026**
