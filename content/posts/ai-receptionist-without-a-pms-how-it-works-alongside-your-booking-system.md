@@ -4,7 +4,7 @@ description: Does an AI receptionist need to connect to your PMS? How it works w
 cover: /blog/images/ai-receptionist-without-pms-small-hotel-cover.jpg
 coverAlt: Illustration of a smiling woman in a navy blazer beside glass app tiles showing a phone, a calendar and a check mark on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -39,7 +39,7 @@ Without a PMS connection, the AI works from information you give it. The useful 
 
 **Taking messages and covering the hours you cannot answer.** Evenings, early mornings and busy check-in times are when small teams miss calls. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) covers how to measure your own.
 
-What it should not do without live data is promise availability or quote a rate you have not entered. A careful setup has the AI say that staff will confirm, and that is how Hanas behaves: it quotes only the rates the hotel enters and sends the rest to a person.
+What it should not do without live data is promise availability or quote a rate you have not entered. A careful setup has the AI say that staff will confirm, and with approval kept by staff that is how Hanas behaves: it quotes only the rates the hotel enters and sends the rest to a person.
 
 ## The real limits
 
@@ -108,7 +108,20 @@ We would rather say this directly. Hanas is the weaker choice if:
 - your rates change several times a day and you need the AI to quote them live;
 - you need live availability checked against your PMS on the call today.
 
-Hanas is more likely to suit you if you want to decide how much it handles, including having staff approve every request, want a set-up that starts from your website with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is in early access, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+Hanas is more likely to suit you if you want to decide how much it handles, including having staff approve every request, want a set-up that starts from your website with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is a new product, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+
+## How to choose
+
+How much integration matters depends on volume and how fast your rates and availability change.
+
+| If this describes you | Does integration matter? | What to do |
+| --- | --- | --- |
+| A handful of booking requests a day | Low | Manual entry costs minutes; start without integration |
+| Dozens of phone bookings a day | High | Price a PMS-connected product and compare the staff time it saves |
+| Rates change several times a day | High | Do not quote rates from a static profile; keep the AI to requests |
+| One named person checks requests each morning | Low | Use the daily routine above |
+
+If you are unsure what each system does, read [booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference), [what a PMS is](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels), [what a channel manager is](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels) and [what a booking engine is](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels) first.
 
 ## What to ask any vendor about integration
 
@@ -129,23 +142,54 @@ _Four questions before you sign_
 
 If an answer is "not stated" on the website, ask by email and keep the reply. It is useful if something later goes wrong.
 
+## Do this week
+
+1. Count your phone booking requests in a typical week, using [our method for missed calls](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs). That number is your integration threshold.
+2. Write down which system holds true availability: PMS, channel manager or a spreadsheet.
+3. Name the person who checks overnight requests each morning, and a backup.
+4. Ask each shortlisted vendor the questions in the table above, in writing.
+5. Run a 14-day trial with the request-and-approve routine. Hanas offers 14 days or 60 minutes. Log the minutes of double entry per day, and follow [the one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+6. Compare the double-entry minutes with the value of calls you would otherwise miss, and check the price in [our cost guide](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+
+## What this will not do (the risk nobody mentions)
+
+- It will not remove double entry. Every accepted request still goes into your PMS by hand.
+- It will not know live availability. If you set Hanas to confirm automatically without a PMS link, it confirms on the rules you gave it, not on live availability, so keeping staff approval on is the safer choice until a connection exists. See [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+- It will not fix a wrong profile. Out-of-date rates are repeated as confidently as correct ones.
+- It will not stay enough as you grow. PMS connections are on the Hanas roadmap with no dates, so revisit the decision if your phone bookings climb.
+
 ## Frequently asked questions
 
 ### Can a hotel really use an AI receptionist without a PMS connection?
 
-Yes. The AI works from a profile you review and sends requests to staff, who complete the booking in the PMS. The limits are double entry, possibly outdated answers and no live rates.
+Yes. The AI works from a profile you review and sends requests to staff, who complete the booking in the PMS. The limits are double entry, answers that may be out of date and no live rates. For a handful of requests a day that is a few minutes of work; for a busy property it adds up.
 
 ### Will the AI double-book a room if it cannot see availability?
 
-Not if it only takes requests. It does not confirm anything, so staff check availability before they approve. The risk is a slower reply to the guest, not a double booking. An AI that confirms without live data would be a risk, so check how any vendor handles this.
+Not if staff approve each request, because they check availability in the PMS first. The risk then is a slower reply, not a double booking. If you set the AI to confirm automatically without a PMS link, it works from your rules, not live availability, so keeping staff approval on is the safer choice until a connection exists.
 
 ### Which PMS does Hanas support?
 
-None yet. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates.
+None yet. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates. Until then, staff enter confirmed bookings in the PMS themselves. If you need bookings written into your PMS today, Hanas is the weaker choice, and our [seven-product comparison](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) lists vendors that say they connect.
 
 ### Is my guests' data safe if the AI is not connected to my PMS?
 
-A request-based set-up passes less data between systems, but the AI still handles call content. Hanas stores transcripts in Ireland, and its speech provider processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
+A request-based set-up passes less data between systems, but the AI still handles call content. Hanas stores transcripts in Ireland, and its speech provider processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and our [legal article](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel); the ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is the official starting point.
+
+### What does PMS integration cost?
+
+It varies and is often not published. Some vendors place PMS integration in a higher tier or quote it separately, and your PMS provider may charge for API access. Ask for a one-off and a monthly figure in writing. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows where published prices include integration and where they leave it out.
+
+### How long does set-up take without a PMS?
+
+Hanas drafts a profile from your website and your team reviews it before anything goes live, and the free trial lasts 14 days or 60 minutes. Plan about a week to review the profile, run test calls and agree who approves requests. Our [one-week plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows the order.
+
+## Related reads
+
+- [Booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference): what each system does.
+- [What is a PMS?](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels): a guide for small hotels.
+- [Booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference): what the guest is promised.
+- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): vendors that say they connect.
 
 ## About this article
 
@@ -155,4 +199,8 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 
 Pages read on 17 November 2026: [Hanas](https://gethanas.com/), [D3x AI hotel receptionist](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Dextr AI](https://dextr.ai), [Canary AI voice for hotels](https://www.canarytechnologies.com/products/ai-voice-hotels), [Cloudbeds channel manager](https://www.cloudbeds.com/channel-manager/).
 
+Re-checked on 13 December 2026: the [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist) (answers checked against live PMS data, with Mews, Oracle Opera, Cloudbeds and Apaleo named); the [Dextr AI](https://dextr.ai) and [Canary AI voice](https://www.canarytechnologies.com/products/ai-voice-hotels) pages (both load; neither states read or write access in the text we read); the [Cloudbeds channel manager page](https://www.cloudbeds.com/channel-manager/); the [Hanas pricing page](https://gethanas.com/pricing); and the [ICO guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/).
+
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+**Last updated: 13 December 2026**
