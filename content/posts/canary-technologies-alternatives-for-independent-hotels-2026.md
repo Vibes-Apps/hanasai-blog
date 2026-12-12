@@ -35,7 +35,7 @@ These are reasons, not faults. They depend on your hotel.
 - **Breadth.** If you only need calls answered, a platform with dozens of modules may be more than you need.
 - **Details not stated.** The AI Voice page does not say how many languages it speaks, where call data is stored, which PMSs are supported by name for voice, or whether a card payment is taken during a call.
 
-![Icons for the five questions to ask any AI receptionist vendor: PMS, price, setup, data location and staff handoff](/blog/images/canary-technologies-alternatives-independent-hotels-canary-alternatives-questions.png)
+![Icons for the five questions to ask any AI receptionist vendor: PMS, price, setup, data location and staff handoff](/blog/images/canary-questions.png)
 
 _The five questions that separate these products_
 
@@ -74,7 +74,7 @@ The price is on the page: £49 a month with 150 minutes, then £0.30 a minute (e
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Canary, Dextr AI, D3x or Akia are better matches on their own claims. It has no check-in or guest-guide modules, and its messaging channels are rolling out in early access. Hanas is in early access with no customer reviews or case studies yet. See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
-![Table card showing the published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel, while Canary, Dextr AI and Akia publish no price](/blog/images/canary-technologies-alternatives-independent-hotels-canary-alternatives-300-minutes.png)
+![Table card showing the published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel, while Canary, Dextr AI and Akia publish no price](/blog/images/canary-300min.png)
 
 _300 call minutes a month on published prices (different currencies, not converted)_
 
