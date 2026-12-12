@@ -4,7 +4,7 @@ description: Should an AI receptionist confirm bookings on the call, or send a r
 cover: /blog/images/should-ai-confirm-hotel-bookings-staff-approval-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a check mark and a shield.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -118,23 +118,49 @@ Our reading, as a vendor with a stake in the answer:
 
 _Four trade-offs to weigh_
 
+Four nearby questions come up once you have chosen a model. How should the call open? See the [phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai). Do you need a recording notice? See the [call recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call). What does a PMS do for confirmation? See [what a PMS is](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels). How does this differ from a menu or chatbot? See [AI voice agent vs IVR vs chatbot](https://gethanas.com/blog/ai-voice-agent-vs-ivr-vs-chatbot-for-hotels-what-is-the-difference).
+
+## Do this week
+
+1. Write down how fast your team can realistically answer a booking request, by time of day.
+2. Check whether your availability and rates live in one place the AI can read reliably; if not, staff approval is the safer start. [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how that works.
+3. List the requests you would never want confirmed automatically, such as groups, dogs, accessibility needs and discounts.
+4. Decide your out-of-hours rule; the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) walks through it.
+5. Run a 14-day trial with approval on, count how many requests staff answer within your target, then decide whether automatic confirmation is worth switching on.
+6. Check your confirmation email wording against [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+
+## What this will not do (the risk nobody mentions)
+
+- Choosing a model does not make your availability accurate. A confirmed booking built on stale data is still an overbooking, whoever confirms it.
+- Staff approval is not a legal shield. We found no UK rule that requires it, and a rubber-stamp approval protects no one.
+- Automatic confirmation does not remove the need to review what was booked. Someone still has to check the list each day.
+- We have no published data on error rates for either model, so this article cannot tell you which loses fewer bookings in your hotel. Only a trial on your own calls can.
+
 ## Frequently asked questions
 
 ### Does a UK hotel have to use staff approval?
 
-We found no UK rule that requires it. The rules we read concern information, confirmation, payment data and automated decisions, and they apply whichever model you choose. Staff approval is a design choice.
+We found no UK rule that requires it. The rules we read concern information before the guest is bound, confirmation on a durable medium, payment data and automated decisions, and they apply whichever model you choose. Staff approval is a design choice, not a legal requirement as far as we can tell.
 
 ### Is confirm-on-call more likely to cause overbooking?
 
-It can be, if the AI confirms against availability that is stale or not live. If availability comes from a reliable live system, the risk is lower. We have no published data on how often either model produces errors.
+It can be, if the AI confirms against availability that is stale or not live. If availability comes from a reliable live system, the risk is lower. We have no published data on how often either model produces errors, so test with your own rooms and review the first weeks of bookings closely.
 
 ### Will staff approval lose me bookings?
 
-It can, if replies are slow. We have no measured figure, so the best test is your own: how quickly can your team respond to a request, and how many callers would wait?
+It can, if replies are slow. A caller told "we will come back to you" may ring the next hotel. We have no measured figure, so the best test is your own: how quickly can your team respond to a request, and how many callers would wait? A [night-time plan](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) matters most here.
 
 ### Does Hanas confirm bookings or take payment?
 
-That is the owner's setting. Hanas can send each booking to staff for approval, so nothing is confirmed to the guest until a person says yes, or it can confirm automatically. Payment is not part of what this article assumes. Hanas does not connect to a PMS yet, and it is in early access, so check its site for the current position.
+That is the owner's setting. Hanas can send each booking to staff for approval, so nothing is confirmed to the guest until a person says yes, or it can confirm automatically. Payment is not part of what this article assumes. Hanas does not connect to a PMS yet, so check its site for the current position before relying on any feature.
+
+### Do I need to send a written confirmation either way?
+
+The regulations we read (regulation 16) require confirmation of a distance contract on a durable medium, such as an email, in a reasonable time. Who sends it differs by model: the system in one, staff in the other. This is our reading, not legal advice; check with an adviser.
+
+### Can I start with approval and switch to automatic later?
+
+Yes, because the owner sets it. Many hotels start with approval, learn which requests are routine, and only then widen automatic confirmation. The [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows where that decision sits in the process.
 
 ## Sources
 
@@ -142,14 +168,17 @@ That is the owner's setting. Hanas can send each booking to staff for approval, 
 - PCI Security Standards Council, [FAQ 1210](https://www.pcisecuritystandards.org/faqs/1210/).
 - Vendor pages (their own statements, read 17 November 2026): [Hanas](https://gethanas.com/), [D3x AI hotel receptionist](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Dextr](https://dextr.ai).
 
-All pages were read on 17 November 2026, except the ICO's automated decision-making page, which returned an access error.
+All pages were read on 17 November 2026 and the legislation.gov.uk and PCI pages were re-read on 13 December 2026, except the ICO's automated decision-making page, which returned an access error.
 
 ## Related reads
 
 - [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026)
 - [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel)
 - [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs)
+- [Booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference)
 
 ## About this article
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every legal or regulatory point links to a primary source, we label our own interpretations, vendor claims are attributed and dated, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We correct errors promptly. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
+
+**Last updated: 13 December 2026**
