@@ -4,7 +4,7 @@ description: 'Copy-ready call recording notices for UK hotels: when to say them,
 cover: /blog/images/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a phone, microphone-style recording notice, document and shield
 date: 2026-11-21
-updated: 2026-11-27
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -56,6 +56,13 @@ Whatever the wording, keep it short, say it before the caller shares personal de
 
 _Three example opening lines_
 
+| Situation | What the caller hears | What should also exist |
+| --- | --- | --- |
+| Staff answer | One short sentence at the start, such as “Calls are recorded for training and quality.” | A privacy notice on your website, and staff told why |
+| An AI answers | One sentence covering both: it is an AI and the call is recorded | Vendor terms, data location and retention checked |
+| Voicemail | “Your message will be recorded so that we can reply.” | A retention period for messages |
+| Out-of-hours or forwarded line | The same opening line, on every route | A test call to each number you publish |
+
 ## Telling callers more than the opening line
 
 A spoken sentence cannot carry everything. Put the rest in a privacy notice on your website and say where it is, for example in your booking confirmation or at the foot of your contact page. It should cover:
@@ -66,6 +73,8 @@ A spoken sentence cannot carry everything. Put the rest in a privacy notice on y
 - How long you keep them, and how a caller can ask about their data.
 
 Hanas publishes some of this for its own service. According to its site (read 21 November 2026), call transcripts and booking requests are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default, with a shorter period available on request. That is what the vendor states, and it describes the current set-up; check the live page before relying on it.
+
+The ICO’s guidance on the right to be informed says privacy information must be concise, transparent, intelligible and easily accessible, and suggests combining techniques such as layering and just-in-time notices. A short spoken line plus a fuller web page is that pattern. The ICO also says this guidance is under review because of the Data (Use and Access) Act, so check the live page. Our post on [whether an AI receptionist is GDPR compliant](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) covers the wider checks.
 
 ## If an AI answers the call
 
@@ -86,6 +95,29 @@ Before you write the line, decide:
 
 _Four decisions behind the notice_
 
+## How to decide whether to record at all
+
+- **You cannot name a purpose.** Consider not recording call content. The ICO suggests itemised call records may be enough.
+- **You record for training or evidence of bookings.** Say so in one sentence at the start, and keep recordings only as long as you need them.
+- **An AI answers.** Transcripts are likely, so cover the AI and the recording in one opening line. See [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) and [hotel phone greeting wording](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+- **A human answers, or you use a night service.** The same questions apply. See [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel).
+
+## Do this week
+
+1. Ring every number guests can reach, including your out-of-hours route, and write down what you hear.
+2. Write down your purpose for recording in one sentence.
+3. Script the opening line for staff, voicemail and, if used, your AI. For the AI, see our [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+4. Add recordings and transcripts to your website privacy notice: why, who sees them, where they are kept, for how long.
+5. Ask any vendor where audio and transcripts are stored and how to delete them.
+6. If callers use other languages, say the line in those languages too. See [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel). Say it before callers give booking details, as in [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference). B&Bs can use the same wording ([AI receptionist for B&Bs](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk)).
+
+## What a notice will not do (the risk nobody mentions)
+
+- A spoken line does not make recording lawful by itself. Regulation 3 has further conditions that we do not cover.
+- It does not replace a privacy notice. The short line is the signpost, not the whole explanation.
+- The ICO page we rely on is written about monitoring workers, and we apply it to customers only where we say so.
+- It cannot fix a mismatch. If calls are recorded for more than you say, the notice and the practice no longer agree.
+
 ## A short checklist
 
 1. Purpose written down.
@@ -101,23 +133,32 @@ _Four decisions behind the notice_
 
 As we read regulation 3 of the 2000 Regulations, a business relying on it for recording is expected to make all reasonable efforts to inform people that calls may be intercepted. Telling callers at the start of the call is the usual approach. Ask a solicitor about your own case.
 
-### Is "calls may be recorded" enough?
+### Is “calls may be recorded” enough?
 
-It is a common phrase, and the ICO example describes informing customers during calls and signposting detailed privacy information. A clear sentence plus a privacy notice is a sensible pairing. We do not say what is legally sufficient.
+It is a common phrase. The ICO example describes customers being informed during calls and signposted to detailed privacy information, so a clear sentence plus a privacy notice is a sensible pairing. We do not say what is legally sufficient, and you should check your own wording with an adviser.
 
 ### Can I record calls for any reason?
 
-The ICO says it is not usually proportionate to record content in all cases, and gives evidence of business transactions, training and quality control as reasons a business could record. Have a stated purpose.
+The ICO says it is not usually proportionate to record content in all cases. It gives evidence of business transactions, training and quality control as reasons a business could record. Have a stated purpose, write it down, and make sure the notice you give callers matches how you actually use the recordings.
 
 ### Do I need to say it again if the call is transferred?
 
-We found nothing on this in the sources we read. Say it on whichever line the caller reaches first, and take advice if your set-up transfers calls between lines.
+We found nothing on this in the sources we read. Say it on whichever line the caller reaches first, and take advice if your set-up transfers calls between lines or to a mobile. Test the transfer yourself, so you know what callers hear at each step.
 
 ### Does an AI receptionist need to say the call is recorded?
 
-If it records or transcribes calls, the same expectation applies. Hanas, by its own site, says it at the start of every call.
+If it records or transcribes calls, the same expectation applies. Hanas, by its own site, says it at the start of every call. Check what any product says, since the notice should cover both the AI and the recording. See our [guide to the hotel phone greeting](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
 
-Do hotels record phone calls? Some do, and some do not. We do not have figures on how common it is. If your hotel records or transcribes calls, the points in this guide apply: tell callers, record only for a reason you can explain and keep recordings only as long as you need them. This is general information, not legal advice.
+### Do hotels record phone calls?
+
+Some do, and some do not. We do not have figures on how common it is. If your hotel records or transcribes calls, the points in this guide apply: tell callers, record only for a reason you can explain and keep recordings only as long as you need them. This is general information, not legal advice.
+
+## Related reads
+
+- [Is an AI receptionist GDPR compliant?](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check)
+- [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel)
+- [Hotel phone greeting: what to say](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai)
+- [Out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels)
 
 ## About this article
 
@@ -126,3 +167,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We cit
 ## Sources
 
 [Telecommunications (Lawful Business Practice) (Interception of Communications) Regulations 2000, regulation 3](https://www.legislation.gov.uk/uksi/2000/2699/regulation/3), read on legislation.gov.uk on 21 November 2026. [ICO, specific data protection considerations for different ways or methods of monitoring workers](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/specific-data-protection-considerations-for-different-ways-or-methods-of-monitoring-workers/), "Can we monitor telephone calls?", read on 21 November 2026. [Hanas](https://gethanas.com/), read on 21 November 2026.
+
+Added on 13 December 2026: [ICO, The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), read on 13 December 2026.
+
+**Last updated: 13 December 2026**
