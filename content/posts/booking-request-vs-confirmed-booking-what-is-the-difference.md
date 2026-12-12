@@ -4,7 +4,7 @@ description: A booking request is not a confirmed booking. See the difference, t
 cover: /blog/images/booking-request-vs-confirmed-booking-hotels-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a document, check mark, clock and phone
 date: 2026-11-20
-updated: 2026-11-27
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -26,6 +26,13 @@ A booking request is a guest asking a hotel for a room on given dates. A confirm
 ![Booking path: guest asks for a room, a request is recorded, staff or a system checks availability, the hotel confirms or declines, the guest receives the confirmation](/blog/images/booking-request-vs-confirmed-booking-hotels-request-vs-confirmed-flow.png)
 
 _From request to confirmation_
+
+| Stage | What the guest has | Who has acted | What to say | What to send |
+| --- | --- | --- | --- | --- |
+| Request taken | A request only | The guest | “I have passed your request to the team. It is not confirmed until you hear from us.” | An acknowledgement, if you send one |
+| Confirmed by staff | A confirmed booking | A member of staff | “Your booking is confirmed for [dates].” | A confirmation email with dates, room, price and cancellation terms |
+| Confirmed automatically | A confirmed booking | The PMS or the AI, as set by the owner | The same sentence, only once the booking exists | The same confirmation email |
+| Not available | No booking | Staff or the system | “Sorry, we cannot offer those dates. These are the nearest options.” | A follow-up with alternatives |
 
 ## Why the gap exists
 
@@ -66,6 +73,27 @@ These are descriptions of categories. We have not tested any other vendor's prod
 
 _Four things to decide_
 
+## How to choose your set-up
+
+- **Staff confirm.** Suits a small hotel with changing rates or a wish for a human check, as long as you can meet a reply target.
+- **Your system confirms.** Suits a hotel whose PMS or booking engine holds live availability that you trust. See [what a booking engine is](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels) and [booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference).
+- **The AI confirms.** Suits a hotel that has tested the edge cases. With Hanas the owner sets it; Hanas has no PMS connection yet, so staff enter bookings themselves.
+
+## Do this week
+
+1. Write the two sentences above, one for a request and one for a confirmation, and share them with everyone who answers the phone.
+2. Make three test calls to your own line: a normal request, dates you cannot offer and an out-of-hours request, using our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels). Write down exactly what was said.
+3. Set a reply target for requests, such as the same day, and name who checks them at weekends.
+4. Check your confirmation email includes dates, room type, price and cancellation terms.
+5. Review your opening line with [hotel phone greeting wording](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+
+## What this will not do (the risk nobody mentions)
+
+- Clear wording does not decide whether a request is legally binding. That depends on the facts and the law.
+- Fast confirmations do not fix slow staff. An unanswered request still loses the booking.
+- Automatic confirmation is only as safe as the availability behind it. An out-of-date calendar can produce a promise you cannot keep.
+- For general background, [GOV.UK’s online and distance selling guidance](https://www.gov.uk/online-and-distance-selling-for-businesses) says pre-sale information must be easy to understand and given in a form the customer can save. It does not mention hotel bookings, so it is not a rule for hotels.
+
 ## The legal side, briefly
 
 When a booking becomes a binding contract depends on the facts and the law, and we do not give a rule. What we can say is what we read. In our earlier article we read the Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 on legislation.gov.uk on 17 November 2026. As we read them, a booking made by phone is likely to be a distance contract between a business and a consumer, and three points follow (our interpretation, not advice):
@@ -88,23 +116,34 @@ These apply whichever way you confirm. For fuller background, see [Is it legal t
 
 ### Is a booking request a booking?
 
-Not in everyday terms. It is an ask. The hotel's confirmation is what tells the guest they have a room. Whether a binding contract exists earlier is a legal question we do not answer.
+Not in everyday terms. A request is an ask, and the hotel’s confirmation is what tells the guest they have a room. Whether a binding contract exists earlier is a legal question we do not answer. Make sure the guest always knows which of the two they have.
 
 ### Can an AI receptionist confirm a booking?
 
-Some vendors say their agents can, usually with a PMS connection. Others send a request for staff to approve, and Hanas lets the owner choose either way. Check each vendor's own pages.
+Some vendors say their agents can, usually with a PMS connection. Others send a request for staff to approve, and Hanas lets the owner choose either way. Check each vendor’s own pages, and test what the caller hears at the end of the call. Our post on [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) covers the trade-offs.
 
 ### What should a confirmation include?
 
-Regulation 16, as we read it, requires confirmation on a durable medium; what else to include is a question for your own adviser. In practice hotels usually repeat the dates, room type, price and cancellation terms.
+Regulation 16, as we read it, requires confirmation on a durable medium such as an email. What else to include is a question for your own adviser. In practice, hotels usually repeat the dates, room type, price and cancellation terms, so the guest can check them.
 
 ### How fast should staff respond to a request?
 
-There is no rule we know of. Decide a target you can meet, and tell guests what to expect.
+We know of no rule. Decide a target you can meet, such as the same working day, and tell guests what to expect on the call. Check who covers weekends, because a request that waits until Monday is often a lost booking.
 
 ### Does a request hold the room?
 
-Only if the hotel says so. A clear sentence on the call, such as "we are not holding the room until we confirm", avoids confusion.
+Only if the hotel says so. A clear sentence on the call, such as “we are not holding the room until we confirm”, avoids confusion. If you do hold rooms for requests, say for how long, and record it in your system so nobody sells the room twice.
+
+### What if a guest asks whether they are booked?
+
+Answer from what has actually happened. If staff or the system have not confirmed, say the request is with the team and when they can expect an answer. Do not say “you are booked” on a guess. See [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) for how requests work beside an existing system.
+
+## Related reads
+
+- [Should an AI confirm hotel bookings?](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters)
+- [What is an AI receptionist for hotels?](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide)
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [What is a property management system?](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels)
 
 ## About this article
 
@@ -113,3 +152,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 ## Sources
 
 [Hanas](https://gethanas.com/), read on 20 November 2026. Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulations [13](https://www.legislation.gov.uk/uksi/2013/3134/regulation/13), [16](https://www.legislation.gov.uk/uksi/2013/3134/regulation/16) and [28](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), read on legislation.gov.uk on 17 November 2026. Related Hanas posts are linked above.
+
+Added on 13 December 2026: [GOV.UK, Online and distance selling for businesses](https://www.gov.uk/online-and-distance-selling-for-businesses), read on 13 December 2026.
+
+**Last updated: 13 December 2026**
