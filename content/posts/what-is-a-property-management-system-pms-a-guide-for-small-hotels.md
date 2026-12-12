@@ -4,6 +4,7 @@ description: 'A plain-English guide to the property management system: what a PM
 cover: /blog/images/pms-guide-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for a document, phone, check mark and shield on a dark teal and violet background
 date: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -33,6 +34,15 @@ Some PMS products add extras, such as messaging, upselling or accounting links. 
 ![Four icons for what a property management system holds: reservations, rooms, guest records and billing](/blog/images/pms-what-it-holds.png)
 
 _What a PMS holds at the centre of the hotel_
+
+| Job | PMS | Booking engine | Channel manager |
+| --- | --- | --- | --- |
+| Holds reservations and guest records | Yes | No | No |
+| Takes bookings on your website | Sometimes | Yes | No |
+| Updates availability on travel sites | Sometimes | No | Yes |
+| Answers the phone | No | No | No |
+
+The [booking engine guide](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels) and the [channel manager guide](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels) cover the other two columns.
 
 ## What a PMS usually does not do
 
@@ -76,7 +86,7 @@ _A simple hand-off when there is no live link_
 
 We explain the day-to-day routine in our guide to [using an AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
 
-For context, Hanas's own site (read 24 November 2026) says it does not connect to a PMS yet, that staff enter approved bookings as they do today, and that PMS integrations are on its roadmap. It names Mews, Cloudbeds, Little Hotelier, Guestline and eviivo as the ones it plans to build first, and asks hotels using something else to say so. Hanas is in early access, so please check its site for the current position.
+For context, Hanas's own site (read 13 December 2026) says it does not connect to a PMS yet, that staff enter approved bookings as they do today, and that PMS integrations are on its roadmap. It names Mews, Cloudbeds, Little Hotelier, Guestline and eviivo as the ones it plans to build first, and asks hotels using something else to say so. Please check its site for the current position.
 
 ## A short checklist before you connect anything
 
@@ -87,27 +97,59 @@ For context, Hanas's own site (read 24 November 2026) says it does not connect t
 5. Test with a few real bookings before relying on it.
 6. Keep a note of the hand-off steps for new staff.
 
+## How to choose
+
+Start from your pain, not the feature list. If double bookings or retyping are your problem, ask about live availability and a booking engine link. If invoices and housekeeping are the problem, look at billing and room status. If the phone is the problem, a PMS will not fix it; see [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs). Rate setup also matters, so our [rate plan glossary](https://gethanas.com/blog/what-is-a-rate-plan-plain-english-hotel-revenue-glossary) is worth a read before you demo anything.
+
+Also see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) and [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide).
+
+## Do this week
+
+1. List what lives in your PMS (or diary) today and who updates it.
+2. Write down the three jobs you most want automated.
+3. Ask your current vendor, or two new ones, what the system reads and writes, in each direction.
+4. Check whether a booking engine or channel manager is already included.
+5. Test the hand-off from a phone or enquiry tool by entering five real requests by hand and timing it.
+
+## What this will not do (the risk nobody mentions)
+
+- A PMS does not answer calls or messages, so it will not cover your out-of-hours gap. See the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels).
+- A PMS is only as accurate as the people entering data. A late update still causes a double booking.
+- Guest records in a PMS are personal data, so you need to know who can see them and how long they are kept. That is general guidance, not legal advice.
+- "Integrates with your PMS" on a vendor's page is a claim to test, not a guarantee; ask which actions work today.
+
 ## Frequently asked questions
 
 ### Is a PMS the same as a booking engine?
 
-No. A booking engine takes bookings from guests online; a PMS manages the hotel's operations. Many products include both, but they are different jobs.
+No. A booking engine takes bookings from guests online; a PMS manages the hotel's operations. Many products include both, but they are different jobs, and a booking engine that cannot see your PMS may sell rooms you no longer have. Ask how the two are linked.
 
 ### Is a PMS the same as a channel manager?
 
-No. A channel manager keeps availability and rates in sync across online travel agents and other channels. See our [comparison post](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference).
+No. A channel manager keeps availability and rates in sync across online travel agents and other channels, while the PMS holds the reservations. Some PMS products include a channel manager. See our [comparison post](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference) for how the three fit together.
 
 ### Can I run a hotel without a PMS?
 
-Many very small properties do, using a diary or spreadsheet. Growth, extra channels and staff turnover are the usual reasons to move to one.
+Many very small properties do, using a diary or spreadsheet. Growth, extra channels and staff turnover are the usual reasons to move to one. If you do not have one, a phone or enquiry tool can still work by passing requests to staff, as explained in [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
 
 ### Do AI receptionists need a PMS?
 
-Not necessarily. Some read availability from a PMS; others work from rates you enter and pass requests to your team. Ask each vendor which it does today, not which it plans to do.
+Not necessarily. Some read availability from a PMS; others work from rates you enter and pass requests to your team. Ask each vendor which it does today, not which it plans to do. Our own product does not connect to a PMS yet, and says so on its site.
 
 ### What does a PMS cost?
 
-It varies by product and changes over time. Check each vendor's own pricing page.
+It varies by product and changes over time, and some vendors charge extra for integrations. Check each vendor's own pricing page on the day you decide, and ask for a yearly total in writing, including set-up, support and any fees for connecting other tools.
+
+### How does a PMS relate to the night audit?
+
+Many PMS products run the end-of-day routine that checks charges and rolls the system to the next business day, but a person should still review the reports. See [what a night auditor does](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one).
+
+## Related reads
+
+- [Booking engine vs channel manager vs PMS: what is the difference](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference)
+- [What is a hotel channel manager?](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels)
+- [What is a hotel booking engine?](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels)
+- [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
 
 ## About this article
 
@@ -115,4 +157,10 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 ## Sources
 
-[Hanas](https://gethanas.com/), read on 24 November 2026. The PMS description in this post is general and not taken from a single source. Related Hanas posts are linked above.
+- [Hanas site](https://gethanas.com/), read on 13 December 2026: says Hanas does not work with a PMS yet and lists Mews, Cloudbeds, Little Hotelier, Guestline and eviivo as roadmap integrations with no dates.
+- [Hanas pricing](https://gethanas.com/pricing), read on 13 December 2026: lists PMS integrations as "on our roadmap".
+- [GOV.UK: Data protection and your business](https://www.gov.uk/data-protection-your-business), read on 13 December 2026: personal data you hold about customers must be kept secure, accurate and up to date.
+
+The description of what a PMS does is general and is not taken from a single source.
+
+**Last updated: 13 December 2026**
