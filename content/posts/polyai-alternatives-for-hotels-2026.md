@@ -4,7 +4,7 @@ description: PolyAI is an enterprise voice AI platform with a hotel page. Here a
 cover: /blog/images/polyai-alternatives-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-19
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -50,7 +50,7 @@ _The five questions that separate these products_
 | Dextr AI | Multi-channel booking into a PMS | Not stated on the homepage (17 Nov) | Yes (vendor claim) | Pre-authorisation shown in an example | Cloudbeds, Hostaway, Mews, ResNexus, Stayntouch, Track PMS | Not stated |
 | D3x | Independents wanting PMS-connected phone AI | €5 per room a month, plus €100 a month for 5 phone hours (17 Nov) | Looks up and confirms changes in the PMS (new bookings not stated) | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | Self-serve enquiry capture, no PMS | Free 30 minutes; $149, $299, $599 a month (17 Nov) | Captures an enquiry | Not stated | None needed | Not stated |
-| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | £49 Starter, £99 Pro, £199 Premium a month (early access, ex VAT) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | £49 Starter, £99 Pro, £199 Premium a month (ex VAT) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas, as "excluding VAT". Conduit and HiJiffy are covered in our [Conduit alternatives article](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026).
 
@@ -76,7 +76,7 @@ Motel4's site describes a three-step setup of about 15 minutes: add property det
 
 Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out during early access. Setup starts from your website link: it drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live.
 
-The prices are on the page, all excluding VAT and subject to change before general availability: Starter £49 a month with 150 minutes then £0.30 a minute; Pro £99 with 400 minutes then £0.25; Premium £199 with 1,000 minutes then £0.20. A 14-day or 60-minute free trial runs on your own number, whichever comes first.
+The prices are on the page, all excluding VAT, with 30 days’ notice of any price change according to the site: Starter £49 a month with 150 minutes then £0.30 a minute; Pro £99 with 400 minutes then £0.25; Premium £199 with 1,000 minutes then £0.20. A 14-day or 60-minute free trial runs on your own number, whichever comes first.
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, PolyAI, Akia, Dextr AI or Canary are better matches on their own claims. Its phone product is the one documented on the site today, with messaging channels rolling out in early access. It is in early access with no customer reviews or case studies yet, and it holds no certifications we can point to. See the [privacy notice](https://gethanas.com/privacy).
 
@@ -144,3 +144,5 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Every 
 Vendor pages read on 19 November 2026: [PolyAI homepage](https://poly.ai/), [PolyAI pricing](https://poly.ai/pricing), [PolyAI for hotels](https://poly.ai/industries/hotels), [PolyAI security](https://poly.ai/security), [Hanas](https://gethanas.com/), [Hanas privacy notice](https://gethanas.com/privacy). Read on 18 November 2026: [Akia pricing](https://www.akia.com/pricing), [Canary pricing](https://canarytechnologies.com/pricing). Read on 17 November 2026: [Dextr AI](https://dextr.ai), [D3x pricing](https://www.d3x.ai/pricing), [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Motel4](https://motel4.ai).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+**Last updated: 13 December 2026**
