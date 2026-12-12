@@ -4,6 +4,7 @@ description: Guests ring from the car or station before they arrive. Here are th
 cover: /blog/images/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a phone, a clock, a check mark and a document on a dark teal and violet background
 date: 2026-11-26
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -90,7 +91,7 @@ You have a few options, and they can be mixed:
 - **Calls go to voicemail or a callback.** Cheapest, but guests on the way often hang up and book or look elsewhere.
 - **A phone tool answers common questions** and passes the rest to staff. An AI receptionist is one version of this. If you try one, tell callers it is an AI, as in our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
 
-Hanas, which we make, lets the owner choose when it picks up (for example only at busy periods, only out of hours or at all times) and how much it may do, including whether bookings and changes need a person's approval or can be handled automatically. Some of this is in early access, so check what is live with any vendor before you plan around it. Whatever you choose, decide in advance which calls always go to a person, such as safety, access problems and complaints.
+Hanas, which we make, lets the owner choose when it picks up (for example only at busy periods, only out of hours or at all times) and how much it may do, including whether bookings and changes need a person's approval or can be handled automatically. Some of this is rolling out in stages, so check what is live with any vendor before you plan around it. Whatever you choose, decide in advance which calls always go to a person, such as safety, access problems and complaints.
 
 ![Four icons for the arrival-day basics: parking, early check-in, access and directions](/blog/images/checkin-calls-tiles.png)
 
@@ -105,27 +106,63 @@ _Four arrival-day basics to have an answer for_
 5. Late arrivals and changes are logged where the next shift will see them.
 6. Anything unusual goes to a manager.
 
+## How to choose the right answer for each call
+
+| What the guest says | What you do | Who handles it |
+| --- | --- | --- |
+| "Where do I park?" | Give spaces, cost and the nearest alternative | Anyone, from the answer sheet |
+| "Can I check in early?" | Say ready, not yet (with a time) or we will message | Whoever manages housekeeping timing |
+| "Nobody is at the desk" | Give key safe or code steps and an urgent number | A person, always |
+| "I am running late" | Note the time and explain how late entry works | Anyone, logged for the next shift |
+| "I need to change my booking" | Take the details and say who confirms and by when | Staff or the owner's chosen rule, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) |
+
+## Do this week
+
+1. Write the five answers on one page and check each fact against your website and booking confirmation.
+2. Name the person who takes locked-out and urgent calls, and put their number in your confirmation message.
+3. Log arrival-day calls for seven days, noting the time and whether each was answered.
+4. Decide who covers the phone in your busiest check-in hour.
+5. If you want help with the phone, read [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) and compare it with [an answering service or night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel).
+
+## What this guide will not do (the risk nobody mentions)
+
+- It will not tell you how many arrival-day calls you get. We have not measured this, so count your own.
+- It does not replace your own checks on safety. Emergency and access problems need a named person, not a script. GOV.UK has guidance on [fire safety risk assessment for sleeping accommodation](https://www.gov.uk/government/publications/fire-safety-risk-assessment-sleeping-accommodation).
+- A phone tool, Hanas included, can only repeat the facts you give it. A wrong parking answer on the sheet becomes a wrong answer on every call.
+- It does not cover every arrival problem, such as accessibility needs or a late booking by a third party.
+
 ## Frequently asked questions
 
 ### What is the most common question guests ask before arrival?
 
-We have not measured this, and it will differ by property. Parking, early check-in and directions are common themes in general hotel practice, so start there and check your own call notes.
+We have not measured this, and it will differ by property. Parking, early check-in and directions are common themes in general hotel practice, so start there and check your own call notes. A week of logged arrival-day calls will tell you more about your guests than any general list, including ours.
 
 ### Should I promise early check-in over the phone?
 
-Only if the room is ready or you can say honestly when it will be. A firm "not before this time" is better than a hopeful maybe that leaves a guest waiting in the lobby.
+Only if the room is ready or you can say honestly when it will be. A firm "not before this time" is better than a hopeful maybe that leaves a guest waiting in the lobby. If you offer to message when the room is ready, make sure someone is assigned to do it.
 
 ### What if a guest is locked out?
 
-Treat it as urgent and make sure it reaches a person. Give guests an emergency number in their confirmation message.
+Treat it as urgent and make sure it reaches a person. Give guests an emergency number in their confirmation message and say what to do if a code fails. Your [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) shows how to set escalation rules so these calls are never left in a queue.
 
 ### Can an AI answer arrival-day calls?
 
-It can answer factual questions you have given it, such as parking and directions, and pass the rest on. Test it with realistic calls first and keep a person available for anything unusual.
+It can answer factual questions you have given it, such as parking and directions, and pass the rest on. Test it with realistic calls first and keep a person available for anything unusual. If you try one, say it is an AI at the start of the call, as in [the greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
 
 ### How do I know if arrival-day calls are being missed?
 
-Check your phone provider's call log for unanswered calls around check-in time, and compare them with your bookings for that day.
+Check your phone provider's call log for unanswered calls around check-in time, and compare them with your bookings for that day. Look at the hour before and after check-in opens. [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) gives a simple method for counting them.
+
+### What should I do when a guest rings in a language I do not speak?
+
+Slow down, use short sentences, and confirm the key facts (arrival time, name, access method) by text or email afterwards. Write the key phrases for parking and access once, so staff can read them out. [Foreign-language callers at a small UK hotel](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) covers this in more detail.
+
+## Related reads
+
+- [How to handle foreign-language callers at a small UK hotel](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel)
+- [Group booking enquiries by phone: what to ask before you quote](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels)
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
 
 ## About this article
 
@@ -133,4 +170,6 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 ## Sources
 
-This article is general guidance and does not rely on external statistics. Related Hanas posts are linked above.
+Checked on 13 December 2026: GOV.UK, [Fire safety risk assessment: sleeping accommodation](https://www.gov.uk/government/publications/fire-safety-risk-assessment-sleeping-accommodation) (guidance for people responsible for sleeping accommodation), and [Hanas pricing](https://gethanas.com/pricing) for plans and the 14-day trial. The question list is general hotel practice, not external statistics.
+
+**Last updated: 13 December 2026**
