@@ -4,7 +4,7 @@ description: Who phones UK hotels from abroad, what goes wrong when there is a l
 cover: /blog/images/foreign-language-callers-small-hotel-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell and a document.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -134,25 +134,62 @@ Where it is weaker, or not stated:
 - **Live transfer of a call to a person:** not stated. The site describes requests and callback requests.
 - **Languages beyond the seven:** not guaranteed.
 - **PMS integration:** not yet; staff enter bookings themselves.
-- **Customer evidence:** Hanas is in early access with no customer reviews or case studies yet.
+- **Customer evidence:** Hanas is new, with no customer reviews or case studies yet.
 
 See [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels). For a wider comparison, read [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026); for costs, [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
 To see how many calls your hotel misses at all, our [missed-calls article](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) sets out a one-week method.
 
+## How to choose: match the option to the risk
+
+| If your main worry is | Start with | Add |
+| --- | --- | --- |
+| Mis-spelt names and wrong dates | Read-back and a written confirmation | An email or form fallback |
+| A few regular languages | Phrase cards and a staff rota | A translation app for short exchanges |
+| Calls at night or when staff are busy | An answering service or AI receptionist | Clear hand-over rules, see [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) |
+| Allergies and access needs | A person, always | Written confirmation of each need |
+| Arrival-day questions | A sheet of approved answers, see [check-in calls](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer) | A callback plan |
+
+## Do this week
+
+1. Pull your last 20 bookings and note the guests' countries to see which languages matter.
+2. Write a phrase card for your top two languages: spell the surname, give the dates, any allergies, any access needs.
+3. Add one line to your confirmation email: "Please reply to confirm your name, dates and any dietary or access needs."
+4. Check your call recording notice wording against [the recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call).
+5. If you want to test an AI receptionist, start with [what it is and what it does](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) and use the free trial on your own number with real names and accents.
+
+## What this guide will not do (the risk nobody mentions)
+
+- It will not make a language barrier safe. Speech and translation tools can mishear names, numbers and allergies, so a person and a written confirmation still matter.
+- The market figures describe visits to Great Britain, not who rings your hotel. Your own booking history is a better guide.
+- We did not test any translation app, answering service or competing product, and we cite no accuracy figures.
+- No phone tool meets your Equality Act duties for you. Those duties are the hotel's. Group enquiries, which often arrive in a second language, need extra care; see [group booking enquiries](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels).
+
 ## Frequently asked questions
 
 ### Which languages should a small UK hotel prepare for?
 
-Start with your own booking history. VisitBritain's 2024 market data points to French, German and Spanish alongside English, and your location may add others.
+Start with your own booking history and call log, not a national league table. VisitBritain's 2024 market data points to French, German and Spanish alongside English, and your location and season may add others. Prepare scripts and a written fallback for your top two or three languages first, then add more as real calls show the need.
 
 ### Do AI receptionists handle accents and names well?
 
-We do not know of an accuracy figure we can cite. Hanas's own website says a name, a number or an accent can still be misheard, so it reads details back before a request is sent or a booking is confirmed.
+We do not know of an accuracy figure we can cite. Hanas's own website says a name, a number or an accent can still be misheard, so it reads details back before a request is sent or a booking is confirmed. Whichever tool you test, ring it yourself with real names, dates and accents before you rely on it.
 
 ### Does Hanas transfer calls to a person?
 
-Not stated on its website. It describes sending booking requests and callback requests to staff.
+Not stated on its website. It describes sending booking requests and callback requests to staff, and the owner chooses whether bookings need staff approval or are confirmed automatically. If live transfer matters to you, ask before you start the free trial. See [the setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) for how escalation rules are set.
+
+### What should staff say when they cannot understand a caller?
+
+Stay calm, slow down and use short sentences. Ask for the key details one at a time (name, dates, number of guests), read each back, then offer to continue by email. Send a written confirmation straight after the call so the caller can correct anything. A card by the phone with these phrases helps every member of staff.
+
+### Should the phone greeting be in more than one language?
+
+Only if the system can really continue the call in those languages. A clear English greeting with a prompt hand-over is better than a promise the tool cannot keep. Our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) covers what to say first, including that an AI is answering.
+
+### Is a translation app enough for phone calls?
+
+It helps for a short exchange, but treat the output as a draft, especially for names, numbers and allergies. We cite no accuracy figure because we read no source that gives one. For anything costly if wrong, confirm in writing. For after-hours calls, see the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels).
 
 ## Related reads
 
@@ -177,3 +214,7 @@ All pages read on 17 November 2026.
 - [Hanas website](https://gethanas.com/) (language, recording, data and limits statements).
 
 Product names and trademarks belong to their owners.
+
+Re-checked on 13 December 2026: the GOV.UK pages on [types of discrimination](https://www.gov.uk/discrimination-your-rights/types-of-discrimination) and the [disability quick start guide](https://www.gov.uk/government/publications/equality-act-guidance/disability-quick-start-guide-for-service-providers-html), and the VisitBritain [annual UK page](https://www.visitbritain.org/research-insights/inbound-visits-and-spend-annual-uk) (revised 2024 estimates released 4 September 2026; 40.8m UK visits and 278.2m nights in 2025). The market table above is still from the earlier 2024 release.
+
+**Last updated: 13 December 2026**
