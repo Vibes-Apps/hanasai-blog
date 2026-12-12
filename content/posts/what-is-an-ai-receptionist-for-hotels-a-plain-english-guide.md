@@ -4,7 +4,7 @@ description: An AI receptionist answers a hotel's phone with a synthetic voice a
 cover: /blog/images/what-is-ai-receptionist-hotels-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for phone, chat bubble, clock and shield
 date: 2026-11-19
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -50,6 +50,15 @@ _What happens on a call, step by step_
 
 _Four things people confuse_
 
+| Option | Who or what answers | Open-ended questions | Out of hours | Main limit |
+| --- | --- | --- | --- | --- |
+| Phone menu (IVR) | A recorded menu | No, the caller picks from options | Yes | Callers must fit your menu |
+| Answering service | Human operators | Yes, within the script they hold | Depends on the service | Cost; people take messages rather than act |
+| Website chatbot | Software, in text | Yes, in text | Yes | Does not answer the phone |
+| AI voice receptionist | Software with a synthetic voice | Yes, from the information you give it | Yes | Can misunderstand; needs a clear handoff |
+
+More detail: [AI voice agent vs IVR vs chatbot for hotels](https://gethanas.com/blog/ai-voice-agent-vs-ivr-vs-chatbot-for-hotels-what-is-the-difference).
+
 ## What it can and cannot do well
 
 Fairly stated, on how vendors describe the category:
@@ -70,6 +79,29 @@ _Four ways a call can end, from least to most automated_
 4. **Where is call data stored?** Ask where transcripts and recordings are kept, for how long, and which other companies process audio.
 5. **How does a call reach a person?** Ask what triggers a handoff and what the caller hears.
 
+## How to choose an AI receptionist for a small hotel
+
+Start from the problem you are solving, not the feature list.
+
+- **Calls go unanswered at night or during check-in.** Choose a product that takes details and hands them to staff reliably. A PMS connection is a bonus, not a must. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) shows what to cover.
+- **You want bookings written into your PMS today.** Ask each vendor, in writing, which PMS and which actions it supports. Our [guide to the property management system](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains what a PMS does.
+- **You run a B&B with one person on site.** Look at set-up effort and published price first, as in [AI receptionist for B&Bs and guest houses](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk).
+
+## Do this week
+
+1. Log every missed call for seven days, using [this method](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+2. List the ten questions callers ask most, such as rates, parking, dogs and check-in time.
+3. Decide who says yes to a booking: staff, your system or the AI. Read [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) first.
+4. Write the opening line callers will hear, including that it is an AI and whether the call is recorded. See [hotel phone greeting wording](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+5. Start a trial on your own number and read the first week of transcripts yourself, following our [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
+## What an AI receptionist will not do (the risk nobody mentions)
+
+- **It cannot know what you have not told it.** A wrong rate or policy in its information will be repeated with confidence, so review the profile before it goes live.
+- **It can mishear.** Names, dates and phone numbers are easy to get wrong on a poor line. Read early transcripts and spot-check the details.
+- **It does not remove your legal duties.** The ICO says privacy information must be given when you collect personal data, and must be concise, transparent, intelligible and easily accessible (guidance it says is under review because of the Data (Use and Access) Act). See [Is an AI receptionist GDPR compliant?](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check)
+- **It is not right for every call.** Complaints, emergencies and upset guests need a clear route to a person.
+
 ## An example: how Hanas does it
 
 Hanas is the product we make, so treat this as an example from one vendor, not a standard. As of 24 November 2026, it answers the phone in the caller's language, quotes only the prices the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. The owner also sets when it answers: nights only, days only or always. It does not connect to a PMS yet, and staff enter bookings themselves. Setup starts from a website link: it drafts a profile of rooms, hours and policies, and the team reviews it before anything goes live. Transcripts are stored in Ireland, and its speech provider processes calls in the US. Voice is one channel: Hanas is built to cover DMs, WhatsApp, Instagram, Facebook and a CRM too, with channels rolling out during early access. It has no customer reviews yet.
@@ -80,27 +112,34 @@ If you need bookings written into your PMS today, other products describe that f
 
 ### Is an AI receptionist the same as a chatbot?
 
-No. A chatbot handles text on a website or app. An AI receptionist handles spoken calls on your phone line.
+No. A chatbot handles typed messages on a website or app, while an AI receptionist answers spoken calls on your phone line. Some vendors sell both, but they are set up and tested differently. Decide which channel you need before comparing products or prices.
 
-### Does it replace my staff?
+### Does an AI receptionist replace my staff?
 
-It covers calls staff cannot take, such as at night or while checking guests in. A person still approves or acts on what it passes on, unless you choose a product and settings that act on their own.
+It covers calls staff cannot take, such as at night, at the weekend or while someone is checking guests in. A person still reviews what it passes on, unless you choose a product and settings that act on their own. The simplest use is catching calls that would go unanswered.
 
 ### Do callers know it is an AI?
 
-They should. A well-set-up agent says so at the start of the call. Check this in any trial.
+They should. A well-set-up agent says so in its first sentence, and the same opening line can say whether the call is recorded. Test this on your own number before going live, and see our [hotel phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) for example wording.
 
-### Can it take bookings and payments?
+### Can an AI receptionist take bookings and payments?
 
-Some vendors say their agents can. Others, by default, send a request for staff to approve. Ask which, and test it on your own call types.
+Some vendors say their agents can create bookings in a PMS or take a card payment on the call. Others take details and send a request for staff to approve. Hanas lets the owner choose between approval and automatic confirmation. Ask every vendor exactly what happens at the end of the call.
 
 ### Do I need a PMS connection?
 
-Not necessarily. A request-based tool works alongside your PMS. A connection saves staff time but usually means more setup.
+Not necessarily. A request-based tool works alongside your PMS, with staff entering bookings themselves. A connection saves staff time but usually means more set-up and fewer vendors to choose from. Read [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) before you decide.
 
 ### How do I try one safely?
 
-Use a trial on your own number, run your usual call types, and read the transcripts yourself. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) shows how to measure before you start.
+Use a trial on your own number, run your usual call types and read the transcripts yourself. Measure your missed calls for a week first, so you can compare before and after. Then check the first transcripts for wrong answers, missed details and unclear handoffs before you rely on it.
+
+## Related reads
+
+- [What an AI receptionist costs a UK hotel in 2026](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026)
+- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026)
+- [Should an AI confirm hotel bookings?](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters)
+- [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel)
 
 ## About this article
 
@@ -109,3 +148,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 ## Sources
 
 [Hanas](https://gethanas.com/) and [Hanas privacy notice](https://gethanas.com/privacy), read on 19 November 2026. Related Hanas posts are linked above. Product names and trademarks belong to their owners.
+
+Added on 13 December 2026: [ICO, The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), read on 13 December 2026.
+
+**Last updated: 13 December 2026**
