@@ -4,7 +4,7 @@ description: Dextr AI is built for broad hospitality. Here are alternatives for 
 cover: /blog/images/dextr-ai-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of a smiling hotel receptionist beside glass app tiles showing a phone, a price tag, a shield and a chart on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -48,7 +48,7 @@ _The five questions that separate these products_
 | Conduit | Voice and guest messaging together | $18, $30, $48 per unit a month; $899 flat for 0 to 25 units | Not stated | Not stated | None named | Not stated |
 | Akia | Booking and payment on the call | Not published | Yes (vendor claim, read 15 Nov) | Yes (vendor claim, read 15 Nov) | Opera, Mews, Cloudbeds and others (read 15 Nov) | Not stated |
 | HiJiffy | Voice plus chat, EU hosting | Per room, from £99 a month (Basic); voice listed under Pro | Not stated for voice | Not stated | 100+ unnamed | Ireland (AWS) |
-| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | £49 a month incl. 150 minutes, then £0.30 a minute (early access, ex VAT) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas.
 
@@ -78,7 +78,7 @@ HiJiffy's pricing is per room (per bed for hostels), shown as starting prices. B
 
 Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out during early access. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
-The price is on the page: £49 a month with 150 minutes, then £0.30 a minute (early-access price, excluding VAT, which the site says may change before general availability). Higher tiers exist. The demo offers English, German, French, Spanish, Italian, Russian and Arabic, which is seven languages.
+The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT). Pro is £99 for 400 minutes and Premium £199 for 1,000, and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic, which is seven languages.
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Dextr AI, D3x or Akia are better matches on their own claims. Hanas is in early access with no customer reviews or case studies yet. Transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
@@ -145,3 +145,5 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Every 
 Vendor pages read on 17 November 2026: [Dextr AI homepage](https://dextr.ai) (its pricing, security and blog pages returned an access error), [D3x pricing](https://www.d3x.ai/pricing), [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Motel4](https://motel4.ai), [Conduit pricing](https://www.conduit.ai/pricing), [Akia pricing](https://www.akia.com/pricing), [Akia security](https://www.akia.com/security), [HiJiffy pricing](https://www.hijiffy.com/pricing), [HiJiffy security](https://www.hijiffy.com/security-and-compliance), [Hanas](https://gethanas.com/).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+**Last updated: 13 December 2026**
