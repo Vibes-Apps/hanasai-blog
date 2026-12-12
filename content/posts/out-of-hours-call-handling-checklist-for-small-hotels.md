@@ -4,7 +4,7 @@ description: 'A practical checklist for small hotels: who answers when the desk 
 cover: /blog/images/out-of-hours-call-handling-checklist-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for a clock, phone, check mark and document on a dark teal and violet background
 date: 2026-11-21
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -95,6 +95,36 @@ This is the step most small hotels skip. Decide:
 
 If you use an AI receptionist that sends requests for staff approval, the follow-up step is where the booking is won or lost. According to its own site (read 21 November 2026), Hanas sends a request by email with an approve or decline button and keeps it in a dashboard. Whether it waits for staff or confirms automatically is the owner's setting, so decide that before you go live.
 
+## Out-of-hours options at a glance
+
+| Option | Works best for | Main limit |
+| --- | --- | --- |
+| Voicemail | Very quiet properties | Callers wanting a room now may ring elsewhere |
+| Night porter or live-in owner | In-house guests needing help | Rota, cost and sleep limits; see [what a night auditor does](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one) |
+| Human answering service | Scripted message-taking | Cannot see your diary or rooms |
+| Call-forward to a mobile | Owner-run hotels | Depends on one person being awake and in signal |
+| AI receptionist | Every call answered, details captured | Only does what you set up; cannot attend in person |
+
+## How to choose
+
+Start from your busiest gap, not your quietest. If most missed calls come at breakfast and check-in, you need cover for short bursts. If they come overnight, you need a plan for urgent calls. Most small hotels end up combining two options, for example an AI receptionist or voicemail for enquiries plus a named on-call person for in-house emergencies. Our guide to [setting up an AI receptionist in one week](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows what the set-up involves, and the [cost breakdown for hotels](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) helps you compare it with a rota.
+
+## Do this week
+
+1. Write down your three out-of-hours windows with real times.
+2. Name one on-call contact and define "urgent" in one sentence.
+3. Draft the caller script and read it aloud once; the [phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) has examples.
+4. Prepare the capture form, including a field for language; see [handling foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel).
+5. Agree the morning reply deadline and who owns it.
+6. Test by calling your own number at night and on a busy morning, and note what the caller hears.
+
+## What this will not do (the risk nobody mentions)
+
+- A checklist does not staff your hotel. If nobody reads the morning messages, the best script still loses bookings.
+- No out-of-hours setup replaces your fire and emergency procedures. In England, the owner or manager of a place with paying guests is the responsible person under the Fire Safety Order, and that duty is separate from how you answer the phone.
+- An AI receptionist or answering service cannot attend a guest in person, so keep a human route for urgent in-house problems.
+- The figures on how many callers you lose will be your own. Count your missed calls for two weeks before deciding.
+
 ## The checklist in one place
 
 1. Out-of-hours windows written down (overnight, busy periods, days off).
@@ -110,23 +140,34 @@ If you use an AI receptionist that sends requests for staff approval, the follow
 
 ### What counts as out of hours for a small hotel?
 
-Any time nobody can take a call properly. That usually means overnight, and often busy check-in and breakfast periods too.
+Any time nobody can take a call properly. That usually means overnight, and often busy check-in, check-out and breakfast periods too. Write the windows down with real times, because the times on your website rarely match how the property actually runs on a typical day.
 
 ### Should every out-of-hours call wake someone?
 
-No. Keep that for urgent calls from guests in the building. Booking enquiries and general questions can usually wait for the morning if the caller is told what happens next.
+No. Keep that for urgent calls from guests who are in the building, such as a lock-out or a safety worry. Booking enquiries and general questions can usually wait until morning, provided the caller is told clearly what happens next and when to expect a reply.
 
 ### Is voicemail enough?
 
-For some hotels it is. The trade-off is that callers who want a room now may ring another hotel instead. We have no measured figure for how often, so we will not invent one.
+For some hotels it is. The trade-off is that callers who want a room now may ring another hotel instead. We have no measured figure for how often, so we will not invent one. Count your own missed calls first, as described in [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs), then decide.
 
 ### Does an AI receptionist replace the night porter?
 
-Not if guests in the building need help in person. An AI can take a message or route an urgent call as set up, but it cannot walk down a corridor. The two can work together.
+Not if guests in the building need help in person. An AI can take a message or route an urgent call as you set it up, but it cannot walk down a corridor. Many small hotels use the two together: the AI for enquiries, a named person for emergencies. The [pubs-with-rooms guide](https://gethanas.com/blog/ai-receptionist-for-pubs-with-rooms-and-inns-covering-the-phone-while-the-bar-is) shows one version of this.
+
+### Do I need to tell callers they are being recorded?
+
+If you record calls, say so at the start. Calls contain personal data, which UK data protection rules cover, so also decide how long you keep recordings and who can hear them. See the [call recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) and the [GDPR checklist](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check).
 
 ### How often should I review the process?
 
-Listen to or read a few calls each week at first, then quarterly, or whenever opening hours or staffing change.
+Listen to or read a few calls each week at first, then every quarter, or whenever opening hours or staffing change. Check that morning replies are going out by the deadline you set, because that is the step that slips first.
+
+## Related reads
+
+- [Booking request vs confirmed booking: what is the difference](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference)
+- [Hotel check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
+- [AI receptionist without a PMS: how it works alongside your booking system](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
+- [What is an AI receptionist? A plain-English guide](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide)
 
 ## About this article
 
@@ -134,4 +175,11 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 ## Sources
 
-[Hanas](https://gethanas.com/), read on 21 November 2026. Related Hanas posts are linked above.
+- [GOV.UK: Fire safety in the workplace](https://www.gov.uk/workplace-fire-safety-your-responsibilities)
+- [GOV.UK: Fire safety risk assessment, sleeping accommodation](https://www.gov.uk/government/publications/fire-safety-risk-assessment-sleeping-accommodation)
+- [GOV.UK: Data protection and your business](https://www.gov.uk/data-protection-your-business)
+- [Hanas](https://gethanas.com/), read on 21 November 2026.
+
+Added and re-checked on 13 December 2026: the three GOV.UK pages above. The Hanas page is unchanged from 21 November.
+
+**Last updated: 13 December 2026**
