@@ -63,7 +63,7 @@ An AI voice agent is software that answers a phone call and holds a conversation
 
 - **A caller needs judgement or empathy.** Complaints, weddings and group bookings suit a person.
 - **You need the booking written into your PMS on the call.** Hanas can confirm a booking itself if the owner sets it to, but it does not yet connect to a PMS, so staff enter bookings themselves. Other vendors do offer PMS-connected booking, which we cover in our [comparison of seven AI receptionists](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
-- **Data location matters to you.** Hanas stores transcripts in Ireland and deletes them after 30 days by default, but its speech provider processes calls in the US. It is also an early-access product with no published customer case studies yet.
+- **Data location matters to you.** Hanas stores transcripts in Ireland and deletes them after 30 days by default, but its speech provider processes calls in the US. It is also a new product with no published customer case studies yet.
 
 ## The human answering service: who it suits
 
@@ -123,6 +123,22 @@ Work through these in order. Stop at the first line that clearly describes you.
 
 [Count your missed calls for a week](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) and note what callers asked: that is better evidence than any rule of thumb.
 
+## Do this week
+
+1. List your unstaffed hours and what could happen in them: late arrivals, a locked-out guest, an alarm. Read your fire risk assessment alongside the list.
+2. Count your missed calls for seven days, using [our method](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs), and note what callers asked.
+3. Price your real minutes with the 300-minute figures above and in [the cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+4. Ask every provider, in writing, what an urgent call does, then test it. Our [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) lists the questions.
+5. Try one option for a short period. Hanas offers a 14-day free trial of up to 60 minutes, and TTNC says its service is monthly rolling. The [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows what to test.
+6. Write the guest-facing wording: [what to say at the start of a call](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) and [the phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+
+## What this will not do (the risk nobody mentions)
+
+- No phone service, AI or human, can go to a room. If a guest needs help in the building overnight, only a person on site can give it.
+- Changing night cover without rereading your fire risk assessment can leave a gap. If the assessment assumes someone awake on site, a phone service does not replace them. The role is explained in [what a night auditor is](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one).
+- The prices here cover calls only. They leave out everything else a night porter does, and providers count minutes differently, so compare the job, not the total.
+- An AI agent answers from the information you give it. Hanas can confirm a booking on the owner's rules, but it cannot check live availability without a PMS link, so staff still re-enter bookings. [What an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) sets out the limits.
+
 ## Frequently asked questions
 
 ### Can an AI voice agent replace a night porter?
@@ -133,19 +149,36 @@ Not as a whole. It answers calls and logs requests. It cannot let a guest in, ch
 
 That depends on the product and how you set it up. The Hanas site does not describe emergency handling, so we would not rely on it for one. Ask any vendor what happens to an urgent call, and give guests a direct emergency number in their booking confirmation. Fire and medical emergencies should go to 999.
 
+### Is an answering service cheaper than an AI receptionist?
+
+On published prices, not at moderate volume. For 300 minutes a month TTNC works out at £372.66 and Posh Elegant at £398, against £94 for Hanas Starter, all excluding VAT. A human service takes messages and follows your script, so the work differs. At very low volumes the gap narrows, so measure your calls first.
+
+### Do I need staff on site at night?
+
+That depends on your guests and your fire risk assessment, not on phone cover. GOV.UK says the responsible person must carry out a fire risk assessment where paying guests stay. If yours assumes someone awake on site, a phone service cannot replace them. Read it before changing night cover.
+
+### Can I combine two options?
+
+Yes, and many small hotels do. A common pattern is staff on site when guests need them, with an AI or human service for unstaffed hours and busy overflow. Start with the hours nobody covers, and add cover only where your call log shows missed calls. Our [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) lists what each hour needs.
+
+### Is there a free trial?
+
+Hanas offers a 14-day free trial of up to 60 minutes of calls, and TTNC says its service is monthly rolling, which makes a short test possible. A night porter has no trial, but you can test your call mix first by logging calls for a week. Check each provider's own page for current terms.
+
 ## Related reads
 
 - [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): feature comparison.
 - [What an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026): prices and workings.
-- [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs): measure first.
+- [Out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels): what to cover at night.
 - [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel): call recording and UK GDPR.
-- [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels) and [privacy notice](https://gethanas.com/privacy).
 
 ## Sources
 
 Read on 17 November 2026: [Hanas](https://gethanas.com/); [TTNC telephone answering service](https://ttnc.co.uk/services/telephone-answering-service); [Posh pricing](https://www.posh.com/en-uk/pricing).
 
 UK government and regulators: GOV.UK, [National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates); GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) and [Workplace pensions](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay); GOV.UK, [Fire safety in the workplace](https://www.gov.uk/workplace-fire-safety-your-responsibilities); ICO, [monitoring telephone calls](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/specific-data-protection-considerations-for-different-ways-or-methods-of-monitoring-workers/); [Telecommunications (Lawful Business Practice) Regulations 2000, regulation 3](https://www.legislation.gov.uk/uksi/2000/2699/regulation/3).
+
+Re-checked on 13 December 2026: [GOV.UK, National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates) (£12.71 for ages 21 and over); [GOV.UK, rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) (employer National Insurance 15%); [GOV.UK, fire safety in the workplace](https://www.gov.uk/workplace-fire-safety-your-responsibilities) (mentions bed and breakfast premises); [TTNC](https://ttnc.co.uk/services/telephone-answering-service) (£12.66 a month plus £1.20 a minute); [Telecommunications (Lawful Business Practice) Regulations 2000](https://www.legislation.gov.uk/uksi/2000/2699/regulation/3); [Hanas pricing](https://gethanas.com/pricing).
 
 Our own workings: [What an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
