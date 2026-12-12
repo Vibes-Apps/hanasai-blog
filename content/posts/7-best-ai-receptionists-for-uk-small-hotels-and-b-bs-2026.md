@@ -5,7 +5,7 @@ cover: /blog/images/blog1-best-ai-receptionists-uk-small-hotels.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell, a bar chart and a checkmark.
 date: 2026-11-16
 updated: 2026-12-13
-author: hanas.ai
+author: Hanas.ai
 tags:
   - ai-receptionist
   - hotels-and-bbs
@@ -56,11 +56,11 @@ Currency is as each vendor shows it. Where a page showed "$" without a currency 
 
 ## 1. Hanas: best for small independents who want a public price and control over what the AI decides
 
-Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and either sends a booking request to staff or confirms it automatically, depending on how the owner sets it. When approval stays with staff, they approve or decline by email or in a web dashboard. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out during early access.
+Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and either sends a booking request to staff or confirms it automatically, depending on how the owner sets it. When approval stays with staff, they approve or decline by email or in a web dashboard. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out in stages.
 
 **Why it fits small hotels:** setup starts from your website. Hanas drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live. The price is on the page: from £49 a month on the Starter plan with 150 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £99 for 400 minutes and Premium £199 for 1,000). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
 
-**Limits, plainly:** Hanas does not connect to a PMS yet, so staff enter bookings themselves. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap. If you need PMS write-back today, Hanas is the weaker choice. It is in early access and looking for its first pilot hotels, so there are no customer reviews or case studies yet. As stated in the [privacy and security section of the Hanas website](https://gethanas.com/#trust), call transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. The Hanas [privacy notice](https://gethanas.com/privacy) covers the detail.
+**Limits, plainly:** Hanas does not connect to a PMS yet, so staff enter bookings themselves. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap. If you need PMS write-back today, Hanas is the weaker choice. It is a new product, so there are no customer reviews or case studies yet. As stated in the [privacy and security section of the Hanas website](https://gethanas.com/#trust), call transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. The Hanas [privacy notice](https://gethanas.com/privacy) covers the detail.
 
 **Pricing:** the [Hanas pricing section](https://gethanas.com/#pricing) lists three plans from £49 a month, excluding VAT. See also [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
@@ -122,33 +122,71 @@ HiJiffy sells guest messaging and AI to hotel groups, independent hotels and hos
 - **Sadie:** covers restaurants and hotels, but we could not load a pricing page. See [heysadie.ai](https://heysadie.ai).
 - **Solvea:** positions itself mainly for retail and e-commerce, with no hotel PMS named. See [solvea.cx/pricing](https://solvea.cx/pricing).
 
+## How to choose
+
+Use your own situation to narrow the list before you compare prices. The table below is a starting point, not a ranking.
+
+| If this is true for you | Start with |
+| --- | --- |
+| You want a public price and no PMS link | Hanas, Motel4 or D3x (compare the price unit first) |
+| You need reservations written into your PMS | D3x, Dextr AI or Akia, after a demo; ask exactly what "books" means |
+| You want guest messaging and stated EU hosting | HiJiffy or Conduit, then confirm voice is in your plan |
+| You only want out-of-hours call cover | Any of the above; price your real minutes using the example below |
+
+If a PMS link is the sticking point, read [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system). If you are weighing one vendor against the rest, we have separate guides to [Akia alternatives](https://gethanas.com/blog/akia-alternatives-for-small-hotels-2026), [Canary alternatives](https://gethanas.com/blog/canary-technologies-alternatives-for-independent-hotels-2026), [Dextr AI alternatives](https://gethanas.com/blog/dextr-ai-alternatives-for-small-independent-hotels-2026), [Conduit alternatives](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026) and [PolyAI alternatives](https://gethanas.com/blog/polyai-alternatives-for-hotels-2026).
+
 ## What 300 minutes a month costs on published prices
 
 A worked example, using only published prices and each vendor's own currency (not converted). At 300 minutes of calls a month, Hanas comes to £94 (£49 plus 150 extra minutes at £0.30). For a 20-room hotel, D3x's published prices come to about €200 a month as we read them (€5 × 20 rooms plus €100 for 5 phone hours, which is 300 minutes). The other products either publish no price or do not state minutes per tier, so we cannot compute them. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) sets out the workings and what a price leaves out.
+
+## Do this week
+
+1. Count your missed calls for seven days, using [our method for small hotels](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+2. Pick two or three products from the table and send each the six questions above, in writing.
+3. Price your real minutes with the 300-minute example, using each vendor's own currency and VAT treatment.
+4. Start a free trial where one is offered and place test calls: opening hours, a room rate, and a request outside your policy.
+5. Check your call-recording wording against [what to say at the start of a call](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) and [UK GDPR basics](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check).
+6. Decide who approves bookings and review the first week of calls, following [the one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
+## What this will not do (the risk nobody mentions)
+
+- A list like this does not test anything. We read websites, not call recordings, so a product can read well and still sound poor on the phone. Only your own test calls show that.
+- No product here replaces people for in-person guests, security or on-site emergencies. See [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) for what each option really covers.
+- An AI that confirms bookings automatically only knows what you put in its profile. If your rates or policies are out of date, it can confirm the wrong thing, so keep them current and read [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) before choosing a setting.
+- Data protection stays with you as the hotel. The ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is the place to start.
 
 ## Frequently asked questions
 
 ### What should a small hotel look for in an AI receptionist?
 
-Start with what happens after the call: does a booking land in your PMS, or does staff get a request? Then check the price unit (per room, per minute or per property), where call data is stored, how the vendor sets up your hotel, and what happens when the AI cannot help and how staff are told. The price, setup and data-location checks match questions we asked of every vendor above; how staff are told when the AI cannot help is not covered in the entries, so ask each vendor directly.
+Start with what happens after the call: does a booking land in your PMS, or does staff get a request? Then check the price unit (per room, per minute or per property), where call data is stored, how setup works, and what happens when the AI cannot help. Test it with your own questions before you commit.
 
 ### Do I need PMS integration?
 
-Not necessarily. An AI that does not connect to your PMS, such as Hanas today, or an enquiry-capture tool such as Motel4 works alongside your PMS: staff enter confirmed bookings themselves. PMS integration saves staff time. The vendors that emphasise it, such as Dextr AI and Akia, route pricing through a demo or sales conversation on the pages we read, and D3x describes a demo-led setup, though it publishes a per-room price.
+Not necessarily. An AI that does not connect to your PMS, such as Hanas today, or an enquiry-capture tool such as Motel4, works alongside it: staff enter confirmed bookings themselves. Integration saves staff time, but vendors that emphasise it often route pricing through a demo or sales call. Our guide covers [working without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
 
 ### Does an AI receptionist replace night staff?
 
-Not entirely. It answers calls and takes details. It does not handle in-person guests, security or on-site emergencies. Treat it as call cover, not a replacement for every night duty.
+Not entirely. It answers calls, quotes the rates you enter and takes details or, if you allow it, confirms bookings. It does not greet people in the building, handle security or deal with on-site emergencies. Treat it as call cover, and keep a clear route to a person for anything urgent.
+
+### Can the AI confirm bookings by itself?
+
+It depends on the product and on how the owner sets it up. With Hanas the owner decides: staff approve each request, or Hanas confirms automatically within the rules you set. Other vendors on this list describe booking differently, so ask exactly what is written where. Our guide on [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) explains the trade-off.
+
+### Is there a free trial?
+
+Hanas offers a 14-day free trial that includes 60 minutes of calls, and Motel4 shows a free tier of 30 minutes a month. Dextr AI and Akia point you to a demo or a sales conversation on the pages we read, so ask whether a trial is possible. Trial terms change, so confirm them on each vendor's page.
 
 ### How often is this list updated?
 
-We plan to re-check prices and features at least every 90 days and update the date at the top. If a vendor's price or feature has changed, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
+We plan to re-check prices and features at least every 90 days and update the date at the top. On 13 December 2026 we re-checked the published prices for Hanas, D3x, Motel4 and PolyAI; other details are as read on 15 November 2026. If something is wrong, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
 
 ## Related reads
 
 - [What an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026): published prices, with workings.
 - [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs): measure your own missed calls before you buy.
 - [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel): call recording and UK GDPR.
+- [What is an AI receptionist for hotels?](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide): a plain-English start.
 
 ## About this article
 
@@ -158,10 +196,10 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 
 Vendor pages read on 15 November 2026: [Hanas](https://gethanas.com/), [Motel4](https://motel4.ai), [D3x pricing](https://www.d3x.ai/pricing), [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Dextr AI homepage](https://dextr.ai), [Conduit pricing](https://www.conduit.ai/pricing), [Akia pricing](https://www.akia.com/pricing), [Akia security](https://www.akia.com/security), [HiJiffy pricing](https://www.hijiffy.com/pricing), [HiJiffy security](https://www.hijiffy.com/security-and-compliance), [PolyAI pricing](https://poly.ai/pricing), [My AI Front Desk pricing](https://www.myaifrontdesk.com/pricing), [CallSphere pricing](https://callsphere.ai/pricing), [DialogShift](https://www.dialogshift.com/en), [Canary AI Voice](https://www.canarytechnologies.com/products/ai-voice-hotels), [Sadie homepage](https://heysadie.ai) (pricing page would not load), [Solvea pricing](https://solvea.cx/pricing).
 
+External sources re-checked on 13 December 2026: [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [Hanas pricing](https://gethanas.com/pricing); [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month, €12 per extra hour); [Motel4](https://motel4.ai) ($149, $299 and $599 a month); [PolyAI pricing](https://poly.ai/pricing) ($49 a month).
+
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
 ***
-
-Kopyalarken dikkat: Chat'ten kopyalayınca tablo ve linkler düz metne dönebilir. Sveltia'nın editöründe "Markdown" modunu seçip yapıştırırsan tablo ve linkler korunur.
 
 **Last updated: 13 December 2026**
