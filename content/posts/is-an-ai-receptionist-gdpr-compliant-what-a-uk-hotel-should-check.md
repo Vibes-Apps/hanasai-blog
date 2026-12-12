@@ -4,6 +4,7 @@ description: 'No product is GDPR compliant on its own: your hotel is responsible
 cover: /blog/images/gdpr-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for a document, a check mark, a clock and a phone on a dark teal and violet background
 date: 2026-11-27
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -86,29 +87,65 @@ _What your hotel still has to do_
 
 ## Where Hanas fits
 
-Hanas is in early access, and we have not published detailed legal documents on this page that we can point you to. If you are considering any AI receptionist, including ours, ask the questions above and expect written answers. We will not describe a product as "GDPR compliant" in this article, because the label alone does not tell you what you need to know.
+Hanas is new, and we have not published detailed legal documents on this page that we can point you to. If you are considering any AI receptionist, including ours, ask the questions above and expect written answers. We will not describe a product as "GDPR compliant" in this article, because the label alone does not tell you what you need to know.
+
+## How to choose a vendor on data protection
+
+| If the vendor says | You should |
+| --- | --- |
+| "We are GDPR compliant" | Ask which contract terms, sub-processors and storage locations that covers, in writing |
+| "Our standard terms apply" | Check them against the contract table above |
+| "Data is stored in the cloud" | Ask which countries, and what safeguards apply outside the UK |
+| "We do not record calls" | Ask whether transcripts or summaries are kept, and for how long |
+| Cannot answer in writing | Pause before you sign and compare other options, see [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) |
+
+## Do this week
+
+1. Copy the ten questions above into an email and send them to every vendor you are considering.
+2. Ask for the data processing agreement and read it against the contract table.
+3. Decide what your hotel will record and keep, and for how long.
+4. Draft the spoken notice, using the [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+5. Plan your trial using [the one-week setup plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week), and read [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) if the terms are new.
+
+## What this guide will not do (the risk nobody mentions)
+
+- It will not make you compliant. A checklist is a start; lawful basis, impact assessments and international transfers need an adviser.
+- It cannot judge any vendor's answers for you. A confident reply is not proof, so ask for documents.
+- It is based on ICO guidance that the ICO says is under review, so check the current version.
+- Compliance does not end at signature. Staff access, retention and calls that go wrong still need your attention, for example [out-of-hours calls](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels).
 
 ## Frequently asked questions
 
 ### Is there such a thing as a GDPR-certified AI receptionist?
 
-We have not found a general certification that makes a hotel compliant. The ICO mentions approved codes of conduct and certification schemes as a way a processor can show guarantees, when they are available, but it describes them as something to consider, not a requirement. Check what a vendor means by any badge.
+We have not found a general certification that makes a hotel compliant. The ICO mentions approved codes of conduct and certification schemes as a way a processor can show guarantees, when they are available, but it describes them as something to consider, not a requirement. Check what a vendor means by any badge and ask for the document behind it.
 
 ### Do I need a contract with an AI receptionist vendor?
 
-If the vendor processes personal data on your behalf, the ICO says a written contract covering the Article 28 terms is needed. Ask your adviser how this applies to your set-up.
+If the vendor processes personal data on your behalf, the ICO says a written contract covering the Article 28 terms is needed. This is true whichever vendor you choose, including Hanas. Ask your adviser how it applies to your set-up, and keep the signed contract and your checks on file.
 
 ### Can I use the vendor's standard terms?
 
-Possibly, if they cover the required points. Read them against the list above and ask for changes where they do not.
+Possibly, if they cover the required points. Read them against the contract table above and ask for changes where they do not. A vendor that cannot answer the questions in writing, such as where data is stored or which sub-processors it uses, is telling you something useful before you sign.
 
 ### Does the vendor's own privacy policy cover my hotel?
 
-A vendor's privacy policy describes how the vendor handles data. It does not replace your own notice to callers or your contract with the vendor.
+A vendor's privacy policy describes how the vendor handles data. It does not replace your own notice to callers or your contract with the vendor. Your callers still need to be told what happens to their data; see [the recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call).
 
 ### Does this apply outside the UK?
 
-This guide covers the UK GDPR. Other countries have their own rules, which we have not covered.
+This guide covers the UK GDPR. Other countries have their own rules, which we have not covered. If your hotel takes bookings from the EU or elsewhere, ask an adviser which rules apply. For the wider legal picture of calls and AI in UK hotels, read [is it legal to use an AI receptionist](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
+
+### Should I switch on call recording to be safe?
+
+Not automatically. Recording is a decision with consequences: more data to protect and a notice to give. Decide what you need it for, set a retention period, and limit access. If you do not need recordings or transcripts, ask whether the vendor can turn them off.
+
+## Related reads
+
+- [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel)
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
+- [How to handle foreign-language callers at a small UK hotel](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel)
 
 ## About this article
 
@@ -118,3 +155,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 - ICO, [Contracts and liabilities between controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/), including the pages on what the contract must include and on a controller's responsibilities when using a processor, read on 27 November 2026. The ICO notes this guidance is under review because of the Data (Use and Access) Act.
 - ICO, [Controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/), read on 27 November 2026.
+
+Re-checked on 13 December 2026: the ICO page [What needs to be included in the contract?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/) (Article 28 terms, documented instructions, sub-processors, audits; the ICO says the guidance is under review) and the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/). The Controllers and processors page was read on 27 November 2026 and not re-checked.
+
+**Last updated: 13 December 2026**
