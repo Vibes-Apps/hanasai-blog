@@ -4,6 +4,7 @@ description: We found no reliable benchmark for hotel missed calls. See what HOT
 cover: /blog/images/blog3-missed-calls-small-hotel.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a missed phone call, a clock, a calendar and a service bell.
 date: 2026-11-16
+updated: 2026-12-13
 author: The hanas.ai team
 tags:
   - missed-calls
@@ -76,7 +77,7 @@ A simple log you can copy:
 
 **Revenue at risk = missed booking enquiries × share who would have booked × average booking value**
 
-The first number comes from your log. The second comes from your call-back sample. For the third, use your own average. As one reference point, [VisitBritain reports an average daily rate of £186](https://www.visitbritain.org/research-insights/england-hotel-occupancy-latest) for England hotels in September 2026 (Amadeus data, a series VisitBritain says is in development). That is an England-wide figure, so use your own rate if you know it.
+The first number comes from your log. The second comes from your call-back sample. For the third, use your own average. As one reference point, [VisitBritain reports an average daily rate of £175](https://www.visitbritain.org/research-insights/england-hotel-occupancy-latest) for England hotels in October 2026 (Amadeus data, a series VisitBritain says is in development). That is an England-wide figure, so use your own rate if you know it.
 
 The table below uses an example booking of £330, which is two nights at a round £165 a night. £165 is an example rate, not a market figure. **These are example inputs, not findings.** Your numbers will differ, and none of these is a prediction of what any hotel loses.
 
@@ -99,32 +100,79 @@ Each option has trade-offs, and the right one depends on what your log shows.
 - **Check the legal side first.** Recording calls and using an AI vendor bring data protection duties, which we summarise in [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel)
 - **Online booking and chat.** They shift demand away from the phone, but HOTREC's data shows phone is still a major direct channel, so they do not remove the need to answer it.
 
+| Option | Cost level | What it needs | Works best when |
+| --- | --- | --- | --- |
+| Forward calls to a mobile out of hours | Low; call charges may apply | Someone willing to answer | Few overnight calls and an owner on site |
+| Voicemail greeting and fast call-back | Low | A call-back routine | Callers do leave messages |
+| Human answering service | Varies by provider | A provider and a script | You want a person on the line |
+| AI phone receptionist | Varies by product | Set-up and a review of transcripts | Many calls fall at night or at busy desk times |
+| Online booking and chat | Varies | Changes to your website | Guests prefer to book online |
+
+## How to choose, based on your log
+
+- **Misses cluster overnight.** Look at forwarding, a service or an AI receptionist. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) and [night auditor guide](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one) help you weigh them.
+- **Misses cluster at check-in or breakfast.** Staff are busy, not absent. See [hotel check-in calls](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer) for what guests ask on the way.
+- **Misses include group or long-stay enquiries.** These are worth more than a typical booking, so see [group booking enquiries by phone](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels).
+- **Few misses.** You may need nothing more than a better voicemail greeting and a call-back habit.
+
+## Do this week
+
+1. Day 1: set up the log above and tell staff why you are counting.
+2. Days 1 to 7: log every missed call, including the time and day. Include a weekend.
+3. Day 8: remove noise, then call back five to ten unknown numbers and ask what they wanted.
+4. Day 8: work out revenue at risk with the formula, using your own figures.
+5. Day 9: choose one change from the table above and test it for two weeks. If you try an AI receptionist, follow our [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
+## What this will not tell you
+
+- It will not show callers who hung up before the phone rang out, so your log may undercount.
+- It will not give a typical figure for UK hotels. HOTREC’s data is European and does not name the UK separately.
+- The revenue table uses example numbers. It shows a range, not what any hotel loses.
+- It will not tell you whether a caller would have chosen you. Your call-back sample is the nearest evidence.
+
 ## Frequently asked questions
 
 ### What share of hotel bookings come by phone?
 
-About one in seven overnight stays in HOTREC's 2025 data, with an earlier edition showing slightly more. The UK is not broken out separately, and the study measures how bookings arrive, not whether your own phone is answered.
+About one in seven overnight stays in HOTREC’s 2025 data, with an earlier edition showing slightly more. The UK is not broken out separately, and the study measures how bookings arrive, not whether your own phone is answered. Treat it as context for your own count.
 
 ### How many missed calls is normal for a small hotel?
 
-We found no credible benchmark, so we cannot give a normal figure. Count your own for a week using the method above.
+We found no credible benchmark, so we cannot give a normal figure. Count your own for a week using the method above, include a weekend, and note when the misses happen. That pattern tells you more about the right fix than any industry average would.
 
 ### Do callers leave voicemails?
 
-We found no independent hotel figure. You can estimate it yourself by comparing the voicemails you receive with the missed calls in your log.
+We found no independent hotel figure. You can estimate it yourself by comparing the voicemails you receive with the missed calls in your log. If few callers leave a message, most of your missed calls are invisible to you, and your revenue-at-risk estimate may be too low.
 
 ### Does a missed call always mean a lost booking?
 
-No. Some callers email or call back. That is why the table above shows a range of conversion rates and why we call the result revenue at risk.
+No. Some callers email, call back or book online instead. That is why the table above shows a range of conversion rates and why we call the result revenue at risk, not lost revenue. Your call-back sample is the best way to narrow the range.
+
+### How do I work out revenue lost to missed calls?
+
+Multiply your missed booking enquiries by the share who would have booked and by your average booking value. Take the first figure from your log, the second from your call-back sample and the third from your own rates. Treat the answer as revenue at risk, not profit.
+
+### Should a small hotel use an AI receptionist?
+
+It depends on when your calls are missed and what your staff can cover. Measure first, then compare options. If you consider one, read [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) and check the [call recording rules](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call). Then trial it on your own number and read the transcripts before you commit.
+
+## Related reads
+
+- [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel)
+- [How to handle foreign-language callers at a small UK hotel](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel)
+- [AI receptionist for B&Bs and guest houses](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk)
+- [What an AI receptionist costs a UK hotel in 2026](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026)
 
 ## Sources
 
 - HOTREC, [European Hotel Distribution Study 2026](https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf) (full study, tables of weighted values 2025), and its [executive summary](https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/executive-summary_european-hotel-distribution-study-2026_hotrec.pdf), published September 2026.
 - HOTREC, [European Hotel Distribution Study 2024](https://www.hotrec.eu/media/static/files/import/all_news_2024_2024_21/hotrec-distribution-study-2024.pdf) (tables of weighted values 2023).
-- VisitBritain, [England hotel occupancy latest](https://www.visitbritain.org/research-insights/england-hotel-occupancy-latest) (September 2026, published 29 October 2026).
+- VisitBritain, [England hotel occupancy latest](https://www.visitbritain.org/research-insights/england-hotel-occupancy-latest) (October 2026, published 26 November 2026, read on 13 December 2026).
 
 HOTREC table references: the weighted channel shares are in the "Market shares of distribution channels in Europe" tables, page 22 of the 2024 study and page 16 of the 2026 study.
 
 ## About this article
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every figure links to its source, we label estimates and examples, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
+
+**Last updated: 13 December 2026**
