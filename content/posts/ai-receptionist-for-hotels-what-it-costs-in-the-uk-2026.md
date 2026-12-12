@@ -5,7 +5,7 @@ cover: /blog/images/blog2-ai-receptionist-hotel-cost-uk.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a pound sign, a phone, a price tag and a clock.
 date: 2026-11-16
 updated: 2026-12-13
-author: Hanas team
+author: Hanas.ai
 tags:
   - ai-receptionist
   - hotels-and-bbs
@@ -115,6 +115,20 @@ Illustrative cost for 300 minutes a month on the same basis as the table above: 
 - **You need a human voice for complex enquiries.** Weddings, group bookings and unusual requests may suit a person better.
 - **Call volume is high.** Usage-based plans scale with minutes, so a busy line can cost more than a flat plan.
 
+## How to choose
+
+Start from your own situation, then price the row that fits.
+
+| Your situation | What to price first |
+| --- | --- |
+| A handful of missed calls a month | A voicemail greeting and a call-back habit; measure before you buy |
+| Mostly night or out-of-hours calls | A usage-based plan; price 150 to 600 minutes a month |
+| A busy line with steady daily calls | A higher tier or flat plan; compare the rate after included minutes |
+| Bookings must be written into your PMS | Vendors that name your PMS; expect a demo and a quote |
+| Complex enquiries (weddings, groups) | A person first; use AI for overflow and out-of-hours |
+
+For a three-way comparison of AI, answering services and night staff, read [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel). For features rather than prices, see [our list of seven products](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) and the vendor guides to [Akia](https://gethanas.com/blog/akia-alternatives-for-small-hotels-2026), [Canary](https://gethanas.com/blog/canary-technologies-alternatives-for-independent-hotels-2026), [Dextr AI](https://gethanas.com/blog/dextr-ai-alternatives-for-small-independent-hotels-2026) and [PolyAI](https://gethanas.com/blog/polyai-alternatives-for-hotels-2026). If a PMS link matters, read [working without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
+
 ## How to get a real quote
 
 Ask each vendor the same five questions and write down the answers:
@@ -125,26 +139,54 @@ Ask each vendor the same five questions and write down the answers:
 4. What happens at the end of included minutes: do calls stop, or do they keep being answered at the overage rate?
 5. Can I cancel monthly?
 
+## Do this week
+
+1. Count your missed calls for seven days, using [our method](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+2. Note the usual call length and your busiest two hours, so you can estimate monthly minutes.
+3. Copy the worked-examples table into a sheet, add your own minutes and room count, and fill in the two or three products you shortlist.
+4. Send each vendor the five quote questions above and keep the written answers.
+5. Start a free trial where one is offered. Hanas gives 14 days or 60 minutes, whichever comes first. The [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows what to test.
+6. Before going live, check your wording against [the call recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call), then compare real minutes with your estimate.
+
+## What this will not do (the risk nobody mentions)
+
+- A price comparison is not a quality comparison. The cheapest plan can still sound worse on the phone, so test calls matter more than the table.
+- Your minutes are hard to predict. The first month often differs from the estimate, which is why we show ranges and examples rather than one number.
+- Our night-cover workings are estimates from GOV.UK rates. They leave out holiday cover, recruitment and training, and real payroll will differ. An AI is also not a swap for the in-person duties covered in [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide).
+- A smaller bill does not remove your own time: setting up, reviewing calls and keeping rates current are still jobs for someone on your team.
+
 ## Frequently asked questions
 
 ### Is an AI receptionist cheaper than a night porter?
 
-On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover. For comparison, the Hanas examples above come to £49 to £149 a month (£588 to £1,788 a year) for 150 to 600 minutes, while PolyAI Essentials ($49 to $154) and My AI Front Desk ($79 to $179) cost similar sums in dollars over the same minutes. This is not a like-for-like comparison: an AI answers calls only, so it does not replace the other things a night porter does.
+On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover, against £588 to £1,788 a year for the Hanas examples above. It is not like-for-like, because an AI answers calls only and does not look after guests in the building.
 
 ### Is the Hanas price fixed?
 
-Hanas lists three plans on its pricing page, all excluding VAT: Starter £49 a month (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20). Hanas says it gives 30 days’ notice of any price change. We re-checked the page on 13 December 2026 and will update this article and its date if the prices change.
+Hanas lists three plans on its pricing page, all excluding VAT: Starter £49 a month (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20). It says it gives 30 days' notice of price changes. We re-checked the page on 13 December 2026 and will update this article if prices change.
+
+### How many minutes will a small hotel use?
+
+We cannot give a reliable figure, and we have not found a published one we would trust. It depends on call volume and call length. Count calls for a week, multiply by average length and add a margin, then let a free trial show real usage. Our guide to [missed calls](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) explains the method.
+
+### What is not included in the monthly price?
+
+Often VAT, setup, telephony, overage and PMS integration. Hanas shows prices excluding VAT, HiJiffy lists a one-off setup fee per five properties, and several vendors charge extra after the included minutes. Ask each vendor for a total for your room count and minutes, including VAT, in writing before you sign.
+
+### Is there a free trial?
+
+Hanas offers a 14-day free trial with 60 minutes of calls, and Motel4 shows a free tier of 30 minutes a month. For other vendors the pages we read gave no price or pointed to sales, so ask whether a trial is possible. Trial terms change, so check each vendor's own page first.
 
 ### How often is this article updated?
 
-We plan to re-check prices at least every 90 days, and whenever our own pricing changes. If a price here is out of date, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
+We plan to re-check prices at least every 90 days, and whenever our own pricing changes. On 13 December 2026 we re-checked the Hanas, D3x, Motel4 and PolyAI figures and the GOV.UK pay and National Insurance rates. If a price is out of date, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
 
 ## Related reads
 
 - [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): the feature comparison.
 - [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs): work out what your own missed calls cost.
 - [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel): call recording and UK GDPR.
-- [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels) and [Hanas vs Dextr AI](https://gethanas.com/compare/dextr).
+- [Out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels): decide what to cover at night.
 
 ## About this article
 
@@ -155,6 +197,8 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 Vendor pricing pages, all checked 15 November 2026: [Hanas](https://gethanas.com/), [PolyAI](https://poly.ai/pricing), [D3x](https://www.d3x.ai/pricing), [Conduit](https://www.conduit.ai/pricing), [Motel4](https://motel4.ai), [My AI Front Desk](https://www.myaifrontdesk.com/pricing), [CallSphere](https://callsphere.ai/pricing), [HiJiffy](https://www.hijiffy.com/pricing), [DialogShift](https://www.dialogshift.com/en), [TTNC](https://ttnc.co.uk/services/telephone-answering-service), [Posh](https://www.posh.com/en-uk/pricing), [Connect Communications](https://www.connect-communications.co.uk/cost-calculator/call-answering-service-costs/).
 
 UK pay and employer costs: GOV.UK, [National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates); GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027); GOV.UK, [Workplace pensions](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay); Jooble, [night porter salary page](https://uk.jooble.org/salary/night-porter), 11 November 2026.
+
+Re-checked on 13 December 2026: [GOV.UK, National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates) (£12.71 for ages 21 and over); [GOV.UK, rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) (employer National Insurance 15%); [Hanas pricing](https://gethanas.com/pricing); [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month, €12 per extra hour); [Motel4](https://motel4.ai) ($149, $299, $599); [PolyAI](https://poly.ai/pricing) ($49 a month).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
