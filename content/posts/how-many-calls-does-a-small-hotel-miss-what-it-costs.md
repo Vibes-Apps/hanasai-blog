@@ -5,7 +5,7 @@ cover: /blog/images/blog3-missed-calls-small-hotel.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a missed phone call, a clock, a calendar and a service bell.
 date: 2026-11-16
 updated: 2026-12-13
-author: The hanas.ai team
+author: Hanas.ai
 tags:
   - missed-calls
   - hotels-and-bbs
