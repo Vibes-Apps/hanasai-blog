@@ -4,6 +4,7 @@ description: 'How to greet callers at a small hotel: the four things a good open
 cover: /blog/images/greeting-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a phone, a document, a check mark and a shield
 date: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -98,27 +99,56 @@ _Four parts of a greeting_
 6. Under about fifteen seconds.
 7. Tested by someone who did not write it.
 
+## How to choose your greeting
+
+| Situation | Greeting should include |
+| --- | --- |
+| Staff answering, desk open | Hotel name, your name, "How can I help?" |
+| AI answering at any hour | Hotel name, "AI receptionist", recording notice if recorded |
+| Desk closed, AI answering | The above, plus when the desk reopens and what the AI can do |
+| Caller wants a person | A clear next step: transfer, call-back or a note for the morning |
+
+## Do this week
+
+1. Write your greeting in one sentence per job: name, speaker, notice, offer.
+2. Ring your own number at three times of day and listen as a stranger would.
+3. Decide what happens when a caller asks for a person, and write it down.
+4. If you use an AI, run through the data-protection questions in [is an AI receptionist GDPR compliant](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check).
+
+## What this guide will not do (the risk nobody mentions)
+
+- It does not settle the law. We have not found a settled rule for every hotel call and do not present the advice as a legal requirement. See [is it legal to use an AI receptionist at a UK hotel](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
+- A good greeting does not make a poor system good. If the AI cannot answer well, a clear opening only makes that obvious sooner.
+- It does not decide how much your system may do on a call. Whether it confirms bookings or hands them to staff is an owner setting; see [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+
 ## Frequently asked questions
 
 ### Do I have to say a call is recorded?
 
-Our recording-notice post sets out what we read on the subject and what we did not. Check your own position, and take advice if unsure.
+Our recording-notice post sets out what we read on the subject and what we did not. In short, people should be told how their personal data is used, and a recording is personal data. Check your own position and take advice if unsure; this is not legal advice. See [call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call).
 
 ### Is it rude for an AI to answer a hotel phone?
 
-It depends on the caller's expectations. Saying clearly at the start that it is an AI, and handing over to a person when needed, avoids most of the awkwardness.
+It depends on the caller's expectations. Saying clearly at the start that it is an AI, and handing over to a person when needed, avoids most of the awkwardness. A short, honest greeting and a quick route to a human usually matter more than whether the voice sounds friendly.
 
 ### Should the AI have a name?
 
-A name is fine if it does not suggest a human. "AI receptionist" on its own is simple and clear.
+A name is fine if it does not suggest a human. "AI receptionist" on its own is simple and clear. If you give it a name, say it in the same sentence as "AI", for example "I'm Nova, the hotel's AI receptionist", so the caller never has to guess what they are speaking to.
 
 ### What if the caller asks for a person?
 
-Decide in advance what happens: a call-back request, a transfer to an on-call contact, or a note for the morning. The AI should say which.
+Decide in advance what happens: a call-back request, a transfer to an on-call contact, or a note for the morning. The AI should say which, in one sentence, and never leave the caller guessing. The [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) shows how to set these rules.
 
 ### Should the greeting be in several languages?
 
-Only if the system can really continue in those languages. See our guide to [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel).
+Only if the system can really continue in those languages. Offering a greeting in a language the tool cannot follow is worse than a clear English greeting with a hand-over. See our guide to [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) for what to promise.
+
+## Related reads
+
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [How to handle foreign-language callers at a small UK hotel](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel)
+- [How to set up an AI receptionist in one week](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week)
+- [What is an AI receptionist for hotels?](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide)
 
 ## About this article
 
@@ -127,3 +157,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 ## Sources
 
 [Hanas](https://gethanas.com/), read on 24 November 2026. Related Hanas posts are linked above.
+
+Checked on 13 December 2026: the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data and calls it a key transparency requirement (the ICO notes the guidance is under review following the Data (Use and Access) Act), and [Hanas pricing](https://gethanas.com/pricing) for plans and the 14-day trial.
+
+**Last updated: 13 December 2026**
