@@ -4,8 +4,8 @@ description: A plain-English guide to UK call recording, UK GDPR, automated deci
 cover: /blog/images/blog4-ai-receptionist-uk-hotel-legal.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a shield with a checkmark, a padlock, a document and a phone.
 date: 2026-11-16
-updated: 2026-11-24
-author: The hanas.ai team
+updated: 2026-12-13
+author: Hanas.ai
 tags:
   - ai-receptionist
   - hotels-and-bbs
@@ -110,23 +110,56 @@ The PCI Security Standards Council's [FAQ on audio recordings](https://www.pcise
 
 For price questions to ask as well, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
+## How to choose: what to do first
+
+| Your question | First step | Where to look |
+| --- | --- | --- |
+| Can I record calls? | Add a spoken notice and a privacy notice line | Recording notice guide above, [recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) |
+| Is my vendor a processor? | Ask for a data processing agreement | [GDPR checklist](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) |
+| Where does data go? | Ask for countries and sub-processors in writing | Vendor privacy notice |
+| Do I let it confirm bookings? | Decide deliberately and document the setting | [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) |
+| Who covers when it cannot help? | Name a person and a callback rule | [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) |
+
+## Do this week
+
+1. Write down which calls you want handled, and which must always reach a person.
+2. Send the vendor questions above to every vendor on your shortlist.
+3. Draft the spoken notice and add a line about calls and the AI to your guest privacy notice.
+4. Decide your retention period for recordings and transcripts.
+5. Book 30 minutes with an adviser to review the points we flagged as unverified, and plan a trial using [the one-week setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
+## What this guide will not do (the risk nobody mentions)
+
+- It will not give legal advice. We are a software company, not a law firm, and we flag our own interpretations as unverified.
+- It does not cover lawful basis, which we did not research, or every EU rule.
+- Many cited ICO pages are under review, so a statement here may be out of date when you read it.
+- Following it does not make a hotel compliant. Your contract, notices and settings decide that. For a plain-English start, read [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide).
+
 ## Frequently asked questions
 
 ### Do I have to tell callers I am recording?
 
-The ICO's monitoring guidance says you must tell people you are recording and why, and calls a recorded message good practice. That page is about workers, and we found no customer-specific ICO page, so the safe approach is a clear message at the start of every call.
+The ICO's monitoring guidance says you must tell people you are recording and why, and calls a recorded message good practice. That page is about workers, and we found no customer-specific ICO page, so the safe approach is a clear message at the start of every call. See [call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) for wording.
 
 ### Do I need a DPIA?
 
-The ICO lists innovative technologies as a possible trigger, usually alongside another criterion. We found no primary source answering this for a hotel's AI call handling, so work through the ICO's DPIA page for your own situation.
+The ICO lists innovative technologies as a possible trigger, usually alongside another criterion. We found no primary source answering this for a hotel's AI call handling, so work through the ICO's DPIA page for your own situation and write down your decision, whichever way it goes. A qualified adviser can confirm it.
 
 ### Does the EU AI Act apply to a UK hotel?
 
-We cannot say for certain. Article 50, as worded, places the transparency duty on providers. If you take bookings from EU guests, ask your vendor how it complies, and check the current official text.
+We cannot say for certain. Article 50, as worded, places the transparency duty on providers of AI systems. If you take bookings from EU guests, ask your vendor how it complies, and check the current official text rather than relying on a reproduction, including the one we read.
 
 ### Is Hanas compliant with UK GDPR?
 
-Compliance depends on how a hotel uses a product as well as on the product. We describe our practices above, but we are not able to certify any hotel's compliance and this article is not legal advice.
+Compliance depends on how a hotel uses a product as well as on the product. We describe our practices above, but we are not able to certify any hotel's compliance and this article is not legal advice. Ask us the same questions as any vendor; [the GDPR checklist](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) lists them.
+
+### Should the AI tell callers it is an AI?
+
+We found no UK primary source that requires it, but we recommend saying so in the first sentence, because the ICO treats undisclosed AI as a transparency risk and callers feel misled when they find out later. Our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) has sample wording.
+
+### Can an AI confirm bookings without breaking the rules?
+
+Whether a booking-request tool falls under the automated decision rules is untested, and our reading is unverified. The owner can set Hanas to leave decisions with staff or to confirm automatically, so choose deliberately and keep a person in control of unusual cases. See [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 
 ## Sources
 
@@ -141,11 +174,17 @@ All pages were read on 15 November 2026.
 
 ## Related reads
 
-- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): compares vendors, including where each says it stores data.
-- [What an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026): published prices, with workings.
-- [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs): measure the problem before you choose a fix.
-- [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels)
+- [Is an AI receptionist GDPR compliant? What a UK hotel should check](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check)
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [Hotel phone greeting: what to say and why an AI should say it is an AI](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai)
+- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026)
 
 ## About this article
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every regulatory claim links to a primary source, we label our own interpretations, we say where we found no source, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
+
+## Sources re-checked on 13 December 2026
+
+These primary pages were fetched again today and still say what is described above: [Lawful Business Practice Regulations 2000, regulation 3](https://www.legislation.gov.uk/uksi/2000/2699/regulation/3) (all reasonable efforts to inform users of the system), [Data (Use and Access) Act 2025, section 80](https://www.legislation.gov.uk/ukpga/2025/18/section/80) (Articles 22A to 22D), the [commencement regulations](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made) (5 February 2026), the ICO page on [what a processor contract must include](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/) and the PCI SSC [FAQ 1210](https://www.pcisecuritystandards.org/faqs/1210/). Other sources are as read on 15 November 2026.
+
+**Last updated: 13 December 2026**
