@@ -4,6 +4,7 @@ description: Published prices for AI phone receptionists, compared with UK night
 cover: /blog/images/blog2-ai-receptionist-hotel-cost-uk.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a pound sign, a phone, a price tag and a clock.
 date: 2026-11-16
+updated: 2026-12-13
 author: Hanas team
 tags:
   - ai-receptionist
@@ -31,7 +32,7 @@ All figures are from the vendor's own pricing page, checked on 15 November 2026.
 
 | Product | Published price | What the page says is included | Unit |
 | --- | --- | --- | --- |
-| [Hanas](https://gethanas.com/#pricing) | £49 a month, then £0.30 a minute | 150 minutes (early-access price, excluding VAT) | Flat plus per minute |
+| [Hanas](https://gethanas.com/#pricing) | Starter: £49 a month, then £0.30 a minute | 150 minutes (Starter plan, excluding VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Flat plus per minute |
 | [PolyAI](https://poly.ai/pricing) | $49 a month (Essentials) | 250 minutes, then 30 cents a minute | Flat plus per minute |
 | [PolyAI](https://poly.ai/pricing) | $199 a month (Plus) | 1,000 minutes, then 25 cents a minute | Flat plus per minute |
 | [D3x](https://www.d3x.ai/pricing) | €5 per room a month, plus phone AI at €100 a month | 5 hours of phone AI, then €12 per extra hour | Per room plus hours |
@@ -67,9 +68,9 @@ These use only the published figures above, in the vendor's own currency. They s
 | --- | --- | --- | --- |
 | 150 | £49 | $49 | $79 |
 | 300 | £94 | $64 | $104 |
-| 600 | £184 | $154 | $179 |
+| 600 | £149 | $154 | $179 |
 
-Workings: Hanas is £49 plus £0.30 for each minute beyond 150. PolyAI Essentials is $49 plus $0.30 beyond 250. My AI Front Desk is $79 plus $0.25 beyond 200. Currencies differ (£, $) and are not converted, so compare the shape of each plan, not the numbers. VAT or sales tax is stated only for Hanas (excluded); for the others it is not stated.
+Workings: Hanas is Starter at £49 plus £0.30 for each minute beyond 150; at 600 minutes the Pro plan (£99 for 400 minutes, then £0.25) is cheaper, so the 600-minute figure uses Pro: £99 plus 200 × £0.25 = £149. PolyAI Essentials is $49 plus $0.30 beyond 250. My AI Front Desk is $79 plus $0.25 beyond 200. Currencies differ (£, $) and are not converted, so compare the shape of each plan, not the numbers. VAT or sales tax is stated only for Hanas (excluded); for the others it is not stated.
 
 **Per-room and per-unit plans** scale with property size, not call volume. A 20-room hotel on D3x's published Independent and SMB price would pay €5 × 20 = €100 a month for the platform. Phone AI is priced separately at €100 a month for five hours. As we read the page, that is about €200 a month at five hours of calls. At ten hours it is €100 platform + €100 phone AI + 5 extra hours × €12 = €260. Confirm the total with the vendor. A 20-unit hotel on Conduit's per-unit plans would pay $360 (Messaging), $600 (Guest) or $960 (Full Suite) a month, against $899 for the flat Startup plan. How many credits a voice minute uses is not stated.
 
@@ -128,11 +129,11 @@ Ask each vendor the same five questions and write down the answers:
 
 ### Is an AI receptionist cheaper than a night porter?
 
-On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover. For comparison, the Hanas examples above come to £49 to £184 a month (£588 to £2,208 a year) for 150 to 600 minutes, while PolyAI Essentials ($49 to $154) and My AI Front Desk ($79 to $179) cost similar sums in dollars over the same minutes. This is not a like-for-like comparison: an AI answers calls only, so it does not replace the other things a night porter does.
+On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover. For comparison, the Hanas examples above come to £49 to £149 a month (£588 to £1,788 a year) for 150 to 600 minutes, while PolyAI Essentials ($49 to $154) and My AI Front Desk ($79 to $179) cost similar sums in dollars over the same minutes. This is not a like-for-like comparison: an AI answers calls only, so it does not replace the other things a night porter does.
 
 ### Is the Hanas price fixed?
 
-£49 a month with 150 minutes, then £0.30 a minute, is the current early-access price, excluding VAT. It may change, and when it does we update this article and the date at the top.
+Hanas lists three plans on its pricing page, all excluding VAT: Starter £49 a month (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20). Hanas says it gives 30 days’ notice of any price change. We re-checked the page on 13 December 2026 and will update this article and its date if the prices change.
 
 ### How often is this article updated?
 
@@ -156,3 +157,5 @@ Vendor pricing pages, all checked 15 November 2026: [Hanas](https://gethanas.com
 UK pay and employer costs: GOV.UK, [National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates); GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027); GOV.UK, [Workplace pensions](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay); Jooble, [night porter salary page](https://uk.jooble.org/salary/night-porter), 11 November 2026.
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+**Last updated: 13 December 2026**
