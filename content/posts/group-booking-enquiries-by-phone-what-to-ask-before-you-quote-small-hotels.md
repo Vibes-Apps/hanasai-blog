@@ -4,6 +4,7 @@ description: A group enquiry can fill several rooms in one call. The questions a
 cover: /blog/images/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist at a desk in a dark teal and violet setting
 date: 2026-12-12
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -89,30 +90,72 @@ Many group enquiries are lost not because the price was wrong but because nobody
 
 A group enquiry is often made by one organiser who is ringing several hotels. If your phone goes to voicemail, they may simply try the next one. Think through who covers the phone when the team is busy with check-ins or the hotel is closed, and how you will return missed calls. For any call you cannot take, ring back the same day and note the details.
 
-This is one of the problems an AI receptionist like Hanas is designed for. It can answer calls and messages around the clock, ask your standard questions and record the answers, and the owner decides how much it handles on its own, including whether a booking is confirmed automatically or passed to staff. Hanas is in early access, and what it connects to is something to check on our site or with us rather than assume from this guide.
+This is one of the problems an AI receptionist like Hanas is designed for. It can answer calls and messages around the clock, ask your standard questions and record the answers, and the owner decides how much it handles on its own, including whether a booking is confirmed automatically or passed to staff. Hanas is new, and what it connects to is something to check on our site or with us rather than assume from this guide.
+
+## How to decide what to do with a group enquiry
+
+| Situation | What to do |
+| --- | --- |
+| Below your group threshold | Handle as a normal booking, see [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) |
+| At or above your threshold | Run the question list, check availability, send a written quote |
+| Caller refuses to give details | Offer to email your questions and a rough guide to what you need to quote |
+| Enquiry arrives out of hours | Capture the details and ring back the next morning, see the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) |
+| Caller does not speak English well | Slow down, confirm by email, see [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) |
+
+## Do this week
+
+1. Write your group threshold and your standard terms (deposit, cancellation, names list) on one page.
+2. Print the six questions above and keep them by the phone.
+3. Draft a written quote template with the five items listed earlier.
+4. For seven days, note every group-style enquiry and every missed call, using [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+5. Decide who rings back missed callers the same day, and how a greeting should sound, using [the phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai).
+
+## What this guide will not do (the risk nobody mentions)
+
+- It does not give prices, deposit levels or cancellation terms. Those depend on your hotel, and unfair terms may not be binding on consumers.
+- It is general practice, not tested advice: we have not run group bookings.
+- It does not cover groups booking as a business. Check how your terms apply and ask an adviser.
+- A script cannot replace judgement. If the group sounds unusual (late arrival times, many unnamed guests, pressure to confirm now), slow down and ask for details in writing.
 
 ## Frequently asked questions
 
 ### Should a small hotel quote a group price over the phone?
 
-It is usually safer to take the details, check availability and send a written quote. A price given before you have checked can be hard to change.
+It is usually safer to take the details, check availability and send a written quote. A price given before you have checked can be hard to change, and the organiser may be comparing several hotels, so a quick, accurate written reply the same day often works better than a rushed figure.
 
 ### How many rooms make a group booking?
 
-There is no fixed rule. Choose a threshold that suits your size, such as a set number of rooms, and use a group routine at or above it.
+There is no fixed rule. Choose a threshold that suits your size, such as a set number of rooms, write it down, and use the group routine at or above it. Below it, treat the enquiry like any other booking, as set out in [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ### Should we take a deposit for a group?
 
-That is your decision and depends on your terms and the booking. Whatever you choose, state it clearly in the written quote. Check your terms with a qualified adviser if you are unsure.
+That is your decision and depends on your terms and the booking. Whatever you choose, state the amount, the due date and the refund conditions clearly in the written quote. Terms must be fair to consumers, so check them with a qualified adviser if you are unsure. This is not legal advice.
 
 ### How long should we hold rooms for a group?
 
-Decide a period you are comfortable with, tell the organiser, and put it in writing. Release the rooms if you do not hear back.
+Decide a period you are comfortable with, tell the organiser, and put it in writing with the quote. Release the rooms if you do not hear back, and say so in your follow-up message. A short, stated hold is easier to defend than an open-ended one.
 
 ### What if the group changes size later?
 
-Say in your terms how changes are handled and by when the final numbers must be confirmed.
+Say in your terms how changes are handled and by when the final numbers or names list must be confirmed. Agree who can change the booking, usually the organiser only, so you are not taking changes from several people on different calls.
+
+### Can an AI receptionist take a group enquiry?
+
+It can answer, ask your standard questions and record the answers, so the call is not lost. For a group, set it to pass the enquiry to staff rather than quote or confirm, because the stakes are higher. See [how an AI receptionist works](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide).
+
+## Related reads
+
+- [Out-of-hours call handling checklist for small hotels](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels)
+- [Hotel check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
+- [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
+- [How to set up an AI receptionist in one week](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week)
 
 ## About this article
 
 Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any product for this guide, and we do not claim figures about group booking behaviour. More about us: [About Hanas](https://gethanas.com/about).
+
+## Sources
+
+Checked on 13 December 2026: [Consumer Rights Act 2015, section 62 (requirement for contract terms and notices to be fair)](https://www.legislation.gov.uk/ukpga/2015/15/section/62), which says an unfair term of a consumer contract is not binding on the consumer, and the GOV.UK guide [Data protection and your business](https://www.gov.uk/data-protection-your-business), which says you must tell people who you are and how you will use their information when you collect personal data, such as an organiser's name and phone number. Neither is legal advice.
+
+**Last updated: 13 December 2026**
