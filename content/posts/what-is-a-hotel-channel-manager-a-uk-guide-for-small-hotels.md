@@ -4,6 +4,7 @@ description: A channel manager keeps your rooms and rates in step across booking
 cover: /blog/images/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist at a desk in a dark teal and violet setting
 date: 2026-11-28
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -84,7 +85,9 @@ Vendors charge in different ways: a monthly subscription, a fee per room or per 
 
 A channel manager covers online channels only. Guests who ring, message on WhatsApp or Instagram, or start on a booking site and then call with a question are outside it. If those enquiries are handled by hand, they are the ones most likely to be missed when the team is busy or the hotel is closed.
 
-That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas is in early access, and which systems it connects to is something to confirm on our site or with us rather than assume from this guide.
+That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide.
+
+Typical calls include [check-in questions](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer), [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) and [group enquiries](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels), none of which a channel manager touches.
 
 ## A simple way to decide
 
@@ -94,28 +97,64 @@ That is the gap an AI receptionist like Hanas is built for: it can answer calls 
 4. If you shortlist a product, ask the questions in the table above and get the answers in writing.
 5. Test it with a real booking and a rate change, then check every channel.
 
+## Do this week
+
+1. List every site that sells your rooms and note which ones you update by hand.
+2. Count how many manual updates you made last month and how many were late; this tells you whether you need a channel manager at all.
+3. Check whether your PMS already includes one; our [PMS guide](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) shows what to look for.
+4. Shortlist two vendors and ask the questions in the table above, in writing.
+5. Run a test: change a rate and close one night, then check every channel within the time the vendor promises.
+6. Decide who checks channels after a rate change, and put it on the weekly list.
+
+## What this will not do (the risk nobody mentions)
+
+- A channel manager does not guarantee you will never double-book. Updates can lag or fail, and phone and walk-in bookings still need to reach your PMS.
+- It does not take bookings on your own website. That is the job of the [booking engine](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels).
+- It does not change what the online travel agents charge you or how they rank you. The CMA has set principles for hotel booking sites on pricing and ranking, but your contract with each channel is still yours to read.
+- It does not answer the phone. Guests who ring or message outside the channels are a separate gap; see [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+
 ## Frequently asked questions
 
 ### Is a channel manager the same as a booking engine?
 
-No. A booking engine takes bookings on your own website. A channel manager distributes availability and rates to other channels such as OTAs. Some products offer both.
+No. A booking engine takes bookings on your own website. A channel manager distributes availability and rates to other channels such as online travel agents and brings their bookings back. Some products offer both, so check which job each part does and who looks after the connection to your PMS.
 
 ### Does a channel manager stop double bookings?
 
-It reduces the risk by updating every channel after a booking, but it cannot guarantee it. Updates can lag or fail, and bookings by phone or in person still need to reach your PMS.
+It reduces the risk by updating every channel after a booking, but it cannot guarantee it. Updates can lag or fail, and bookings by phone or in person still need to reach your PMS. Check your channels after every rate change, and test with a real booking.
 
 ### Does a small hotel need a channel manager?
 
-Not always. If you sell on one or two sites and rooms rarely sell out, manual updates may be enough. It matters more as the number of channels grows.
+Not always. If you sell on one or two sites and rooms rarely sell out, manual updates may be enough. It matters more as the number of channels grows or when weekends sell out, because that is when a missed update becomes an overbooking.
 
 ### Do I still need a PMS?
 
-Yes, in most cases. A channel manager moves availability and bookings between sites; the PMS is where reservations and guest records are kept and your team works.
+Yes, in most cases. A channel manager moves availability and bookings between sites; the PMS is where reservations and guest records are kept and your team works. See [booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference) for how the three fit together.
 
 ### How much does a channel manager cost?
 
-It depends on the vendor, the number of rooms and channels, and whether it is bundled. Ask for a yearly total in writing.
+It depends on the vendor, the number of rooms and channels, and whether it is bundled into a PMS. We do not quote prices because they change. Ask for a yearly total in writing, including set-up, channel connections, any per-booking charge and what happens if you leave.
+
+### What about guests who phone or message instead?
+
+A channel manager only covers online channels. Calls and messages need their own plan, especially out of hours; the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) is a good start, and [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how a phone tool can sit alongside your systems.
+
+## Related reads
+
+- [What is a hotel booking engine?](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels)
+- [What is a property management system (PMS)?](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels)
+- [Booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference)
+- [What is a rate plan? Plain-English hotel revenue glossary](https://gethanas.com/blog/what-is-a-rate-plan-plain-english-hotel-revenue-glossary)
 
 ## About this article
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any channel manager for this guide. More about us: [About Hanas](https://gethanas.com/about).
+
+## Sources
+
+- [CMA: Online hotel booking case page](https://www.gov.uk/cma-cases/online-hotel-booking): the CMA's sector-wide principles for hotel booking sites cover promotions, scarcity messages, commission and ranking, and hidden charges.
+- [CMA: Unfair commercial practices guidance (CMA207)](https://www.gov.uk/government/publications/unfair-commercial-practices-cma207/unfair-commercial-practices): includes the ban on drip pricing, which applies to practices from 6 April 2025.
+
+Both pages were read on 13 December 2026. We do not rely on any vendor claims in this guide.
+
+**Last updated: 13 December 2026**
