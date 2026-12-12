@@ -4,7 +4,7 @@ description: Looking for a Canary Technologies alternative? Compare options for 
 cover: /blog/images/canary-technologies-alternatives-independent-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist beside phone, chart, price tag and shield icons on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-11-27
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -88,6 +88,8 @@ Using only published prices, in each vendor's own currency:
 
 Prices leave out VAT, setup and overage. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows the workings.
 
+Re-checked on 13 December 2026: Canary’s pricing page still shows “Get Custom Pricing”, with a “Get Quote” button on each tier. D3x still lists €5 per room a month for messaging and €100 a month for 5 hours of phone AI, then €12 an hour. Hanas’s pricing page now lists three plans, excluding VAT: Starter £49 (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20), with a free 14-day trial of up to 60 minutes of calls. It lists PMS integrations as on the roadmap and messaging as coming soon.
+
 ## How to choose
 
 ![Decision flow: for one platform covering check-in, messaging and calls look at Canary; for PMS-written bookings look at Canary, Dextr AI, D3x or Akia; for a public price and staff approval look at Hanas or D3x; for self-serve setup with no PMS look at Motel4](/blog/images/canary-technologies-alternatives-independent-hotels-canary-alternatives-choose.png)
@@ -101,32 +103,60 @@ _A simple way to narrow the field_
 
 Whichever you choose, trial it on your own call types. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) shows how to measure first.
 
+| Your situation | Look at first | Why | Ask before you sign |
+| --- | --- | --- | --- |
+| You want one platform for check-in, messaging and calls | Canary | Phone is one part of a wider platform, on its own description | A quote for your room count, with AI Voice priced alone |
+| You need bookings written into your PMS today | Dextr AI, D3x or Akia | Each says it works with PMSs, on its own pages | Which PMS and which actions, in writing |
+| You want a price you can model | D3x, Hanas or Motel4 | Prices are published | What is excluded: VAT, set-up, overage |
+| You want to set how much the AI decides | Hanas | The owner sets approval or automatic confirmation | What is live today, as it is in early access |
+
+## Do this week: a 14-day test
+
+1. Day 1: count your missed calls for a week using [this method](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+2. Days 2 to 3: shortlist two or three products from the table and get written answers on price, PMS, data location and handoff.
+3. Days 4 to 10: trial on your own number. Run your usual call types, including an out-of-hours call and a call in another language. Our [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) helps.
+4. Days 11 to 13: read every transcript and note wrong answers and missed details. Check what the guest hears at the end, as in [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+5. Day 14: compare the monthly cost at your own minutes and decide.
+
+## What this comparison will not tell you
+
+- We tested none of these products. Everything about other vendors comes from their own pages.
+- “Not stated” means the page did not say, not that the feature is missing.
+- Prices and features change. We plan to re-check at least every 90 days.
+- Hanas is in early access with no customer reviews yet, and we make it.
+
 ## Frequently asked questions
 
 ### Is Canary suitable for a small independent hotel?
 
-It may be. Canary lists "Independent Hotels" as a property type and describes products for hotels of many sizes. Pricing is custom, so ask what you would pay for AI Voice alone.
+It may be. Canary lists “Independent Hotels” as a property type and describes products for hotels of many sizes. Its pricing is custom, so ask what you would pay for AI Voice alone, and whether you need the wider platform. A narrower tool may cost less if you only need the phone answered.
 
 ### Does Canary publish its pricing?
 
-No. Its pricing page, read on 18 November 2026, offers custom pricing.
+No. Its pricing page, read on 18 November 2026 and again on 13 December 2026, offers custom pricing, with a “Get Quote” button on each tier. You will need a conversation to learn what a phone-only set-up costs, so ask for the figure for your room count in writing.
 
-### Does Canary's AI Voice take card payments on the call?
+### Does Canary’s AI Voice take card payments on the call?
 
-Its voice page says it syncs with payment systems but does not say whether a card is taken during a call. Ask.
+Its voice page says it syncs with payment systems but does not say whether a card is taken during a call. Ask directly, and ask what the guest hears at the end of the call. Our post on [how a request differs from a confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) explains why that matters.
 
 ### Do I need PMS integration?
 
-Not necessarily. A request-based or enquiry-capture tool works alongside your PMS, with staff entering bookings. Integration saves staff time but usually means more setup.
+Not necessarily. A request-based or enquiry-capture tool works alongside your PMS, with staff entering bookings. Integration saves staff time but usually means more set-up and fewer vendors to choose from. See [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) for how the two fit together.
 
 ### Where is call data stored?
 
-None of the Canary pages we read state a location. Among the others, only HiJiffy (Ireland) and Hanas (transcripts in Ireland, speech processing in the US) state one. Ask every vendor. For the rules, see [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel). This is not legal advice.
+None of the Canary pages we read state a location. Among the others, only HiJiffy (Ireland) and Hanas (transcripts in Ireland, speech processing in the US) state one. Ask every vendor. See [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) This is not legal advice.
+
+### What should I ask about call recording?
+
+Ask whether calls are recorded, why, where recordings are kept, for how long, and what the caller is told at the start. Our [call recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) gives example wording. Check the answers against your own privacy notice before you go live.
 
 ## Related reads
 
 - [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026)
 - [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel)
+- [Akia alternatives for small hotels](https://gethanas.com/blog/akia-alternatives-for-small-hotels-2026)
+- [PolyAI alternatives for hotels](https://gethanas.com/blog/polyai-alternatives-for-hotels-2026)
 
 ## About this article
 
@@ -137,3 +167,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Every 
 Vendor pages read on 18 November 2026: [Canary Technologies homepage](https://canarytechnologies.com/), [Canary pricing](https://canarytechnologies.com/pricing), [Canary AI Voice for hotels](https://canarytechnologies.com/products/ai-voice-hotels), [Akia homepage](https://www.akia.com/), [Akia pricing](https://www.akia.com/pricing). Read on 17 November 2026: [Dextr AI](https://dextr.ai), [D3x pricing](https://www.d3x.ai/pricing), [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Motel4](https://motel4.ai), [Hanas](https://gethanas.com/).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+Re-checked on 13 December 2026: [Canary pricing](https://canarytechnologies.com/pricing), [D3x pricing](https://www.d3x.ai/pricing) and [Hanas pricing](https://gethanas.com/pricing).
+
+**Last updated: 13 December 2026**
