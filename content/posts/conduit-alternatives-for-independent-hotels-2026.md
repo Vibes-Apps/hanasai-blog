@@ -16,7 +16,7 @@ draft: false
 
 Conduit is a capable platform built around messaging, operations and credit-based usage, and a small hotel cannot work out its monthly phone cost from the public pages. If you want a phone receptionist with a price you can calculate, D3x and Hanas publish one. If you need messaging and PMS context in one tool, Conduit may be the better fit and you may not need an alternative.
 
-> **Disclosure.** We make Hanas, one of the products compared here, so read our view with that in mind. Everything about other vendors comes from their own public pages, read on 17 November 2026, and is attributed to them. We did not test any of the other products. Where a page did not answer a question, we write "not stated".**Key Takeaways**According to its own site, Conduit lists "Voice AI, inbound and outbound" from $18 per unit a month, but bills voice in credits: its documentation gives 8 credits per AI voice minute. The included credits per plan and the price per credit are not stated on the pages we read.Conduit has strengths a small phone-only tool does not: PMS context on calls, several messaging channels, and a stated SOC 2 Type II certification.Of the alternatives, only D3x and Hanas publish prices from which we could calculate a monthly phone cost for a given number of minutes.Hanas is the weaker choice if you need PMS integration or a vendor with a track record. It is in early access, with no customer reviews yet.
+> **Disclosure.** We make Hanas, one of the products compared here, so read our view with that in mind. Everything about other vendors comes from their own public pages, read on 17 November 2026, and is attributed to them. We did not test any of the other products. Where a page did not answer a question, we write "not stated".**Key Takeaways**According to its own site, Conduit lists "Voice AI, inbound and outbound" from $18 per unit a month, but bills voice in credits: its documentation gives 8 credits per AI voice minute. The included credits per plan and the price per credit are not stated on the pages we read.Conduit has strengths a small phone-only tool does not: PMS context on calls, several messaging channels, and a stated SOC 2 Type II certification.Of the alternatives, only D3x and Hanas publish prices from which we could calculate a monthly phone cost for a given number of minutes.Hanas is the weaker choice if you need PMS integration or a vendor with a track record. It is new, with no customer reviews yet.
 
 ## Why independent hotels look for Conduit alternatives
 
@@ -110,42 +110,80 @@ Currencies are as each vendor shows them. The D3x figure assumes 20 rooms (€5 
 
 |  | Conduit | Hanas |
 | --- | --- | --- |
-| What it is | Guest communication platform with voice, messaging and operations tools | Receptionist for small hotels, B&Bs and inns, built as an orchestrator (phone first; DMs, WhatsApp, Instagram, Facebook and CRM rolling out in early access) |
+| What it is | Guest communication platform with voice, messaging and operations tools | Receptionist for small hotels, B&Bs and inns, built as an orchestrator (phone first; DMs, WhatsApp, Instagram, Facebook and CRM rolling out in stages) |
 | Voice price | Credit-based; plan allowance and credit price not stated | Starter £49 a month, 150 minutes, then £0.30 a minute (excluding VAT) |
 | Booking | Not stated for general reservations; PMS context on calls | Owner sets it: staff approve each request, or Hanas confirms automatically |
 | Payment on calls | Not stated | Not stated |
 | PMS | Opera, Mews, Cloudbeds, Apaleo and others named | None yet; Mews, Cloudbeds, Little Hotelier, Guestline and eviivo on the roadmap |
 | Languages | Long list in docs for voice | Seven in the demo; no language guaranteed |
 | Security statements | SOC 2 Type II stated | Transcripts stored in Ireland, 30-day deletion by default; speech provider processes calls in the US; no certification stated |
-| Track record | Customer quotes on its site | Early access; no customer reviews or case studies yet |
+| Track record | Customer quotes on its site | New product; no customer reviews or case studies yet |
 
-**Where Conduit is the stronger choice.** If you want the AI to read live reservation data, answer by text and WhatsApp as well as phone today (Hanas is rolling out those channels in early access), or hand work to housekeeping and maintenance, Conduit does far more than Hanas. It also states SOC 2 Type II. Hanas has no PMS integration yet, so your staff enter bookings themselves.
+**Where Conduit is the stronger choice.** If you want the AI to read live reservation data, answer by text and WhatsApp as well as phone today (Hanas is rolling out those channels in stages), or hand work to housekeeping and maintenance, Conduit does far more than Hanas. It also states SOC 2 Type II. Hanas has no PMS integration yet, so your staff enter bookings themselves.
 
 **Where Hanas may be the better fit.** If your problem is unanswered calls and you want the monthly price before a sales call, Hanas states it: from £49 a month for 150 minutes on the Starter plan. Setup starts from your website link, nothing goes live until you switch it on, and the owner sets how much it decides: staff approve each booking, or it confirms automatically. It offers a 14-day or 60-minute trial on your own number; we did not see Conduit state a trial.
 
-**Be cautious about.** Hanas is in early access and its site says it gives 30 days’ notice of any price change. We make Hanas, so verify each Conduit detail with Conduit.
+**Be cautious about.** Hanas is new and its site says it gives 30 days’ notice of any price change. We make Hanas, so verify each Conduit detail with Conduit.
+
+## How to choose between Conduit and its alternatives
+
+Start from the job you need done, then check the price you can actually calculate.
+
+| If your priority is | Look first at | Why |
+| --- | --- | --- |
+| Live PMS data on calls | Conduit or D3x | Both name PMS connections; Hanas has none yet |
+| Text and WhatsApp as well as phone today | Conduit | Multi-channel inbox, per its own pages |
+| A phone price you can calculate | D3x or Hanas | Both publish usage-based prices |
+| Night and weekend calls covered for a small property | Hanas or D3x | Compare the 300-minute figures above, and see [out-of-hours call handling](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) |
+| Several vendors still unpriced | Ask each for a written quote | Akia, Dextr AI and PolyAI do not publish prices; see [Akia alternatives](https://gethanas.com/blog/akia-alternatives-for-small-hotels-2026) and [PolyAI alternatives](https://gethanas.com/blog/polyai-alternatives-for-hotels-2026) |
+
+## Do this week
+
+1. Log every missed call for seven days, with time of day, using the method in [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+2. Email Conduit and ask in writing for credits included, price per credit, overage rate, what counts as a unit for your rooms and the contract term.
+3. Ask D3x for a quote for your room count and your expected phone hours.
+4. Start the Hanas 14-day trial (up to 60 minutes of calls) on your own number and listen to real calls. Check [pricing](https://gethanas.com/pricing) first.
+5. Put the three answers side by side for the same 300 minutes, and read the [AI receptionist guide](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) if any term is unclear.
+
+## What this comparison will not do (the risk nobody mentions)
+
+- It cannot give you a Conduit price. The credit price is not public, so the comparison stops where Conduit's pages stop.
+- We did not test any other product. Vendor claims are the vendor's own, as read on the dates given.
+- Hanas has no PMS integration yet, so staff enter bookings themselves, and its messaging channels are coming in stages.
+- No tool replaces staff for complaints or complex requests such as [group bookings](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels). Set clear hand-off rules whichever you pick.
 
 ## Frequently asked questions
 
 ### Is Conduit suitable for a small independent hotel?
 
-It lists independent hotels among its customers. Whether it suits a very small property depends on the quote, because the voice cost depends on allowances not on the public pricing page. Ask for a worked example with your room count and call minutes.
+It lists independent hotels among its customers, but fit depends on the quote. Much of the platform (housekeeping boards, maintenance work orders, several messaging channels) suits larger operations, and voice cost depends on credit allowances that are not on the public pricing page. Ask for a worked example using your room count and call minutes.
 
 ### How much does Conduit cost per month?
 
-According to its own pricing page, plans start at $18, $30 and $48 per unit a month, with Startup at $899 a month for up to 25 units. Voice is billed in credits at 8 credits per AI minute according to its documentation. A total for your hotel is not stated on the pages we read.
+According to its pricing page, plans start at $18, $30 and $48 per unit a month, and Startup is $899 for up to 25 units. Voice is billed in credits, 8 per AI minute, per its documentation. The credits included and the price per credit are not stated publicly, so a total for your hotel needs a written quote.
 
 ### Does Conduit take bookings or payment on calls?
 
-Booking and payment on calls are not stated on the pages we read. Its hotel page describes spa treatment booking and says voice agents answer with PMS context. Confirm the exact booking and payment steps in a demo.
+Booking and payment on calls are not stated on the pages we read. Its independent hotels page says voice agents answer with PMS context, and it describes spa treatment booking. Because "not stated" is not the same as "no", ask in the demo exactly what happens when a guest wants to book a room and pay.
 
 ### Is it legal to use an AI receptionist at a UK hotel?
 
-This is not legal advice. See [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) for call recording and UK GDPR.
+This is not legal advice. UK GDPR and call-recording rules apply whichever product you choose, and you should tell callers they are speaking to an AI. Our guide [Is it legal to use an AI receptionist at a UK hotel?](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) covers the basics, and the [GDPR checklist](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) lists what to ask a vendor.
 
 ### How should I check how many calls I miss before buying?
 
-Count them for a few weeks, as we explain in [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs). Our [boutique hotels page](https://gethanas.com/for/boutique-hotels) describes the Hanas approach.
+Count missed and unanswered calls for two to four weeks, including evenings and early mornings, before you compare prices. [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) shows how to log them, and the result tells you which minute allowance you realistically need.
+
+### Can an AI receptionist work without a PMS?
+
+Yes, but it cannot read live availability, so staff or the owner still confirm or enter bookings. Conduit and D3x name PMS connections; Hanas has none yet and lists them as roadmap. [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how that works in practice.
+
+## Related reads
+
+- [Dextr AI alternatives for small independent hotels](https://gethanas.com/blog/dextr-ai-alternatives-for-small-independent-hotels-2026)
+- [Canary Technologies alternatives](https://gethanas.com/blog/canary-technologies-alternatives-for-independent-hotels-2026)
+- [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel)
+- [How to set up an AI receptionist in one week](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week)
 
 ## About this article
 
@@ -156,5 +194,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 Vendor pages read on 17 November 2026: [Conduit pricing](https://www.conduit.ai/pricing), [Conduit homepage](https://www.conduit.ai/), [Conduit independent hotels page](https://www.conduit.ai/industry/independent-hotels), [Conduit integrations](https://www.conduit.ai/integrations), [Conduit changelog](https://www.conduit.ai/changelog), [Conduit privacy notice](https://www.conduit.ai/privacy), [Conduit docs: How credits work](https://docs.conduit.ai/admin/credits), [Conduit docs: Connect VoiceAI](https://docs.conduit.ai/setup/channels/connect-voiceai-ai-number), [Conduit docs: AI disclosure](https://docs.conduit.ai/admin/ai-disclosure), [Conduit docs: How agents work](https://docs.conduit.ai/get-started/how-conduit-agents-work), [Hanas](https://gethanas.com/), [D3x pricing](https://www.d3x.ai/pricing), [Motel4](https://motel4.ai), [Akia pricing](https://www.akia.com/pricing), [HiJiffy pricing](https://www.hijiffy.com/pricing), [Dextr AI](https://dextr.ai). Carried over from 15 November 2026: [Akia security](https://www.akia.com/security) and [HiJiffy security](https://www.hijiffy.com/security-and-compliance).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
+
+Re-checked on 13 December 2026: [Conduit docs: How credits work](https://docs.conduit.ai/admin/credits) (Voice AI at 8 credits per minute), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month for 5 hours, then €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT). Other vendor details are as read on 17 November 2026 and were not re-checked.
 
 **Last updated: 13 December 2026**
