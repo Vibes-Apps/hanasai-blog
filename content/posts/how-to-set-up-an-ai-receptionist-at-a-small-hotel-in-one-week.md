@@ -4,6 +4,7 @@ description: 'A day-by-day plan for a small hotel: decide the hours, check your 
 cover: /blog/images/setup-week-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a calendar, phone, check mark and document on a dark teal and violet background
 date: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -13,7 +14,7 @@ draft: false
 
 A small hotel can get an AI receptionist ready in about a week if most of the time goes on decisions rather than software: which calls it handles, what it may say, and what your team does with the result. This plan spreads those decisions over seven days. It is a general plan that works for any vendor; the timings are our suggestion, not a promise from any product.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in this topic. Where we mention Hanas, we say what its site says and when we read it. Hanas is in early access, so check the current state of any product before you plan around it.**Key Takeaways**Most of the work is deciding things: opening windows, what the AI may quote, what it hands to a person and how fast your team replies.Check your own information first. An AI can only repeat accurate rates, check-in times and policies.Test with real questions, including awkward ones, before any guest hears it.Brief the team on what lands in their inbox and who owns it each morning.Treat week one as a pilot. Read the calls, then adjust.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in this topic. Where we mention Hanas, we say what its site says and when we read it. Hanas is new, so check the current state of any product before you plan around it.**Key Takeaways**Most of the work is deciding things: opening windows, what the AI may quote, what it hands to a person and how fast your team replies.Check your own information first. An AI can only repeat accurate rates, check-in times and policies.Test with real questions, including awkward ones, before any guest hears it.Brief the team on what lands in their inbox and who owns it each morning.Treat week one as a pilot. Read the calls, then adjust.
 
 ## Day 1: Decide what you want it to do
 
@@ -110,27 +111,64 @@ Check whether the product connects to your property management system (PMS). Man
 7. Limited go-live with a human fallback.
 8. Review of the first calls, then a decision on widening.
 
+## How to choose your first scope
+
+| Your situation | Start with | Widen when |
+| --- | --- | --- |
+| Missing calls overnight | Overnight window only | Morning review shows correct answers and hand-overs |
+| Staff overwhelmed at check-in | Busy-period window | Test calls pass and staff reply within your deadline |
+| Calls unanswered all day | All hours, phone only | Two weeks of calls read and fixed |
+| Not sure yet | 14-day trial on your own number | You have scored at least 20 real calls |
+
+Not sure what the technology is? Read [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) first.
+
+## Do this week
+
+1. Today: write the one-page scope (hours, channels, what it may do, what goes to a person).
+2. Tomorrow: collect rates, policies and times, and check them against your website.
+3. Midweek: review the profile line by line and ring the number with your six test questions.
+4. Thursday: brief the team and name an owner for each shift.
+5. Friday: go live in the lowest-risk window and read the first calls the next morning.
+
+## What this plan will not do (the risk nobody mentions)
+
+- It will not make a poor product good. If test calls keep failing, stop and change the product or the scope.
+- The seven-day timing is our suggestion, not a vendor promise, and we have not run it for any particular product.
+- It does not integrate with your PMS. Hanas has no PMS integration yet, so staff enter bookings themselves, and its messaging channels are coming in stages.
+- It does not settle legal questions. See [is it legal to use an AI receptionist at a UK hotel](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel) and take advice if unsure.
+
 ## Frequently asked questions
 
 ### Can a hotel really set this up in a week?
 
-Often the configuration is the quick part. The week is mostly for checking your information, testing and briefing staff. If your rates and policies are messy, allow longer.
+Often the configuration is the quick part. The week is mostly for checking your information, testing and briefing staff. If your rates and policies are messy, allow longer, and do not widen the hours until the first calls look right.
 
 ### Do I need a technical person?
 
-Not necessarily. Tools for small hotels aim to avoid IT projects, but someone has to own the content and the follow-up.
+Not necessarily. Tools for small hotels aim to avoid IT projects, but someone has to own the content and the follow-up. Name one person for the profile, one for replies to requests, and a back-up for each, so nothing waits for a single person's day off.
 
 ### What if the AI gets something wrong?
 
-Fix the profile, test again and keep a person as the fallback for anything unusual. This is why we suggest starting with a limited window.
+Fix the profile, test again and keep a person as the fallback for anything unusual. This is why we suggest starting with a limited window and reading every call from the first days, rather than trusting the setup. Keep a simple log of wrong answers and what you changed.
 
 ### Should I tell guests it is an AI?
 
-We recommend saying so at the start of every call. See our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) for wording.
+We recommend saying so at the start of every call. See our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) for wording, and [is an AI receptionist GDPR compliant](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) for the data-protection questions to ask.
 
 ### How much will it cost?
 
-Prices differ by product and change. Check each vendor's own pricing page on the day you decide.
+Prices differ by product and change, so check each vendor's own page on the day you decide. Hanas publishes three plans: Starter £49 a month with 150 minutes, Pro £99 with 400 and Premium £199 with 1,000, excluding VAT, with a 14-day trial of up to 60 minutes. See [what an AI receptionist costs](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+
+### Which setup suits a very small hotel?
+
+Start with one channel (phone) and one window, such as overnight. Compare the shortlists in [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026), and see whether an [answering service or night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) fits better.
+
+## Related reads
+
+- [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
+- [Out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels)
+- [Hotel check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
+- [How many calls does a small hotel miss?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs)
 
 ## About this article
 
@@ -139,3 +177,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 ## Sources
 
 [Hanas](https://gethanas.com/), read on 24 November 2026. Related Hanas posts are linked above.
+
+Re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT; 14-day trial with up to 60 minutes of calls) and the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data (the ICO notes the guidance is under review following the Data (Use and Access) Act).
+
+**Last updated: 13 December 2026**
