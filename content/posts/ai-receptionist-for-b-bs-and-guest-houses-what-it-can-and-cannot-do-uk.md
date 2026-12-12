@@ -4,7 +4,7 @@ description: 'What an AI receptionist can and cannot do for a UK B&B or guest ho
 cover: /blog/images/ai-receptionist-bb-guest-house-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a clock and a bell, for an AI receptionist at a B&B.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -120,7 +120,7 @@ Read a sample of calls weekly at first, and update rates and closures. Hanas del
 
 ## What it costs on Hanas
 
-Hanas lists three early-access plans, with prices excluding VAT, and says prices may change before general availability. Minutes are counted on calls answered on your phone number.
+Hanas lists three plans, with prices excluding VAT, and says it gives 30 days’ notice of any price change. Minutes are counted on calls answered on your phone number.
 
 | Plan | Per month | Minutes included | Extra minutes |
 | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Hanas lists three early-access plans, with prices excluding VAT, and says prices
 
 ![Bar chart of Hanas early-access monthly prices excluding VAT: Starter 49 pounds, Pro 99 pounds, Premium 199 pounds](/blog/images/ai-receptionist-bb-guest-house-uk-hanas-plan-prices-chart.png)
 
-_Hanas early-access plans, per month excluding VAT, checked 17 November 2026_
+_Hanas plans, per month excluding VAT, re-checked 13 December 2026_
 
 If you go over, the receptionist keeps answering and you get emails at 80% and 100% of usage. We cannot tell you how many minutes your property will use, because we have no reliable call-volume figure for B&Bs. The free trial is the way to find out. For wider price comparisons see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) and [seven AI receptionists compared](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
 
@@ -176,3 +176,5 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 ## Sources
 
 Page read on 17 November 2026: [Hanas](https://gethanas.com/), plus [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels), [About](https://gethanas.com/about) and [Privacy](https://gethanas.com/privacy). Product names and trademarks belong to their owners.
+
+**Last updated: 13 December 2026**
