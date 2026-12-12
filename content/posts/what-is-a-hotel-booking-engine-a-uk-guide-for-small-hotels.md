@@ -4,6 +4,7 @@ description: A hotel booking engine lets guests book direct on your website. Wha
 cover: /blog/images/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels-cover.jpg
 coverAlt: Glass icons for a clock, a check mark, a document and a phone on a dark teal and violet background
 date: 2026-11-27
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -85,7 +86,7 @@ _What to check in your own booking flow_
 
 Not every guest books online. Some ring, some send a message on Instagram or WhatsApp, and some start on the website and then call with a question. A booking engine covers the website only. If those other enquiries are handled by hand, they are the ones most likely to be missed when the team is busy or the hotel is closed.
 
-That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas is in early access, and which systems it connects to is something to confirm on our site or with us rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ## A simple way to decide
 
@@ -95,27 +96,55 @@ That is the gap an AI receptionist like Hanas is built for: it can answer calls 
 4. Ask the vendor questions in the table above and get the answers in writing.
 5. Read your own booking flow as a guest would: first price, cancellation terms, confirmation email.
 
+## Do this week
+
+1. Write down every way guests book today and roughly how many come through each; the [channel manager guide](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels) covers the OTA side.
+2. Check whether your PMS already includes a booking engine before you shop; see the [PMS guide](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels).
+3. Make a test booking on your own website, on a phone, and write down the first price shown, the cancellation terms and the confirmation email.
+4. Ask two vendors the questions in the table above and get the answers in writing.
+5. Phone your own hotel and send a message at night to see what happens to guests who do not use the booking engine; the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) can help.
+
+## What this will not do (the risk nobody mentions)
+
+- A booking engine does not answer the phone. Guests who ring, message or turn up still need a person or a tool; see [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+- It does not stop double bookings unless it is linked to your PMS or channel manager. See [booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference).
+- It does not make your pricing and cancellation terms lawful. The CMA guidance puts the responsibility on you as the trader, so have your flow reviewed.
+- An AI receptionist like Hanas is not a booking engine. We do not sell one, and Hanas does not connect to a PMS yet.
+
 ## Frequently asked questions
 
 ### Do I need a booking engine if I already have a website?
 
-A website alone cannot take a live booking. You need either a booking engine, a link out to one, or a way to take enquiries by form, phone or email. Many small hotels use a booking engine so that guests can book at any hour.
+A website alone cannot take a live booking. You need a booking engine, a link out to one, or a way to take enquiries by form, phone or email. Many small hotels use a booking engine so guests can book at any hour, and keep a phone line for everyone else.
 
 ### Is a booking engine the same as a channel manager?
 
-No. A booking engine sells on your own site; a channel manager distributes availability and rates to other channels such as online travel agents. Some products offer both.
+No. A booking engine sells on your own site; a channel manager sends availability and rates to other channels such as online travel agents. Some products offer both, and some PMS products bundle them. Check which job each part does and who maintains the connection.
 
 ### Does a booking engine take payment?
 
-Some do, through a payment provider, and some only take a card guarantee or no payment at all. It varies by vendor and set-up, so ask.
+Some do, through a payment provider, and some only take a card guarantee or no payment at all. It varies by vendor and set-up, so ask who the provider is, what the fees are and whether card details ever reach your own systems.
 
 ### Do guests have a legal right to cancel an online hotel booking?
 
-For accommodation booked for a specific date or period, the statutory cancellation right in the Consumer Contracts Regulations does not generally apply, because regulation 28 lists it as an exception. Your own terms and wider consumer law still apply, so check them with an adviser.
+For accommodation booked for a specific date or period, the statutory cancellation right in the Consumer Contracts Regulations does not generally apply, because regulation 28 lists it as an exception. Your own terms and wider consumer law still apply, so show your cancellation terms clearly and check them with an adviser.
 
 ### Can a booking engine show the price without taxes and fees?
 
-Under the CMA's guidance, a headline price followed by mandatory charges added later is prohibited drip pricing. Ask your adviser how this applies to every charge a guest must pay.
+Under the CMA's guidance, showing a headline price and then adding mandatory charges later is prohibited drip pricing. Ask your adviser how this applies to every charge a guest must pay, and check the first price your own booking flow shows on a phone.
+
+### What happens to guests who do not book online?
+
+They ring, message or walk in, so they need a separate route. If that route is handled by hand, those enquiries are the ones most likely to be missed at busy or closed times. Plan for them as carefully as for the website; the [phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) is one place to start.
+
+## Related reads
+
+- [Booking engine vs channel manager vs PMS: what is the difference](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference)
+- [What is a hotel channel manager?](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels)
+- [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
+- [Booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference)
+- [Is an AI receptionist GDPR compliant? What a UK hotel should check](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check)
+- [What is an AI receptionist? A plain-English guide](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide)
 
 ## About this article
 
@@ -125,3 +154,9 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 - CMA, [Unfair commercial practices (CMA207)](https://www.gov.uk/government/publications/unfair-commercial-practices-cma207/unfair-commercial-practices), sections on drip pricing and on when the provisions apply (from 6 April 2025), read on 27 November 2026.
 - legislation.gov.uk, [The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 28](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), exceptions to the right to cancel, read on 27 November 2026.
+
+GOV.UK, [Data protection and your business](https://www.gov.uk/data-protection-your-business), read on 13 December 2026, for the duty to tell people how you use their data.
+
+Re-checked on 13 December 2026: the CMA guidance (drip pricing, applies from 6 April 2025) and regulation 28 (exception for accommodation with a specific date or period) still read as described above.
+
+**Last updated: 13 December 2026**
