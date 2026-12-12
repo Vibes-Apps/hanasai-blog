@@ -4,7 +4,7 @@ description: Can an AI receptionist cover the phone at a UK pub with rooms or in
 cover: /blog/images/ai-receptionist-pub-with-rooms-inn-uk-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a calendar and a bell icon.
 date: 2026-11-17
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -97,7 +97,7 @@ _Five steps before you go live_
 
 ## Cost
 
-Prices below come from gethanas.com on 17 November 2026. They are early-access prices, exclude VAT and may change before general availability, as the site states.
+Prices below come from gethanas.com, re-checked on 13 December 2026. They exclude VAT, and the site says it gives 30 days’ notice of any price change.
 
 | Plan | Monthly price | Included minutes | Extra minutes |
 | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ Hanas states that minutes count only calls answered on your phone number, and th
 
 ![Table card listing the three Hanas plans: Starter £49 with 150 minutes, Pro £99 with 400 minutes and Premium £199 with 1,000 minutes, early-access prices excluding VAT](/blog/images/ai-receptionist-pub-with-rooms-inn-uk-hanas-plan-prices-chart.png)
 
-_Hanas early-access plans, 17 November 2026_
+_Hanas plans, per month excluding VAT, 13 December 2026_
 
 ## Questions to ask any vendor
 
@@ -166,3 +166,5 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 ## Sources
 
 Pages read on 17 November 2026: [Hanas](https://gethanas.com), [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels), [About Hanas](https://gethanas.com/about), [Hanas privacy notice](https://gethanas.com/privacy).
+
+**Last updated: 13 December 2026**
