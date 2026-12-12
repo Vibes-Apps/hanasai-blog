@@ -4,6 +4,7 @@ description: A night auditor checks the day's hotel accounts and covers the desk
 cover: /blog/images/aud-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a clock, a document, a check mark and a phone
 date: 2026-11-26
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -69,13 +70,15 @@ _Five overnight tasks and who or what can cover them_
 
 An AI receptionist can cover the phone part of the night: answer questions you have given it, take details for a booking and pass urgent calls to a named person. It does not close your accounts, and it does not unlock doors.
 
-Hanas, which we make, is built so the owner chooses how much to hand over: when it picks up calls (for example only overnight, only at busy times or at all times) and what it may do, including whether a booking needs a person's approval or can be handled automatically. Some features are still in early access, so check what is live with any vendor before planning around it, and test with realistic calls first. See our [set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+Hanas, which we make, is built so the owner chooses how much to hand over: when it picks up calls (for example only overnight, only at busy times or at all times) and what it may do, including whether a booking needs a person's approval or can be handled automatically. Some features, such as messaging channels, are rolling out in stages, so check what is live with any vendor before planning around it, and test with realistic calls first. See our [set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
 
 If you keep a PMS, it may also have its own night-audit routine. Our guide to [what a PMS is](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains the system the accounting runs in.
 
 ![Four icons for overnight cover: the desk, the phone, the accounts and the handover](/blog/images/aud-tiles.png)
 
 _Four jobs to cover overnight_
+
+Night calls often come from abroad, so see [handling foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) and the [phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) before you finalise the script.
 
 ## A quick test: do you need a dedicated night auditor?
 
@@ -88,27 +91,57 @@ Answer yes or no for each question:
 
 Mostly no usually points to a lighter set-up, such as an on-call owner plus a way to take calls and a morning review. Mostly yes points to a person on site overnight. This is a thinking aid, not a rule, and your own circumstances and any obligations to staff or guests come first.
 
+## How to choose
+
+Match the cover to the task, not the job title. If guests regularly arrive after midnight or you have a bar or restaurant to reconcile, plan a person on site. If late arrivals are rare and the figures can wait, an on-call owner plus a way to take calls and a morning review is often enough. Whichever you pick, put the phone plan in writing; the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) shows how, and [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) compares the options.
+
+## Do this week
+
+1. Write the overnight task list: late arrivals, phone and messages, urgent problems, accounts, handover.
+2. Mark each task "needs a person on site", "needs a person on call" or "can wait until morning".
+3. Check how many calls you miss after hours using [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs).
+4. Review your fire risk assessment so night cover matches the people actually sleeping in the building.
+5. Pick one change for the next 14 days, such as a written on-call rota or a call-handling trial, and note the result.
+
+## What this will not do (the risk nobody mentions)
+
+- No tool or checklist replaces a person on site when guests need physical help or the building has a safety issue.
+- This guide does not set legal staffing levels. If paying guests sleep in your building, you are likely the responsible person under the fire safety rules, so check what that requires of you.
+- We have not sourced wage or staffing costs, so we cannot say which option is cheapest. Get your own figures.
+- An AI receptionist covers the phone, not the accounts, and does not unlock doors; see [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
+
 ## Frequently asked questions
 
 ### Is a night auditor the same as a night porter?
 
-The titles overlap, and hotels use them differently. In general, a night auditor leans towards the accounting routine and a night porter towards the desk, luggage and security, but one person may do both. Check what the role in your hotel actually covers.
+The titles overlap, and hotels use them differently. In general, a night auditor leans towards the accounting routine and a night porter towards the desk, luggage and security, but one person may do both. Check what the role in your own hotel actually covers before you compare costs or write a job description.
 
 ### Can a small hotel run without anyone awake overnight?
 
-Some do, with clear instructions to guests, a key safe or self-check-in and an emergency number that reaches a person. Whether this suits you depends on your guests, your building and any requirements that apply to your property. We have not covered fire safety or licensing here, so check those separately.
+Some do, with clear instructions to guests, a key safe or self-check-in and an emergency number that reaches a person. Whether this suits you depends on your guests, your building and any requirements that apply to your property. Fire safety is covered by separate rules, so check those separately.
 
 ### Does an AI receptionist replace a night auditor?
 
-Not by itself. It can cover calls and some messages, but the accounting and any physical presence need another solution.
+Not by itself. It can cover calls and some messages, and pass urgent calls to a named person, but the accounting and any physical presence need another solution. Think of it as covering the phone part of the night, alongside a person or process for the rest.
 
 ### Can the PMS night audit run without a person?
 
-Some systems can run parts of it automatically, but a person should still review the reports. Ask your PMS vendor what is automated and what is not.
+Some systems can run parts of it automatically, but a person should still review the reports. Ask your PMS vendor what is automated and what is not. Our [PMS guide](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains where the accounting routines live.
+
+### Do I need a PMS to need a night audit?
+
+The end-of-day check of charges and payments exists with or without a PMS; a PMS just automates some of it. A small property with few postings can check records in the morning instead. See [how an AI receptionist works without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
 
 ### What should I do first?
 
-Write the overnight task list above. It shows which jobs need a person and which do not, before you spend anything.
+Write the overnight task list above. It shows which jobs need a person and which do not, before you spend anything. Then test the cheapest change first, such as a written on-call rota, and review it after two weeks.
+
+## Related reads
+
+- [Out-of-hours call handling checklist for small hotels](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels)
+- [Hotel check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
+- [AI receptionist for pubs with rooms and inns](https://gethanas.com/blog/ai-receptionist-for-pubs-with-rooms-and-inns-covering-the-phone-while-the-bar-is)
+- [AI receptionist for B&Bs and guest houses: what it can and cannot do](https://gethanas.com/blog/ai-receptionist-for-b-bs-and-guest-houses-what-it-can-and-cannot-do-uk)
 
 ## About this article
 
@@ -116,4 +149,9 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 ## Sources
 
-This article is general guidance and does not rely on external statistics. Related Hanas posts are linked above.
+- [GOV.UK: Fire safety in the workplace](https://www.gov.uk/workplace-fire-safety-your-responsibilities): the Fire Safety Order also applies if you have paying guests, for example a bed and breakfast or guesthouse.
+- [GOV.UK: Fire safety risk assessment, sleeping accommodation](https://www.gov.uk/government/publications/fire-safety-risk-assessment-sleeping-accommodation): guidance for people responsible for sleeping accommodation, including staff sleeping in.
+
+Both pages were read on 13 December 2026. The rest of this article is general guidance and does not rely on external statistics.
+
+**Last updated: 13 December 2026**
