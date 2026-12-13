@@ -142,7 +142,7 @@ It varies by product and changes over time, and some vendors charge extra for in
 
 ### How does a PMS relate to the night audit?
 
-Many PMS products run the end-of-day routine that checks charges and rolls the system to the next business day, but a person should still review the reports. See [what a night auditor does](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one).
+Many PMS products run the end-of-day routine that checks charges and rolls the system to the next business day, but a person should still review the reports. That routine is called the night audit, and it exists whether or not anyone is awake to run it. See [what a night auditor does](https://gethanas.com/blog/what-is-a-night-auditor-and-do-small-hotels-need-one).
 
 ## Related reads
 
