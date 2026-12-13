@@ -44,7 +44,7 @@ The market-level figures we could read are in VisitBritain's [Annual Inbound Upd
 | Poland | 1,452 |
 | Australia | 1,227 |
 
-![Horizontal bar chart of 2024 visits to Great Britain by market: USA 5,585 thousand, France 3,611, Germany 3,342, Irish Republic 2,938, Spain 2,559, Netherlands 1,968, Italy 1,871, Poland 1,452, Australia 1,227](/blog/images/foreign-language-callers-small-hotel-inbound-visits-by-market-2024.png)
+![Horizontal bar chart of 2024 visits to Great Britain by market: USA 5,585 thousand, France 3,611, Germany 3,342, Irish Republic 2,938, Spain 2,559, Netherlands 1,968, Italy 1,871, Poland 1,452, Australia 1,227](/blog/images/fl-visits-2024.png)
 
 _Visits to Great Britain by market, 2024, in thousands. Source: VisitBritain, Annual Inbound Update, final 2024 estimates (published 26 August 2025), based on the ONS International Passenger Survey. Official statistics in development._
 
@@ -70,7 +70,7 @@ The sources differ on third place: VisitBritain lists the Irish Republic ahead o
 
 The general request is usually understood. The trouble is in small details that are easy to mishear and expensive to get wrong.
 
-![Five tiles showing the details that go wrong on calls with a language barrier: names, dates, dietary needs, access needs, directions](/blog/images/foreign-language-callers-small-hotel-language-barrier-failure-points.png)
+![Five tiles showing the details that go wrong on calls with a language barrier: names, dates, dietary needs, access needs, directions](/blog/images/fl-failure-points.png)
 
 _The five details worth confirming in writing after any call with a language barrier._
 
