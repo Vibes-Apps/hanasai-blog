@@ -126,7 +126,7 @@ Not by itself. It can cover calls and some messages, and pass urgent calls to a 
 
 ### Can the PMS night audit run without a person?
 
-Some systems can run parts of it automatically, but a person should still review the reports. Ask your PMS vendor what is automated and what is not. Our [PMS guide](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains where the accounting routines live.
+Some systems can run parts of the routine automatically, such as rolling the system to the next business day, but a person should still review the reports. Ask your PMS vendor exactly what is automated and what is not, in writing if you can. Our [PMS guide](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains where the accounting routines live.
 
 ### Do I need a PMS to need a night audit?
 
@@ -134,7 +134,7 @@ The end-of-day check of charges and payments exists with or without a PMS; a PMS
 
 ### What should I do first?
 
-Write the overnight task list above. It shows which jobs need a person and which do not, before you spend anything. Then test the cheapest change first, such as a written on-call rota, and review it after two weeks.
+Write the overnight task list above. It shows which jobs need a person and which do not, before you spend anything. Then test the cheapest change first, such as a written on-call rota or a clearer message for callers, and review it after two weeks. Only then decide whether you need to hire or buy anything.
 
 ## Related reads
 
