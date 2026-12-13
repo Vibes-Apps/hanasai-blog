@@ -4,6 +4,7 @@ description: 'A rate plan is a price plus its rules: meals, cancellation, paymen
 cover: /blog/images/what-is-a-rate-plan-plain-english-hotel-revenue-glossary-cover.jpg
 coverAlt: Glass icons for a document, a check mark, a clock and a phone on a dark teal and violet background
 date: 2026-11-28
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -80,34 +81,82 @@ _Four checks for every rate plan_
 
 For UK rules that affect how prices and cancellation rights are presented to consumers, see our [booking engine guide](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels), which summarises two of them from official sources. That is general information, not legal advice.
 
+## How to choose the rate plans you offer
+
+Start with the fewest plans you can keep consistent, then add one only when guests ask for it.
+
+| Your situation | What to do |
+| --- | --- |
+| Mostly phone and walk-in guests | One flexible rate, plus a bed and breakfast rate if you serve breakfast. |
+| Quiet midweek nights | Add one non-refundable or longer-stay rate and show its terms before the guest books. |
+| You sell on several booking sites | Keep plan names and cancellation cut-offs identical on each; see [what a channel manager does](https://gethanas.com/blog/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels). |
+| Guests book by phone or message | Write each plan in one sentence for whoever answers; see [how an AI receptionist works without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system). |
+
+If you are unsure which tool holds the master list, our comparison of the [booking engine, channel manager and PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference) helps.
+
+## Do this week
+
+1. List every rate plan you sell today in one sentence each: price rule, inclusions, cancellation, payment.
+2. Compare how your website, each booking site and your PMS describe each plan, and fix any mismatch.
+3. Remove plans you no longer sell.
+4. Give whoever answers the phone the list, and ask them to read the cancellation terms back to you. The [phone greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) covers what callers should hear.
+5. Ring your own number out of hours and ask “what is the difference between your two prices?”; see the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) and [check-in calls](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer).
+
+## What this will not do (the risk nobody mentions)
+
+- A tidy rate plan list does not set your prices. Revenue decisions stay with you.
+- Matching names do not fix a booking site you do not control. Re-check each one after every change.
+- Clear terms reduce disputes but are not legal advice; the UK rules in the Sources below still apply.
+- An AI receptionist can only quote the plans you give it, so an out-of-date list means out-of-date answers. See [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) and the [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
 ## Where the phone fits
 
 Guests often ring to ask which rate to choose: "what is the difference between the two prices?", "can I cancel if my plans change?". Those questions are about rate plans. A person or an AI receptionist answering needs the plans written down in plain terms, including what happens on cancellation.
 
-An AI receptionist like Hanas can answer calls and messages at any hour, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas is in early access, and how it uses your rate information is something to confirm with us rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+An AI receptionist like Hanas can answer calls and messages at any hour, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas has a 14-day free trial, and how it uses your rate information is something to confirm with us rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ## Frequently asked questions
 
 ### What is a rate plan in a hotel?
 
-It is a price for a room plus the conditions attached: what is included, cancellation terms and payment terms.
+A rate plan is a price for a room together with the conditions attached to it: what is included, such as breakfast, the cancellation terms and when the guest pays. One room type can be sold under several rate plans, for example a flexible rate and a cheaper non-refundable one.
 
 ### Is a rate plan the same as a room type?
 
-No. A room type is the room (for example a double). A rate plan is the price and conditions it is sold under. One room type can have several rate plans.
+No. A room type is the room itself, such as a double or a family room. A rate plan is the price and the conditions it is sold under. You create room types first and attach one or more rate plans to each, so one double room can appear at two prices with different rules.
 
 ### How many rate plans does a small hotel need?
 
-Often one to three. Add a plan only if you will keep it consistent everywhere guests can book.
+Often one to three. A small guest house might sell a flexible rate and a bed and breakfast rate, then add a non-refundable rate for quiet nights. Add a plan only if you can keep its name, price and cancellation terms identical everywhere guests can book, including by phone and message.
 
 ### What is a non-refundable rate?
 
-A rate, usually lower, where the guest does not get a refund if they cancel. Make sure it is clearly shown before booking.
+It is usually a lower price where the guest does not get a refund if they cancel. Show this clearly before the guest books, on your website and on booking sites. Write down any exceptions you will make, such as illness, so staff and anyone answering the phone give the same answer.
 
 ### Where do I set up rate plans?
 
-Usually in your PMS or booking engine, and sometimes in a channel manager. Check which one holds the master list at your hotel.
+Usually in your PMS or booking engine, and sometimes in a channel manager that sends the plans to other sites. Check which one holds the master list at your hotel, change it there first, then confirm the others match. Our [comparison of the three tools](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference) explains the difference.
+
+### Do guests have a legal right to cancel an online hotel booking?
+
+Not automatically. Under the Consumer Contracts Regulations 2013, the usual 14-day right to cancel does not apply to accommodation booked for a specific date or period, so the cancellation terms you publish are what the guest agrees to. This is general information, not legal advice; check the regulation itself.
+
+## Related reads
+
+- [Booking request vs confirmed booking: what is the difference](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference)
+- [Booking engine vs channel manager vs PMS: what is the difference?](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference)
+- [How many calls does a small hotel miss, and what does it cost?](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs)
+- [AI receptionist without a PMS: how it works alongside your booking system](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
 
 ## About this article
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any rate management product for this guide. More about us: [About Hanas](https://gethanas.com/about).
+
+## Sources
+
+- legislation.gov.uk, [The Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 28](https://www.legislation.gov.uk/uksi/2013/3134/regulation/28), exceptions to the right to cancel (accommodation for a specific date or period), read on 13 December 2026.
+- CMA, [Unfair commercial practices (CMA207)](https://www.gov.uk/government/publications/unfair-commercial-practices-cma207/unfair-commercial-practices), section on drip pricing, read on 13 December 2026.
+
+Added and re-checked on 13 December 2026: both pages above were opened and read that day.
+
+**Last updated: 13 December 2026**
