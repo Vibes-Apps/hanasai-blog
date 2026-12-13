@@ -87,7 +87,7 @@ _What your hotel still has to do_
 
 ## Where Hanas fits
 
-Hanas is new, and we have not published detailed legal documents on this page that we can point you to. If you are considering any AI receptionist, including ours, ask the questions above and expect written answers. We will not describe a product as "GDPR compliant" in this article, because the label alone does not tell you what you need to know.
+Hanas is new, and we have not published detailed legal documents on this page that we can point you to. If you are considering any AI receptionist, including ours, ask the questions above and expect written answers. We will not describe a product as "GDPR compliant" in this article, because the label alone does not tell you what you need to know. Our plan prices are public, so you can compare them with other vendors: see [what an AI receptionist costs for a UK hotel](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
 ## How to choose a vendor on data protection
 
