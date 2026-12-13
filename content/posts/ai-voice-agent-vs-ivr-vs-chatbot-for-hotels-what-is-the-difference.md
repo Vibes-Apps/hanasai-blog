@@ -4,7 +4,7 @@ description: An AI voice agent talks with callers, an IVR asks them to press key
 cover: /blog/images/ai-voice-agent-vs-ivr-vs-chatbot-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for phone, bell, document and shield on a dark teal and violet background
 date: 2026-11-20
-updated: 2026-11-24
+updated: 2026-12-13
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -94,31 +94,68 @@ _Five questions to put to any vendor_
 
 ## How Hanas does it, as one example
 
-Hanas is the product we make, so this is one vendor's approach, not a standard. As of 24 November 2026, it is a voice agent that answers in the caller's language, says at the start of the call that it is an AI assistant and that the call is recorded, quotes only rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Voice is one channel: Hanas is built to cover DMs, WhatsApp, Instagram, Facebook and a CRM too, with channels rolling out during early access. It does not connect to a PMS yet. Call transcripts are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default. It is in early access and has no customer reviews yet.
+Hanas is the product we make, so this is one vendor’s approach, not a standard. As of 13 December 2026, it is a voice agent that answers day and night in the caller’s language, says at the start of the call that it is an AI assistant and that the call is recorded, quotes only rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Voice is one channel: Hanas is built to cover DMs, WhatsApp, Instagram, Facebook and a CRM too, with channels rolling out in stages. It does not connect to a PMS yet. Call transcripts are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default. It is a new product with no customer reviews yet. There is a free trial (14 days or 60 minutes of calls), and plans start at £49 a month excluding VAT; see [Hanas pricing](https://gethanas.com/pricing).
 
-If you need a booking written into your PMS today, other products describe that feature. Our [comparison of AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) sets out what some of them say.
+If you need a booking written into your PMS today, other products describe that feature. Our [comparison of AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) sets out what some of them say, and [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how a phone tool works alongside your booking system.
+
+## How to choose
+
+| Your situation | Start with | Watch out for |
+| --- | --- | --- |
+| A person always answers in opening hours and you only need to route a few call types | An IVR menu | Callers who cannot find their option |
+| Guests mostly find you on your website and phone volume is low | A website chatbot | It does not answer the phone |
+| Calls arrive while staff are busy or the desk is closed, with varied questions | A voice agent | Wrong answers if your information is thin; read the transcripts |
+| You want both doors covered | A chatbot on the site plus a voice agent on the phone | Keep both fed from the same information |
+
+If you are leaning towards a voice agent, read [what an AI receptionist for hotels is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide) first, then compare products in the [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
+
+## Do this week
+
+1. Write down how calls reach you today: who answers in opening hours, what happens after hours and where a missed call goes.
+2. Count missed calls for seven days with [our method for small hotels](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs), so you know the size of the problem.
+3. If you already have a phone menu, call it yourself at 9pm and note where you would give up.
+4. Send any voice-agent vendor the five questions above in writing, and ask to hear a real call.
+5. During a trial, place test calls: opening hours, a room rate, a dog policy and something outside your policy. Check your wording against [what to say at the start of a call](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call) and follow the [one-week set-up plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+
+## What this will not do (the risk nobody mentions)
+
+- This post describes categories in general. A real product may blend them, for example a chatbot with a voice add-on, so check each vendor’s own page.
+- A voice agent only knows what you give it. If your rates or policies are out of date it can say the wrong thing, so read the first week of transcripts. See [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+- Nothing here replaces people for in-person guests, security or on-site emergencies. See [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) and the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels).
+- Data protection stays with you as the hotel. The ICO’s [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is a starting point; the ICO says it is under review.
 
 ## Frequently asked questions
 
 ### Is an AI voice agent just a smarter IVR?
 
-No. An IVR routes callers through fixed options. A voice agent understands free speech and answers from your information. It can still fail on unusual questions, so ask what it does then.
+No. An IVR routes callers through fixed options the hotel recorded in advance. A voice agent understands free speech and answers from your information, so a caller can ask in their own words. It can still fail on unusual questions or accents, so ask every vendor what it does when it does not know.
 
 ### Can a hotel use a chatbot instead of a voice agent?
 
-Only for guests who use the website. A chatbot does not answer the phone.
+Only for guests who use the website or app. A chatbot does not answer the phone, so a guest who finds your number on a map listing never meets it. If most of your enquiries arrive by phone, a chatbot will not reduce missed calls. Many hotels run a chatbot on the site and a voice agent on the line.
 
 ### Is an IVR cheaper?
 
-It can be simple to run, but we have no price comparison to give, and prices vary by provider. Ask for published prices and be wary of per-minute charges you cannot forecast. Our post on [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows how to compare.
+It can be simple to run, but we have no price comparison to give, and prices vary by provider. Ask for published prices and be wary of per-minute charges you cannot forecast. Our post on [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows how to compare, using only published prices and your own call minutes.
 
 ### Do callers prefer a person?
 
-Many may. We do not have a source for how many, so we will not guess. Test with your own callers and always give a way to reach staff.
+Many may. We do not have a source for how many, so we will not guess. Test with your own callers, say clearly that the caller is speaking to an AI, and always give a way to reach staff. Our guide to the [hotel phone greeting](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) covers what to say at the start of the call.
 
 ### Which is best for out-of-hours calls?
 
-A voice agent or an answering service answers out of hours; a menu only routes. Our post on [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) compares the options for a small UK hotel.
+A voice agent or an answering service answers out of hours; a menu only routes. The right choice depends on what must be covered at night and what each option costs. Our post on [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) compares the options for a small UK hotel, including where each is the weaker choice.
+
+### Does a voice agent need my PMS?
+
+Not necessarily. Many voice agents work alongside a PMS: they take details or a request, and staff enter the booking. Some connect directly and write bookings in. Ask each vendor which it is today, not on a roadmap. See [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) for how the hand-off works.
+
+## Related reads
+
+- [What is an AI receptionist for hotels?](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide): a plain-English start.
+- [7 best AI receptionists for UK small hotels and B&Bs](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026): what some vendors say.
+- [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel): out-of-hours options.
+- [Hotel phone greeting](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai): what to say, and why an AI should say it is one.
 
 ## About this article
 
@@ -126,4 +163,6 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 
 ## Sources
 
-[Hanas](https://gethanas.com/), read on 20 November 2026. Related Hanas posts are linked above. Category descriptions are general and not drawn from a single source. Product names and trademarks belong to their owners.
+[Hanas](https://gethanas.com/), read on 20 November 2026. Added on 13 December 2026: [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) (checked 13 December 2026; the page says the guidance was updated on 15 March 2023 and is under review after the Data (Use and Access) Act) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT). Category descriptions are general and not drawn from a single source. Related Hanas posts are linked above. Product names and trademarks belong to their owners.
+
+**Last updated: 13 December 2026**
