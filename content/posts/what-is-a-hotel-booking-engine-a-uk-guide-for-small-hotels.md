@@ -88,7 +88,7 @@ Not every guest books online. Some ring, some send a message on Instagram or Wha
 
 That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
-## A simple way to decide
+## How to choose: a simple way to decide
 
 1. List how guests book today: website, phone, messages, online travel agents.
 2. Check what your PMS already offers. You may have a booking engine included.
