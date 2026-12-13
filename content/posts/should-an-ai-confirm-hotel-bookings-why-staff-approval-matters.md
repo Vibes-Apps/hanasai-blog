@@ -97,7 +97,7 @@ Does a confirmed hotel booking count as a significant decision? We found no prim
 
 _Primary sources read on 17 November 2026_
 
-## Which model fits which hotel
+## How to choose: which model fits which hotel
 
 Our reading, as a vendor with a stake in the answer:
 
@@ -160,7 +160,7 @@ The regulations we read (regulation 16) require confirmation of a distance contr
 
 ### Can I start with approval and switch to automatic later?
 
-Yes, because the owner sets it. Many hotels start with approval, learn which requests are routine, and only then widen automatic confirmation. The [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows where that decision sits in the process.
+Yes, because the owner sets it and can change it as trust builds. Many hotels start with approval, learn which requests are routine, and only then widen automatic confirmation, for example at night only. The [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows where that decision sits in the process.
 
 ## Sources
 
