@@ -89,7 +89,7 @@ That is the gap an AI receptionist like Hanas is built for: it can answer calls 
 
 Typical calls include [check-in questions](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer), [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) and [group enquiries](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels), none of which a channel manager touches.
 
-## A simple way to decide
+## How to choose: a simple way to decide
 
 1. List every channel that sells your rooms today.
 2. Check what your PMS already offers.
