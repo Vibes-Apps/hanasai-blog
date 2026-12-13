@@ -148,7 +148,7 @@ PolyAI's pages list US, UK, EU and APAC residency options, and its pricing page 
 
 ### How do I compare prices fairly across vendors?
 
-Use the same monthly minutes for each, include extra-minute charges and VAT treatment, and convert currencies only at the rate on the day. Then add set-up fees. The [cost breakdown](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows one way to do the sums.
+Use the same monthly minutes for each vendor, include extra-minute charges and whether prices exclude VAT, and convert currencies only at the rate on the day. Then add set-up fees and any per-location charges. The [cost breakdown](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows one way to do the sums.
 
 ## Related reads
 
