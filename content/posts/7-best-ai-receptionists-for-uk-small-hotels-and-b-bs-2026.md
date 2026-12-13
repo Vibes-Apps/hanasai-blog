@@ -18,7 +18,7 @@ draft: false
 
 ## Which AI receptionist suits a small UK hotel?
 
-For a small independent hotel, B&B or inn that wants to see a price before talking to sales, the simplest prices to model are Hanas and D3x. Motel4 also publishes tier prices, but not the minutes included in each tier. If you need bookings written into your property management system (PMS), D3x says its phone AI looks up and confirms changes to reservations in your PMS (whether it creates new bookings is not stated). Dextr AI and Akia claim to book on the call: Dextr AI shows no price and a demo-led setup, and Akia sends module pricing to sales, on the pages we read. The choice comes down to four of the questions below: whether the AI confirms bookings or only takes requests, whether it connects to your PMS, whether the price is public, and where call data is stored.
+For a small independent hotel, B&B or inn that wants to see a price before talking to sales, the simplest prices to model are Hanas and D3x. Motel4 also publishes tier prices, but not the minutes included in each tier. If you need bookings written into your property management system (PMS), D3x says its phone AI looks up and confirms changes to reservations in your PMS (whether it creates new bookings is not stated). Dextr AI and Akia claim to book on the call: Dextr AI shows no price and a demo-led setup, and Akia sends you to a demo for a price, on the pages we read. The choice comes down to four of the questions below: whether the AI confirms bookings or only takes requests, whether it connects to your PMS, whether the price is public, and where call data is stored.
 
 > **Key Takeaways**
 >
@@ -100,7 +100,7 @@ Conduit lists hotel groups, independent hotels and short-term-rental operators a
 
 Akia targets hotels and vacation rentals. Its homepage demo shows a reservation booked with a confirmation number, and the page says the AI takes payment before the call ends. It names a long PMS list, including Oracle Opera, Mews, Cloudbeds, Apaleo, StayNTouch and Clock PMS. Its [security page](https://www.akia.com/security) states SOC 2 Type II.
 
-**Limits:** the price is not published, only tiers named Basic, Pro and Max, and module pricing says to talk to sales. The pricing page lists voice features, call transfers and summaries, only under Max, so confirm which tier includes the booking-and-payment voice agent. The site does not state where data is stored, or the audit details behind SOC 2.
+**Limits:** no figures are published. The pricing page (re-read on 13 December 2026) says each product, including AI Voice, is priced per room or listing per month, and you book a demo for a number, so ask for a quote at your room count. The site does not state where data is stored, or the audit details behind SOC 2.
 
 **Pricing:** see [akia.com/pricing](https://www.akia.com/pricing).
 
