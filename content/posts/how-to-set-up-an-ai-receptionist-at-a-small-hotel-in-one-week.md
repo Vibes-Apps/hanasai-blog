@@ -153,7 +153,7 @@ Fix the profile, test again and keep a person as the fallback for anything unusu
 
 ### Should I tell guests it is an AI?
 
-We recommend saying so at the start of every call. See our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) for wording, and [is an AI receptionist GDPR compliant](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) for the data-protection questions to ask.
+Yes. We recommend saying so in a short, plain sentence at the start of every call, before any questions are asked. It is honest, and it sets expectations for the caller. See our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) for wording, and [is an AI receptionist GDPR compliant](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check) for the data-protection questions to ask.
 
 ### How much will it cost?
 
@@ -161,7 +161,7 @@ Prices differ by product and change, so check each vendor's own page on the day 
 
 ### Which setup suits a very small hotel?
 
-Start with one channel (phone) and one window, such as overnight. Compare the shortlists in [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026), and see whether an [answering service or night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) fits better.
+Start with one channel (phone) and one window, such as overnight. That keeps the first test small and the results easy to read, and you can widen it once the calls look right. Compare the shortlists in [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026), and see whether an [answering service or night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) fits better.
 
 ## Related reads
 
