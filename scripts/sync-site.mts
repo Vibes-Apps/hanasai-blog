@@ -1,6 +1,7 @@
-// Çekirdek sitenin (gethanas.com) ortak parçalarını vendor/site/'a kopyalar: üst çubuk, footer, CSS (fontlarıyla), favicon.
-// Blog derlemesi ağa çıkmaz; bu dosyaları okur. Landing'in görünümü ya da footer'ı değişince geliştirici çalıştırır,
-// farkı git diff'te inceler ve commit'ler. Kullanım: npm run sync-site [-- --site https://gethanas.com]
+// Çekirdek sitenin (gethanas.com) ortak parçalarını vendor/site/'a kopyalar: üst çubuk, footer, CSS (fontlarıyla), favicon
+// ve çerez bandı/analitik betiği (çekirdekte site/client/consent.ts, derlenmiş hâli; VIB-157).
+// Blog derlemesi ağa çıkmaz; bu dosyaları okur. Landing'in görünümü, footer'ı, onay betiği ya da GTM_ID değişince
+// geliştirici çalıştırır, farkı git diff'te inceler ve commit'ler. Kullanım: npm run sync-site [-- --site https://gethanas.com]
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 
@@ -27,9 +28,14 @@ const footer = pick(html, /<footer class="foot">[\s\S]*?<\/footer>/, "footer (<f
 const cssHref = pick(html, /<link rel="stylesheet" href="([^"]+)">/, "stylesheet linki");
 // SVG ikon: çekirdek 2026-11-18'den (VIB-72) beri önce /favicon.ico'yu listeliyor; blog yalnızca SVG'yi kullanır.
 const iconHref = pick(html, /<link rel="icon" href="([^"]+)" type="image\/svg\+xml">/, "SVG favicon linki");
+// Çerez bandı ve GA4 (GTM) yalnızca bu betikle yüklenir (çekirdek TECH_PLAN §31); içeriği değiştirilmez, tek kaynağı çekirdek.
+const consentHref = pick(html, /<script type="module" src="(\/assets\/consent-[^"]+\.js)">/, "çerez onayı betiği (consent-*.js)");
 
 const cssUrl = new URL(cssHref, PAGE);
 let css = await (await get(cssUrl.href)).text();
+const consentJs = await (await get(new URL(consentHref, PAGE).href)).text();
+// Blog yalnızca bu tek dosyayı kopyalar: çekirdek derlemesi betiği parçalara bölerse (import) kopya çalışmaz.
+if (/(?:^|[;}\s])import\s*[{*"'(]|\bfrom\s*["']/.test(consentJs)) throw new Error(`${consentHref}: betik tek dosya değil (import var); blog kopyası çalışmaz`);
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(`${OUT}/assets`, { recursive: true });
@@ -53,8 +59,9 @@ writeFileSync(`${OUT}/header.html`, `${header}\n`);
 writeFileSync(`${OUT}/footer.html`, `${footer}\n`);
 writeFileSync(`${OUT}/site.css`, css);
 writeFileSync(`${OUT}/favicon.svg`, Buffer.from(await (await get(new URL(iconHref, PAGE).href)).arrayBuffer()));
+writeFileSync(`${OUT}/consent.js`, consentJs);
 writeFileSync(
   `${OUT}/SOURCE.json`,
-  `${JSON.stringify({ source: PAGE, syncedAt: new Date().toISOString().slice(0, 10), css: cssUrl.pathname, favicon: iconHref, assets: fonts }, null, 2)}\n`,
+  `${JSON.stringify({ source: PAGE, syncedAt: new Date().toISOString().slice(0, 10), css: cssUrl.pathname, favicon: iconHref, consent: consentHref, assets: fonts }, null, 2)}\n`,
 );
-console.log(`vendor/site güncellendi: ${PAGE} (css ${cssUrl.pathname}, ${fonts.length} font)`);
+console.log(`vendor/site güncellendi: ${PAGE} (css ${cssUrl.pathname}, ${fonts.length} font, onay betiği ${consentHref})`);
