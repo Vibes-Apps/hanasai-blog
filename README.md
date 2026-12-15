@@ -10,14 +10,14 @@ content/posts/*.md     yazılar (dosya adı = adres). Editörün yazdığı tek 
 public/                _headers (blog CSP'si) ve images/ (CMS medya klasörü → /blog/images)
 src/                   derleme: zod şeması, markdown-it kuralları, sayfa şablonları, RSS, sitemap → dist/
 styles/blog.css        bloga özgü görünüm (site CSS'inin üstüne)
-vendor/site/           çekirdek siteden kopya: üst çubuk, footer, CSS, font, favicon (npm run sync-site)
+vendor/site/           çekirdek siteden kopya: üst çubuk, footer, CSS, font, favicon, çerez onayı betiği (npm run sync-site)
 cms/                   yönetim ekranı: Sveltia CMS yapılandırması (config.ts), derleme (Vite), giriş Worker'ı (worker/auth.js)
 scripts/               tarayıcı kontrolleri (blog-check, cms-check), sync-site
 ```
 
 | Worker | Adres | Ne sunar | Deploy |
 | --- | --- | --- | --- |
-| `hanasai-blog` | route `gethanas.com/blog*` | yalnızca statik dosya (script yok, gizli değer yok) | GitHub Actions, `main`'e her push |
+| `hanasai-blog` | route `gethanas.com/blog*` | yalnızca statik dosya (Worker kodu ve gizli değer yok; sayfalardaki tek script çekirdeğin çerez onayı betiği) | GitHub Actions, `main`'e her push |
 | `hanasai-cms` | custom domain `cms.gethanas.com` | Sveltia CMS (statik) + `/auth`, `/callback` (GitHub App girişi) | elle |
 
 `gethanas.com/blog*` route'u aynı hostname'deki çekirdek Worker'ın (Custom Domain) önüne geçer; çekirdeğin diğer yolları etkilenmez.
@@ -50,7 +50,7 @@ scripts/               tarayıcı kontrolleri (blog-check, cms-check), sync-site
   `<` karakteri unicode kaçışıyla yazılır (metindeki `</script>` bloğu erken kapatamaz). Yazı: `BlogPosting` (`headline`, `description`, `datePublished`, `updated` varsa `dateModified`, kapak varsa
   `image`, `author` ve `publisher` = Organization "Hanas" `@id https://gethanas.com/#org` (kişi adı yok), `mainEntityOfPage` = canonical,
   etiketler `keywords`) + `BreadcrumbList` (Home › Blog › yazı). `/blog/` ve etiket sayfaları: `BreadcrumbList` + yazıların `ItemList`'i.
-  noindex sayfalarda (boş etiket, 404) yok. Veri bloğu çalıştırılmaz: script'e izin vermeyen CSP onu engellemez (`npm run check`, ihlal
+  noindex sayfalarda (boş etiket, 404) yok. Veri bloğu çalıştırılmaz: CSP'nin `script-src`'si onu engellemez (`npm run check`, ihlal
   yok). Liste yazılarının ("7 best …") içeriğinden `ItemList` üretmek kapsam dışı.
 - **Marka:** şablonda "Hanas" (`BRAND`, `src/config.ts`): `og:site_name`, başlıklar, RSS başlığı, varsayılan yazar "The Hanas team".
   Logodaki yazı (`vendor/site`) çekirdekle aynı kalır. Yazıların içeriği (ör. `author` alanı) editörün.
@@ -65,7 +65,7 @@ npm run lint
 npm run build            # dist/ (taslaklar hariç; canlıya giden bu)
 npm run build:drafts     # taslaklar dahil, yalnızca yerel önizleme
 npm run dev              # build + wrangler dev → http://127.0.0.1:8790/blog/
-npm run check            # tarayıcı: 390/1280 px taşma, CSP ihlali, konsol hatası (dev açıkken)
+npm run check            # tarayıcı: 390/1280 px taşma, CSP ihlali, konsol hatası, çerez bandı ve GA4 (dev açıkken)
 npm run sync-site        # vendor/site'ı canlı gethanas.com'dan yeniler
 npm run cms:build        # cms/dist (canlı yapılandırma)
 ```
@@ -108,11 +108,21 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
   Token yönetim ekranının origin'inde (`cms.gethanas.com`) localStorage'da durur; `gethanas.com`'dan okunamaz.
 - **Yönetim ekranının CSP'si** (`cms/static/_headers`) blogunkinden gevşek (`style-src 'unsafe-inline'`, `api.github.com`); bu
   yüzden ayrı origin'de. Script yalnızca `'self'` (Sveltia Vite ile derlenir, dış CDN yok).
-- **Blog sayfalarının CSP'si** (`public/_headers`): `default-src 'none'`, script yok. `_headers` yolları `base_path` dahil tam
-  yolla eşleşir (`/blog/assets/*`); yerelde doğrulandı.
+- **Blog sayfalarının CSP'si** (`public/_headers`): `default-src 'none'`; script yalnızca `'self'` ve `www.googletagmanager.com`,
+  `img-src`/`connect-src`'de Google Analytics adresleri (çekirdekteki `site/static/_headers` ile aynı Google adresleri; Turnstile ve
+  `'unsafe-inline'` yok). Sayfalardaki tek script çekirdeğin çerez onayı betiği (`/blog/assets/consent-*.js`); başka `<script>`
+  (JSON-LD veri bloğu dışında) derleme testinde reddedilir. `_headers` yolları `base_path` dahil tam yolla eşleşir
+  (`/blog/assets/*`); yerelde doğrulandı.
+- **Çerez bandı ve GA4 (VIB-157, çekirdek TECH_PLAN §31):** bant, "Cookie settings" ve Google Tag Manager yalnızca çekirdeğin
+  derlenmiş onay betiğiyle gelir; Google'a ilk istek ziyaretçi "Accept" deyince gider. Seçim `localStorage`'da
+  `hanas-cookie-consent` anahtarıyla durur; blog ve site aynı köken (`gethanas.com`) olduğu için seçim ikisinde ortak. Sayfaya
+  doğrudan `gtag`/GTM kodu konmaz (ikinci etiket ziyaretleri çift sayar). Çekirdekte betik (`site/client/consent.ts`) ya da
+  `GTM_ID` (`site/config/analytics.ts`) değişip canlıya çıkınca blogda `npm run sync-site` çalıştırılır ve commit'lenir.
 - **Kalan risk:** blog `gethanas.com` ile aynı origin. Bu repoya yazabilen biri `/blog` altına JS koyabilir ve panele girişli
   bir kullanıcının oturumuyla panel isteği yapabilir. Editör sayısı az ve güvenilir tutulur; organizasyonda 2FA önerilir.
-  Ekip dışından editör gelirse: içerik için ayrı repo ya da `blog.gethanas.com` (TECH_PLAN §19).
+  Ekip dışından editör gelirse: içerik için ayrı repo ya da `blog.gethanas.com` (TECH_PLAN §19). Ayrıca GTM kapsayıcısında
+  yayın yetkisi olan biri, ziyaretçi analitiği kabul ettiyse blogda da JS çalıştırabilir (landing'de bu zaten böyle).
+  Yazılarda ham HTML kapalı (`src/markdown.ts`), editör `<script>` ekleyemez.
 
 ## Çekirdekle ortak parçalar (iki yerde duranlar)
 
@@ -120,7 +130,8 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
 | --- | --- | --- | --- |
 | Üst çubuk, footer | `site/pages.ts` `headerHtml`/`footerHtml` | `vendor/site/header.html`, `footer.html` (+ Blog linki `src/shell.ts`) | `npm run sync-site` |
 | Site CSS'i, font, favicon | `site/style.css`, `site/fonts/`, `site/static/favicon.svg` | `vendor/site/site.css`, `assets/`, `favicon.svg` (sayfadaki SVG ikon linkinden) | `npm run sync-site` |
-| Güvenlik başlıkları | `site/static/_headers` | `public/_headers` (daha katı: script yok) | elle |
+| Güvenlik başlıkları | `site/static/_headers` | `public/_headers` (daha katı: `default-src 'none'`, script yalnızca `'self'` ve GTM, Turnstile yok) | elle |
+| Çerez bandı ve analitik | `site/client/consent.ts` (derlenmiş `/assets/consent-*.js`) | `vendor/site/consent.js` | `npm run sync-site` |
 | CTA metni | landing "Early access" bölümü | `src/pages.ts` `postPage` | elle |
 | Blog linki (footer) | `BLOG_LIVE`, 2026-11-18'den beri açık | her zaman | çekirdek repo |
 | Marka ve Organization | `BRAND`, JSON-LD `Organization` (`@id https://gethanas.com/#org`, `/logo-512.png`) | `BRAND`, `ORG_ID`, `ORG_LOGO` (`src/config.ts`) | elle |

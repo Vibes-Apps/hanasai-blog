@@ -30,6 +30,9 @@ export interface BuildResult {
 
 const hash = (data: string | Buffer): string => createHash("sha256").update(data).digest("hex").slice(0, 10);
 
+// Çekirdekten kopyalanan çerez onayı betiği (vendor/site/consent.js; `npm run sync-site`).
+const CONSENT_FILE = "consent.js";
+
 function write(out: string, file: string, data: string | Buffer, files: string[]): void {
   const path = join(out, file);
   mkdirSync(dirname(path), { recursive: true });
@@ -55,7 +58,12 @@ function buildAssets(vendorDir: string, stylesFile: string, out: string, files: 
   const icon = readFileSync(join(vendorDir, "favicon.svg"));
   const favicon = `assets/favicon-${hash(icon)}.svg`;
   write(out, favicon, icon, files);
-  return { css: cssFile, favicon, ...(font ? { font } : {}) };
+  // Çerez bandı ve GA4 (GTM): çekirdeğin derlenmiş onay betiği olduğu gibi (VIB-157, çekirdek TECH_PLAN §31). Google'a giden
+  // her istek yalnızca bu betikten ve ziyaretçi "Accept" deyince. Varlığı build()'in başında denetlenir.
+  const consent = readFileSync(join(vendorDir, CONSENT_FILE));
+  const consentJs = `assets/consent-${hash(consent)}.js`;
+  write(out, consentJs, consent, files);
+  return { css: cssFile, favicon, consentJs, ...(font ? { font } : {}) };
 }
 
 export function build(opts: BuildOptions = {}): BuildResult {
@@ -67,6 +75,10 @@ export function build(opts: BuildOptions = {}): BuildResult {
 
   // Önce içerik: hatalıysa dist/ silinmeden durur (son iyi çıktı yerinde kalır).
   const posts = loadPosts(contentDir, { includeDrafts: opts.includeDrafts ?? false, publicDir });
+  // Onay betiği yoksa sayfalarda bant ve "Cookie settings" çalışmaz: derleme durur, dist/ silinmeden.
+  if (!existsSync(join(vendorDir, CONSENT_FILE))) {
+    throw new Error(`${join(vendorDir, CONSENT_FILE)} yok: çerez onayı betiği \`npm run sync-site\` ile çekirdekten kopyalanır`);
+  }
 
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
