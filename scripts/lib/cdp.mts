@@ -1,7 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 // Gerçek tarayıcı testleri için küçük CDP sürücüsü (headless Chrome). Çekirdek repodan (hanasai/scripts/lib/cdp.mts) kopya;
-// ek: Log alanı açılır, CSP ihlalleri ve ağ hataları errors() içinde döner. Node testleri tarayıcıya özgü hataları yakalamıyor
-// (2026-11-13: no-referrer → Origin: null → formlar 403). Bu yüzden panelin her formu bununla tarayıcıdan gönderilir.
+// ek: Log alanı açılır, CSP ihlalleri ve ağ hataları errors() içinde döner; requests() istek adreslerini verir. Node testleri
+// tarayıcıya özgü hataları yakalamıyor (2026-11-13: no-referrer → Origin: null → formlar 403). Bu yüzden panelin her formu
+// bununla tarayıcıdan gönderilir.
 import { spawn, type ChildProcess } from "node:child_process";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -109,6 +110,12 @@ export class Page {
             ? `log.${e.params.entry.source} ${e.params.entry.text}${e.params.entry.url ? ` (${e.params.entry.url})` : ""}`
             : `console.error ${e.params.args.map((a: any) => a.value ?? a.description).join(" ")}`,
       );
+  }
+
+  // Sayfanın açılışından beri gönderdiği bütün isteklerin adresleri (gezinmeler dahil; Network.requestWillBeSent).
+  // Çerez onayı kontrolü: onay yokken Google'a tek istek bile gitmemeli (VIB-157).
+  requests(): string[] {
+    return this.conn.events.filter((e) => e.method === "Network.requestWillBeSent").map((e) => String(e.params.request.url));
   }
 
   // Ana belge yanıtlarının durum kodları (son gezinmeden bu yana).

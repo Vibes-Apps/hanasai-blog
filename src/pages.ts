@@ -7,7 +7,8 @@ import { tagLabel, TAGS } from "./tags.js";
 
 type Tag = (typeof TAGS)[number];
 
-// Blog sayfalarının HTML'i. CSP (public/_headers): script yok, satır içi stil yok; her görünüm assets'teki CSS'te.
+// Blog sayfalarının HTML'i. CSP (public/_headers): tek script çekirdeğin çerez onayı betiği (assets/consent-*.js; GA4'ü
+// yalnızca "Accept"ten sonra o yükler, VIB-157), satır içi script ve stil yok; her görünüm assets'teki CSS'te.
 // Görünüm çekirdekteki alt sayfalarla aynı iskelet: üst çubuk + <main class="doc"> + footer (Ink & Lagoon).
 
 export const esc = (s: string): string =>
@@ -17,6 +18,7 @@ export interface Assets {
   css: string; // ör. assets/blog-ABC123.css (BASE'e göre)
   font?: string;
   favicon: string;
+  consentJs: string; // ör. assets/consent-ABC123.js: çerez bandı ve GA4 (vendor/site/consent.js)
 }
 
 export interface Ctx {
@@ -60,6 +62,8 @@ function head(m: Meta, a: Assets): string {
   const url = m.canonical ?? abs(m.path);
   const lines = [
     `<meta charset="utf-8">`,
+    // Çekirdekteki gibi head'de modül (ertelenir; footer'daki "Cookie settings"i betik görünür yapar). Başka Google etiketi yok.
+    `<script type="module" src="${BASE}/${a.consentJs}"></script>`,
     `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">`,
     `<title>${esc(m.title)}</title>`,
     `<meta name="description" content="${esc(m.description)}">`,

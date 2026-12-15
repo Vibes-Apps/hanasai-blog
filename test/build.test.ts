@@ -1,4 +1,5 @@
-import { existsSync, readFileSync } from "node:fs";
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { build } from "../src/build.js";
@@ -7,9 +8,18 @@ import { withBlogLink } from "../src/shell.js";
 import { contentDir, outDir, post } from "./helpers.js";
 
 const read = (dir: string, f: string) => readFileSync(join(dir, f), "utf8");
-// JSON-LD veri blokları (VIB-72): çalıştırılmaz, CSP'nin script yasağına girmez. Diğer her şey script'siz kalmalı.
+// JSON-LD veri blokları (VIB-72): çalıştırılmaz, CSP'nin script-src'sine girmez.
 const LD_RE = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
 const stripLd = (html: string): string => html.replace(LD_RE, "");
+// Sayfadaki tek çalışan script: çekirdeğin çerez onayı betiği (VIB-157). Diğer her şey script'siz kalmalı.
+const CONSENT_TAG_RE = /<script type="module" src="\/blog\/(assets\/consent-[0-9a-f]{10}\.js)"><\/script>/g;
+const stripAllowed = (html: string): string => stripLd(html).replace(CONSENT_TAG_RE, "");
+// Çekirdekteki CSP'nin Google adresleri (site/static/_headers); Turnstile ve 'unsafe-inline' yok.
+const CSP =
+  "Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; " +
+  "img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; " +
+  "connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; " +
+  "base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 type LdNode = Record<string, unknown> & { "@type": string };
 const ldGraph = (html: string): LdNode[] => [...html.matchAll(LD_RE)].flatMap((m) => JSON.parse(m[1]!)["@graph"] as LdNode[]);
 const ldOf = (html: string, t: string): LdNode[] => ldGraph(html).filter((n) => n["@type"] === t);
@@ -72,12 +82,13 @@ describe("derleme çıktısı", () => {
     expect(related).not.toContain('href="/blog/guest-calls"');
   });
 
-  it("CSP'ye uygun: JSON-LD veri bloğu dışında script yok, satır içi stil yok", () => {
+  // VIB-157'de bilerek değişti: önceden "JSON-LD dışında script yok" ve CSP'de script-src yoktu.
+  it("CSP'ye uygun: JSON-LD ve çerez onayı betiği dışında script yok, satır içi stil yok", () => {
     for (const f of r.files.filter((x) => x.endsWith(".html"))) {
       const s = read(out, f);
-      expect(stripLd(s), f).not.toMatch(/<script|<style|\sstyle=/i);
+      expect(stripAllowed(s), f).not.toMatch(/<script|<style|\sstyle=/i);
     }
-    expect(read(out, "_headers")).toMatch(/Content-Security-Policy: default-src 'none'; style-src 'self'/);
+    expect(read(out, "_headers").split(/\r?\n/)).toContain(`  ${CSP}`);
   });
 
   it("etiket sayfası yalnızca o etiketin yazılarını listeler", () => {
@@ -161,7 +172,7 @@ describe("kapak görseli", () => {
   });
 
   it("CSP'ye uygun kalır (satır içi stil yok)", () => {
-    for (const f of ["index.html", "with-cover.html", "no-cover.html"]) expect(stripLd(read(out, f))).not.toMatch(/\sstyle=|<script/i);
+    for (const f of ["index.html", "with-cover.html", "no-cover.html"]) expect(stripAllowed(read(out, f))).not.toMatch(/\sstyle=|<script/i);
   });
 });
 
@@ -283,6 +294,57 @@ describe("hatalı içerik", () => {
     build({ contentDir: contentDir({ "ok.md": post() }), outDir: out });
     expect(() => build({ contentDir: contentDir({ "ok.md": post(), "bad.md": post({ description: "short" }) }), outDir: out })).toThrow(ContentError);
     expect(existsSync(join(out, "ok.html"))).toBe(true);
+  });
+});
+
+// VIB-157 (çekirdek TECH_PLAN §31): blog, sitedeki çerez bandını ve GA4'ü (GTM) çekirdeğin onay betiğiyle alır. Google'a
+// giden her istek yalnızca bu betikten ve "Accept"ten sonra; sayfaya doğrudan gtag/GTM kodu konmaz (çift sayım).
+describe("çerez onayı ve analitik", () => {
+  const { out, r } = site({
+    "guest-calls.md": post({ title: "Missed calls", date: "2026-11-10", tags: ["missed-calls", "hotels-and-bbs"] }),
+  });
+  const pages = { liste: "index.html", yazı: "guest-calls.html", etiket: "tag/missed-calls.html", "boş etiket": "tag/product-news.html", "404": "404.html" };
+
+  it("her sayfa türünde head'de, <meta charset>'tan hemen sonra tek onay betiği; dosya derlemede var", () => {
+    for (const [kind, f] of Object.entries(pages)) {
+      const html = read(out, f);
+      const tags = [...html.matchAll(CONSENT_TAG_RE)];
+      expect(tags, kind).toHaveLength(1);
+      expect(html, kind).toMatch(/<head>\n<meta charset="utf-8">\n<script type="module" src="\/blog\/assets\/consent-[0-9a-f]{10}\.js"><\/script>\n/);
+      expect(r.files, kind).toContain(tags[0]![1]);
+    }
+  });
+
+  it("derlenen betik çekirdeğin kopyası: aynı localStorage anahtarı ve GTM kapsayıcısı, içerik değişmeden", () => {
+    const file = [...read(out, "index.html").matchAll(CONSENT_TAG_RE)][0]![1]!;
+    const js = read(out, file);
+    expect(js).toBe(readFileSync("vendor/site/consent.js", "utf8"));
+    expect(js).toContain('"hanas-cookie-consent"');
+    // Çekirdek derlemesi (minify) kimliği ayrı sabite koyar: `var d="GTM-…"` … `gtm.js?id=${d}`.
+    expect(js).toContain('"GTM-TNXHKVSQ"');
+    expect(js).toContain("https://www.googletagmanager.com/gtm.js?id=");
+    expect(js).not.toMatch(/(?:^|[;}\s])import\s*[{*"'(]/);
+  });
+
+  it("sayfalarda doğrudan Google etiketi yok (çift sayım koruması)", () => {
+    for (const f of r.files.filter((x) => x.endsWith(".html"))) {
+      const html = read(out, f);
+      expect(html, f).not.toMatch(/googletagmanager|google-analytics|gtag\(|gtm\.js|\bGTM-[A-Z0-9]{4,}|\bG-[A-Z0-9]{6,}\b|dataLayer/);
+    }
+  });
+
+  it("footer'da Cookie settings düğmesi (betik çalışınca görünür)", () => {
+    expect(read(out, "index.html")).toContain('<button type="button" class="foot__cookie" data-cookie-settings hidden>Cookie settings</button>');
+  });
+
+  it("vendor/site/consent.js yoksa derleme durur ve önceki dist/ çıktısına dokunmaz", () => {
+    const vendor = mkdtempSync(join(tmpdir(), "blog-vendor-"));
+    cpSync("vendor/site", vendor, { recursive: true });
+    rmSync(join(vendor, "consent.js"));
+    const dist = outDir();
+    build({ contentDir: contentDir({ "ok.md": post() }), outDir: dist });
+    expect(() => build({ contentDir: contentDir({ "ok.md": post() }), outDir: dist, vendorDir: vendor })).toThrow(/consent\.js yok.*sync-site/);
+    expect(existsSync(join(dist, "ok.html"))).toBe(true);
   });
 });
 
