@@ -4,7 +4,7 @@ description: An AI voice agent talks with callers, an IVR asks them to press key
 cover: /blog/images/ai-voice-agent-vs-ivr-vs-chatbot-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for phone, bell, document and shield on a dark teal and violet background
 date: 2026-11-20
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -16,7 +16,14 @@ draft: false
 
 An AI voice agent holds a spoken conversation with a caller, an IVR (interactive voice response) plays a menu and waits for the caller to press keys or say a set word, and a chatbot works in text on a website or app. All three can "answer" a hotel's enquiries, but only the first two sit on the phone line, and only the voice agent lets the caller say what they want in their own words.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, which is a voice agent. We describe the three categories in general terms and say where a voice agent is the weaker choice. We did not test any other product for this article.**Key Takeaways**The three differ in channel and in how the guest speaks: a voice agent is spoken conversation on the phone, an IVR is a menu on the phone, a chatbot is text on a screen.An IVR is predictable and cheap to reason about, but callers can get stuck in menus. A voice agent is flexible, but can misunderstand.A chatbot does nothing for a guest who is already ringing your number.They are not exclusive: many hotels use a chatbot on the website and a voice agent or menu on the phone.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, which is a voice agent. We describe the three categories in general terms and say where a voice agent is the weaker choice. We did not test any other product for this article.
+
+> **Key Takeaways**
+>
+> - The three differ in channel and in how the guest speaks: a voice agent is spoken conversation on the phone, an IVR is a menu on the phone, a chatbot is text on a screen.
+> - An IVR is predictable and cheap to reason about, but callers can get stuck in menus. A voice agent is flexible, but can misunderstand.
+> - A chatbot does nothing for a guest who is already ringing your number.
+> - They are not exclusive: many hotels use a chatbot on the website and a voice agent or menu on the phone.
 
 ## The three in one table
 
@@ -94,7 +101,7 @@ _Five questions to put to any vendor_
 
 ## How Hanas does it, as one example
 
-Hanas is the product we make, so this is one vendor’s approach, not a standard. As of 13 December 2026, it is a voice agent that answers day and night in the caller’s language, says at the start of the call that it is an AI assistant and that the call is recorded, quotes only rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Voice is one channel: Hanas is built to cover DMs, WhatsApp, Instagram, Facebook and a CRM too, with channels rolling out in stages. It does not connect to a PMS yet. Call transcripts are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default. It is a new product with no customer reviews yet. There is a free trial (14 days or 60 minutes of calls), and plans start at £49 a month excluding VAT; see [Hanas pricing](https://gethanas.com/pricing).
+Hanas is the product we make, so this is one vendor’s approach, not a standard. As of 13 December 2026, it is a voice agent that answers day and night in the caller’s language, says at the start of the call that it is an AI assistant and that the call is recorded, quotes only rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. It does not connect to a PMS yet. Call transcripts are stored in Ireland, its speech provider processes calls in the US, and transcripts are deleted after 30 days by default. It is a new product with no customer reviews yet. There is a free trial (14 days or 60 minutes of calls), and plans start at £49 a month excluding VAT; see [Hanas pricing](https://gethanas.com/pricing).
 
 If you need a booking written into your PMS today, other products describe that feature. Our [comparison of AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) sets out what some of them say, and [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how a phone tool works alongside your booking system.
 
@@ -165,4 +172,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 
 [Hanas](https://gethanas.com/), read on 20 November 2026. Added on 13 December 2026: [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) (checked 13 December 2026; the page says the guidance was updated on 15 March 2023 and is under review after the Data (Use and Access) Act) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT). Category descriptions are general and not drawn from a single source. Related Hanas posts are linked above. Product names and trademarks belong to their owners.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: Can an AI receptionist cover the phone at a UK pub with rooms or in
 cover: /blog/images/ai-receptionist-pub-with-rooms-inn-uk-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a calendar and a bell icon.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -16,7 +16,14 @@ draft: false
 
 An AI receptionist can answer the phone at a pub with rooms or an inn when your team is pulling pints or running the pass. It is best at routine room questions (rates you have entered, parking, dogs, check-in, hours) and at taking room-booking requests and messages for staff to deal with later. It is weaker at table bookings, events and kitchen questions, and it does not replace a person for key handover or a guest who arrives at midnight.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas is built around accommodation, so pubs with rooms are a partial fit, and we say where below. Statements about Hanas come from gethanas.com, read on 17 November 2026. We have not tested Hanas in a working pub, and we have no pub customers or case studies to show you.**Key Takeaways**The hard part for a pub with rooms is one phone number carrying room bookings, table bookings, events and kitchen questions, often at the busiest moment of service.An AI receptionist suits the room side best: answering routine questions, taking room requests and messages, and covering evenings and busy sessions.It does not solve late arrivals or key handover on its own. You still need a clear process, such as a key safe or a named person on call.Hanas is built around accommodation. Whether it answers table, event or kitchen questions depends on what you put in its profile, and its site does not list these as features.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas is built around accommodation, so pubs with rooms are a partial fit, and we say where below. Statements about Hanas come from gethanas.com, read on 17 November 2026. We have not tested Hanas in a working pub, and we have no pub customers or case studies to show you.
+
+> **Key Takeaways**
+>
+> - The hard part for a pub with rooms is one phone number carrying room bookings, table bookings, events and kitchen questions, often at the busiest moment of service.
+> - An AI receptionist suits the room side best: answering routine questions, taking room requests and messages, and covering evenings and busy sessions.
+> - It does not solve late arrivals or key handover on its own. You still need a clear process, such as a key safe or a named person on call.
+> - Hanas is built around accommodation. Whether it answers table, event or kitchen questions depends on what you put in its profile, and its site does not list these as features.
 
 ## The two-in-one phone problem
 
@@ -38,7 +45,7 @@ _One phone number, three kinds of call_
 
 **Answer routine room questions from a profile.** You paste your website link and the AI drafts a profile of rooms, hours and policies. Your team reviews it before anything goes live. For a pub: check-in times, parking, dogs, breakfast, whether the bar is the reception, and rates. Hanas quotes only the rates you enter. If no rate applies, it takes details and asks staff to call back.
 
-**Take room-booking requests.** The AI collects the details and sends a request to staff. On Hanas, if you keep approval with staff, they approve or decline each request by email, with a single approval button, or in a web dashboard, and nothing is confirmed to the guest until staff say yes. You can instead set Hanas to confirm automatically. See [why staff approval matters](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+**Take room-booking requests.** The AI collects the details and sends a request to staff. On Hanas, staff approve or decline each request by email, with a single approval button, or in a web dashboard, and nothing is confirmed to the guest until staff say yes. See [why staff approval matters](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 
 **Pass on questions it cannot answer.** If a caller asks something the profile does not cover, Hanas says so, offers to pass it on and creates a callback request.
 
@@ -179,7 +186,7 @@ Hanas's site does not list table bookings as a feature. Whether a call about a t
 
 ### Will the AI confirm a room booking while we are busy?
 
-That is your setting. If you keep approval with staff, nothing is confirmed to the guest until they approve it. You can instead set Hanas to confirm automatically within the rules you give it. Because Hanas cannot see a calendar or PMS today, keeping approval on at first is the cautious choice.
+No. Hanas sends a request, and nothing is confirmed to the guest until staff approve it. It cannot see a calendar or PMS today, so staff check availability before they say yes.
 
 ### What about guests who arrive after the bar closes?
 
@@ -214,4 +221,4 @@ Pages read on 17 November 2026: [Hanas](https://gethanas.com), [Hanas for boutiq
 
 External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: Should an AI receptionist confirm bookings on the call, or send a r
 cover: /blog/images/should-ai-confirm-hotel-bookings-staff-approval-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a check mark and a shield.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -17,13 +17,20 @@ draft: false
 
 It depends on how much your hotel can trust the data the AI sees and how much a wrong booking would cost you. If your availability and rates are held in a system the AI can read and write reliably, confirming on the call is faster for the guest and loses fewer bookings. If they are not, or your rooms vary in ways a system does not capture, having a person approve each request is the safer design. It is slower, and that delay has a real cost. Which suits you is a business decision, not a technical one.
 
-> **Disclosure.** We make Hanas, an AI phone receptionist for small hotels. Hanas lets the owner choose between staff approval and automatic confirmation, so we have an interest in this question. We say below where each choice is the weaker one. This is general information, not legal advice. We are a software company, not a law firm.**Key Takeaways**Confirm-on-call has real advantages: no wait for the guest, and fewer callers who book elsewhere while waiting for a reply. Staff approval gives up some of that speed.Staff approval protects against the AI quoting a room or rate that is wrong, and lets a person handle odd requests. It does not remove the need for staff to respond promptly.The legal rules we read apply to both models. Staff approval is not a legal requirement we found, but it makes it easier to argue that a person decides each booking. That is our interpretation, not a ruling.Taking card details by voice raises separate payment-security questions.
+> **Disclosure.** We make Hanas, an AI phone receptionist for small hotels. Hanas uses staff approval and never confirms a booking itself, so we have an interest in this question. We say below where each choice is the weaker one. This is general information, not legal advice. We are a software company, not a law firm.
+
+> **Key Takeaways**
+>
+> - Confirm-on-call has real advantages: no wait for the guest, and fewer callers who book elsewhere while waiting for a reply. Staff approval gives up some of that speed.
+> - Staff approval protects against the AI quoting a room or rate that is wrong, and lets a person handle odd requests. It does not remove the need for staff to respond promptly.
+> - The legal rules we read apply to both models. Staff approval is not a legal requirement we found, but it makes it easier to argue that a person decides each booking. That is our interpretation, not a ruling.
+> - Taking card details by voice raises separate payment-security questions.
 
 ## The two models
 
 **Model A: the AI confirms.** The AI checks availability, quotes a rate, and creates the reservation, usually by writing into the property management system (PMS). Some products also take payment or a card hold on the call.
 
-**Model B: the AI takes a request.** The AI collects dates, room type, guest details and any special requests, reads them back, and sends a request. A member of staff checks it and then approves, declines or calls back. Nothing is confirmed to the guest until the person says yes. Hanas supports this model: the owner can set it so that staff approve each booking.
+**Model B: the AI takes a request.** The AI collects dates, room type, guest details and any special requests, reads them back, and sends a request. A member of staff checks it and then approves, declines or calls back. Nothing is confirmed to the guest until the person says yes. Hanas works this way: staff approve each booking.
 
 ![Two booking flows side by side: in one the AI checks availability and confirms the booking on the call; in the other the AI takes a request, staff review it and then confirm or decline](/blog/images/should-ai-confirm-hotel-bookings-staff-approval-booking-flows.png)
 
@@ -47,13 +54,13 @@ Within Model A, vendors differ on what they write to the PMS and whether they ta
 
 ## What staff approval costs
 
-Be honest about this part, because it is the case against our own default.
+Be honest about this part, because it is the case against our own design.
 
 - **Delay.** The guest waits. How long depends on how quickly your team responds, and during busy periods that may be hours.
 - **Staff time.** Someone has to read every request and act on it. For a hotel with no front-desk cover for part of the day, that is a real constraint.
 - **Lost bookings.** A slow reply can lose the booking, as above.
 
-If your hotel cannot approve requests quickly, you can set Hanas to confirm automatically instead. If you need bookings written into a PMS today, Hanas is the weaker choice.
+If your hotel cannot approve requests quickly, or you need bookings confirmed on the call or written into a PMS today, Hanas is the weaker choice.
 
 ## The two models side by side
 
@@ -126,7 +133,7 @@ Four nearby questions come up once you have chosen a model. How should the call 
 2. Check whether your availability and rates live in one place the AI can read reliably; if not, staff approval is the safer start. [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) explains how that works.
 3. List the requests you would never want confirmed automatically, such as groups, dogs, accessibility needs and discounts.
 4. Decide your out-of-hours rule; the [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) walks through it.
-5. Run a 14-day trial with approval on, count how many requests staff answer within your target, then decide whether automatic confirmation is worth switching on.
+5. Run a 14-day trial, count how many requests staff answer within your target, and decide whether that speed is good enough or you need a product that confirms on the call.
 6. Check your confirmation email wording against [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ## What this will not do (the risk nobody mentions)
@@ -152,7 +159,7 @@ It can, if replies are slow. A caller told "we will come back to you" may ring t
 
 ### Does Hanas confirm bookings or take payment?
 
-That is the owner's setting. Hanas can send each booking to staff for approval, so nothing is confirmed to the guest until a person says yes, or it can confirm automatically. Payment is not part of what this article assumes. Hanas does not connect to a PMS yet, so check its site for the current position before relying on any feature.
+Neither. Hanas sends each booking to staff for approval, so nothing is confirmed to the guest until a person says yes, and it never takes payment. Hanas does not connect to a PMS yet, so check its site for the current position before relying on any feature.
 
 ### Do I need to send a written confirmation either way?
 
@@ -160,7 +167,7 @@ The regulations we read (regulation 16) require confirmation of a distance contr
 
 ### Can I start with approval and switch to automatic later?
 
-Yes, because the owner sets it and can change it as trust builds. Many hotels start with approval, learn which requests are routine, and only then widen automatic confirmation, for example at night only. The [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows where that decision sits in the process.
+Not with Hanas: it always sends requests for staff approval and does not offer automatic confirmation. With products that offer both, many hotels start with approval, learn which requests are routine, and only then widen automatic confirmation, for example at night only. The [one-week set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows where that decision sits in the process.
 
 ## Sources
 
@@ -181,4 +188,4 @@ All pages were read on 17 November 2026 and the legislation.gov.uk and PCI pages
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every legal or regulatory point links to a primary source, we label our own interpretations, vendor claims are attributed and dated, we say where Hanas is the weaker choice, and we disclose that we make Hanas. We correct errors promptly. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: PolyAI is an enterprise voice AI platform with a hotel page. Here a
 cover: /blog/images/polyai-alternatives-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-19
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -14,9 +14,16 @@ tags:
 draft: false
 ---
 
-If you run a small hotel and are looking at PolyAI for phone answering, the alternatives worth comparing are D3x (PMS-connected, public per-room price), Dextr AI (booking across channels), Akia and Canary Technologies (phone bundled into a wider guest platform), Motel4 (self-serve, no PMS) and Hanas (public price, owner-set control). PolyAI describes itself as an enterprise platform, but its pricing page now lists self-serve plans from $49 a month (read 13 December 2026), so the real question is how much hotel-specific setup you want to do yourself and which systems it connects to.
+If you run a small hotel and are looking at PolyAI for phone answering, the alternatives worth comparing are D3x (PMS-connected, public per-room price), Dextr AI (booking across channels), Akia and Canary Technologies (phone bundled into a wider guest platform), Motel4 (self-serve, no PMS) and Hanas (public price, staff approval on every booking). PolyAI describes itself as an enterprise platform, but its pricing page now lists self-serve plans from $49 a month (read 13 December 2026), so the real question is how much hotel-specific setup you want to do yourself and which systems it connects to.
 
-> **Disclosure.** We make Hanas, one of the alternatives below. We say where Hanas is the weaker choice. Everything about other vendors comes from their own public pages, re-read on 13 December 2026 for PolyAI's homepage, pricing and hotels pages and for Hanas pricing, read on 19 November 2026 for the rest of the PolyAI and Hanas pages, on 18 November 2026 for Akia and Canary, and on 17 November 2026 for the rest. We did not test any other product. Where a page did not answer a question, we write "not stated".**Key Takeaways**PolyAI's homepage calls it an "Enterprise Voice AI" platform, and its pricing page (read 13 December 2026) now lists Essentials at $49 a month with 250 minutes, Plus at $199 with 1,000, Scale at $299 per location with 1,500, and a custom Enterprise tier.Its hotel page says the agent can take reservations and "process payments over the phone", and that it integrates with "most" property management systems (PMSs). No PMS is named and the languages are not listed.For a small hotel, the usual trade-off is breadth and compliance claims against price visibility and setup effort. Ask for a quote at your own call volume before comparing.Hanas is the weaker choice if you need PMS integration today. It is a new product and has no customer reviews yet.
+> **Disclosure.** We make Hanas, one of the alternatives below. We say where Hanas is the weaker choice. Everything about other vendors comes from their own public pages, re-read on 13 December 2026 for PolyAI's homepage, pricing and hotels pages and for Hanas pricing, read on 19 November 2026 for the rest of the PolyAI and Hanas pages, on 18 November 2026 for Akia and Canary, and on 17 November 2026 for the rest. We did not test any other product. Where a page did not answer a question, we write "not stated".
+
+> **Key Takeaways**
+>
+> - PolyAI's homepage calls it an "Enterprise Voice AI" platform, and its pricing page (read 13 December 2026) now lists Essentials at $49 a month with 250 minutes, Plus at $199 with 1,000, Scale at $299 per location with 1,500, and a custom Enterprise tier.
+> - Its hotel page says the agent can take reservations and "process payments over the phone", and that it integrates with "most" property management systems (PMSs). No PMS is named and the languages are not listed.
+> - For a small hotel, the usual trade-off is breadth and compliance claims against price visibility and setup effort. Ask for a quote at your own call volume before comparing.
+> - Hanas is the weaker choice if you need PMS integration today. It is a new product and has no customer reviews yet.
 
 ## What PolyAI does well, and who it suits
 
@@ -50,7 +57,7 @@ _The five questions that separate these products_
 | Dextr AI | Multi-channel booking into a PMS | Not stated on the homepage (17 Nov) | Yes (vendor claim) | Pre-authorisation shown in an example | Cloudbeds, Hostaway, Mews, ResNexus, Stayntouch, Track PMS | Not stated |
 | D3x | Independents wanting PMS-connected phone AI | €5 per room a month, plus €100 a month for 5 phone hours (17 Nov) | Looks up and confirms changes in the PMS (new bookings not stated) | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | Self-serve enquiry capture, no PMS | Free 30 minutes; $149, $299, $599 a month (17 Nov) | Captures an enquiry | Not stated | None needed | Not stated |
-| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | £49 Starter, £99 Pro, £199 Premium a month (ex VAT) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | £49 Starter, £99 Pro, £199 Premium a month (ex VAT) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas, as "excluding VAT". Conduit and HiJiffy are covered in our [Conduit alternatives article](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026).
 
@@ -72,9 +79,9 @@ Both sell AI Voice as part of a larger guest-communication offer and neither sho
 
 Motel4's site describes a three-step setup of about 15 minutes: add property details, forward the front-desk line, go live. It says no PMS integration or new hardware is needed. Pricing is a free 30 minutes a month, then $149, $299 and $599 a month. Minutes in each paid tier and data location are not stated.
 
-### Hanas: public price, owner-set control, free trial
+### Hanas: public price, staff approval on every booking, free trial
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out in stages. Setup starts from your website link: it drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website link: it drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live.
 
 The prices are on the page, all excluding VAT, with 30 days’ notice of any price change according to the site: Starter £49 a month with 150 minutes then £0.30 a minute; Pro £99 with 400 minutes then £0.25; Premium £199 with 1,000 minutes then £0.20. A 14-day or 60-minute free trial runs on your own number, whichever comes first.
 
@@ -104,7 +111,7 @@ _A simple way to narrow the field_
 - **You have group-level volume and a procurement process:** PolyAI is built for that, on its own description. Ask for a named PMS list; its self-serve tiers also let one property start without a sales call.
 - **You need bookings written into your PMS:** Dextr AI, D3x, Akia or Canary, according to their own claims. Confirm which PMS and which actions.
 - **You want a price you can model and a quick start:** D3x, Hanas, Motel4 or PolyAI's self-serve tiers, depending on whether you need PMS connection.
-- **You want to choose how much the AI decides:** Hanas lets the owner set whether staff approve each booking or it confirms automatically. Others may offer similar controls; not stated on the pages we read.
+- **You want a person to approve every booking:** Hanas never confirms a booking itself; staff approve or decline each request. Others may offer similar controls; not stated on the pages we read.
 
 Whichever you choose, trial it on your own call types. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) shows how to measure first.
 
@@ -167,4 +174,4 @@ Vendor pages read on 19 November 2026: [PolyAI homepage](https://poly.ai/), [Pol
 
 Re-read on 13 December 2026: PolyAI homepage, pricing and hotels pages, and Hanas pricing. Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

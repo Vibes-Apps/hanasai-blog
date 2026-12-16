@@ -4,7 +4,7 @@ description: A channel manager keeps your rooms and rates in step across booking
 cover: /blog/images/what-is-a-hotel-channel-manager-a-uk-guide-for-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist at a desk in a dark teal and violet setting
 date: 2026-11-28
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -14,7 +14,14 @@ draft: false
 
 A hotel channel manager is software that keeps your room availability and rates the same on every website that sells your rooms. When a room sells on one site, the channel manager updates the others, so you do not sell the same room twice. Small hotels that sell on only one or two sites often do not need one. Hotels that sell on several online travel agents (OTAs) usually do. This guide explains what it does, how it differs from a booking engine and a PMS, and what to ask a vendor. It is general information, and we do not quote prices or compare products.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We do not sell a channel manager and this guide does not recommend one. Features and names change, so check each vendor's own pages.**Key Takeaways**A channel manager distributes availability and rates to the sites that sell your rooms, and brings their bookings back to you.Its main job is preventing double bookings across sites. It is not your website's booking tool (that is the booking engine) and it is not your system of record (that is the PMS).It matters most when you sell on three or more channels. With one or two, updating by hand may be manageable.Ask about the PMS connection, how fast changes reach each site, and the total yearly cost.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We do not sell a channel manager and this guide does not recommend one. Features and names change, so check each vendor's own pages.
+
+> **Key Takeaways**
+>
+> - A channel manager distributes availability and rates to the sites that sell your rooms, and brings their bookings back to you.
+> - Its main job is preventing double bookings across sites. It is not your website's booking tool (that is the booking engine) and it is not your system of record (that is the PMS).
+> - It matters most when you sell on three or more channels. With one or two, updating by hand may be manageable.
+> - Ask about the PMS connection, how fast changes reach each site, and the total yearly cost.
 
 ## What a channel manager does
 
@@ -85,7 +92,7 @@ Vendors charge in different ways: a monthly subscription, a fee per room or per 
 
 A channel manager covers online channels only. Guests who ring, message on WhatsApp or Instagram, or start on a booking site and then call with a question are outside it. If those enquiries are handled by hand, they are the ones most likely to be missed when the team is busy or the hotel is closed.
 
-That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide.
+That is the gap an AI receptionist like Hanas is built for: it answers calls around the clock (WhatsApp, Instagram and SMS are coming soon) and passes every booking request to staff to approve. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide.
 
 Typical calls include [check-in questions](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer), [foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) and [group enquiries](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels), none of which a channel manager touches.
 
@@ -157,4 +164,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Both pages were read on 13 December 2026. We do not rely on any vendor claims in this guide.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: A plain-English guide to UK call recording, UK GDPR, automated deci
 cover: /blog/images/blog4-ai-receptionist-uk-hotel-legal.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a shield with a checkmark, a padlock, a document and a phone.
 date: 2026-11-16
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -159,7 +159,7 @@ We found no UK primary source that requires it, but we recommend saying so in th
 
 ### Can an AI confirm bookings without breaking the rules?
 
-Whether a booking-request tool falls under the automated decision rules is untested, and our reading is unverified. The owner can set Hanas to leave decisions with staff or to confirm automatically, so choose deliberately and keep a person in control of unusual cases. See [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+Whether a booking-request tool falls under the automated decision rules is untested, and our reading is unverified. Hanas leaves every booking decision with staff, which keeps a person in control. See [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 
 ## Sources
 
@@ -187,4 +187,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 
 These primary pages were fetched again today and still say what is described above: [Lawful Business Practice Regulations 2000, regulation 3](https://www.legislation.gov.uk/uksi/2000/2699/regulation/3) (all reasonable efforts to inform users of the system), [Data (Use and Access) Act 2025, section 80](https://www.legislation.gov.uk/ukpga/2025/18/section/80) (Articles 22A to 22D), the [commencement regulations](https://www.legislation.gov.uk/uksi/2026/82/regulation/2/made) (5 February 2026), the ICO page on [what a processor contract must include](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/) and the PCI SSC [FAQ 1210](https://www.pcisecuritystandards.org/faqs/1210/). Other sources are as read on 15 November 2026.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

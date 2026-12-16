@@ -4,7 +4,7 @@ description: A booking request is not a confirmed booking. See the difference, t
 cover: /blog/images/booking-request-vs-confirmed-booking-hotels-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a document, check mark, clock and phone
 date: 2026-11-20
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,14 @@ draft: false
 
 A booking request is a guest asking a hotel for a room on given dates. A confirmed booking is the hotel saying yes, usually with a confirmation sent to the guest. Until that yes, the guest has asked and the hotel has not answered. The distinction matters most when an AI receptionist takes the call, because the product's design decides who says yes: the software, or a member of staff.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. Hanas lets the owner choose between staff approval and automatic confirmation, so we have a stake in this topic. This is general information, not legal advice. We are a software company, not a law firm.**Key Takeaways**A request is what the guest sends or says. A confirmation is what the hotel sends back. The guest should always know which one they have.Hotels differ on whether the confirmation comes from a person, a booking system or an AI. Ask which, and what the guest is told on the call.Clear wording protects both sides: "we have passed your request to the team" is not "you are booked".Whether and when a binding contract exists is a legal question. We give no rule here; we point to the primary sources we read.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. Hanas sends every booking to staff for approval and never confirms one itself, so we have a stake in this topic. This is general information, not legal advice. We are a software company, not a law firm.
+
+> **Key Takeaways**
+>
+> - A request is what the guest sends or says. A confirmation is what the hotel sends back. The guest should always know which one they have.
+> - Hotels differ on whether the confirmation comes from a person, a booking system or an AI. Ask which, and what the guest is told on the call.
+> - Clear wording protects both sides: "we have passed your request to the team" is not "you are booked".
+> - Whether and when a binding contract exists is a legal question. We give no rule here; we point to the primary sources we read.
 
 ## The two terms in plain English
 
@@ -31,14 +38,14 @@ _From request to confirmation_
 | --- | --- | --- | --- | --- |
 | Request taken | A request only | The guest | “I have passed your request to the team. It is not confirmed until you hear from us.” | An acknowledgement, if you send one |
 | Confirmed by staff | A confirmed booking | A member of staff | “Your booking is confirmed for [dates].” | A confirmation email with dates, room, price and cancellation terms |
-| Confirmed automatically | A confirmed booking | The PMS or the AI, as set by the owner | The same sentence, only once the booking exists | The same confirmation email |
+| Confirmed automatically | A confirmed booking | The PMS, or the AI in products that confirm on the call | The same sentence, only once the booking exists | The same confirmation email |
 | Not available | No booking | Staff or the system | “Sorry, we cannot offer those dates. These are the nearest options.” | A follow-up with alternatives |
 
 ## Why the gap exists
 
 Even hotels that answer every call have a gap between asking and confirming. Someone has to check the room is free, that the rate is right for those dates and that any special request can be met. The gap can be seconds, when a system confirms instantly, or hours, when a person approves each one.
 
-An AI receptionist adds one more question: does it only take the request, or can it also say yes? Vendors answer differently. On Hanas the owner decides: staff can approve or decline each request, or Hanas can confirm automatically. Our post on [whether an AI should confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) sets out both models and the trade-offs.
+An AI receptionist adds one more question: does it only take the request, or can it also say yes? Vendors answer differently. Hanas only takes the request: staff approve or decline each one, and Hanas never confirms a booking itself. Our post on [whether an AI should confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) sets out both models and the trade-offs.
 
 ## What the guest should be told
 
@@ -77,7 +84,7 @@ _Four things to decide_
 
 - **Staff confirm.** Suits a small hotel with changing rates or a wish for a human check, as long as you can meet a reply target.
 - **Your system confirms.** Suits a hotel whose PMS or booking engine holds live availability that you trust. See [what a booking engine is](https://gethanas.com/blog/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels) and [booking engine vs channel manager vs PMS](https://gethanas.com/blog/booking-engine-vs-channel-manager-vs-pms-what-is-the-difference).
-- **The AI confirms.** Suits a hotel that has tested the edge cases. With Hanas the owner sets it; Hanas has no PMS connection yet, so staff enter bookings themselves.
+- **The AI confirms.** Suits a hotel that has tested the edge cases. Hanas does not work this way: it sends a request for staff to approve, and it has no PMS connection yet, so staff enter bookings themselves.
 
 ## Do this week
 
@@ -155,4 +162,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 
 Added on 13 December 2026: [GOV.UK, Online and distance selling for businesses](https://www.gov.uk/online-and-distance-selling-for-businesses), read on 13 December 2026.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

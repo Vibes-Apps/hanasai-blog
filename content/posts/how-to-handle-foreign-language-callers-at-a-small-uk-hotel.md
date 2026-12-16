@@ -4,7 +4,7 @@ description: Who phones UK hotels from abroad, what goes wrong when there is a l
 cover: /blog/images/foreign-language-callers-small-hotel-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell and a document.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -118,7 +118,7 @@ Hanas answers calls around the clock. According to its website, a caller can use
 What the Hanas website states, as read on 17 November 2026:
 
 - Every call starts by saying it is an AI assistant and that the call is recorded.
-- It reads details back before it sends a request. If the owner keeps approval with staff, nothing is confirmed to a guest until staff say yes; the owner can also set Hanas to confirm automatically.
+- It reads details back before it sends a request. Nothing is confirmed to a guest until staff say yes.
 - If it cannot answer, it offers to pass the question on and creates a callback request for staff.
 - "Quality differs by language and we do not guarantee any language", and "a name, a number or an accent can still be misheard".
 - Transcripts are stored in Ireland and deleted after 30 days by default. The speech provider processes calls in the US.
@@ -177,7 +177,7 @@ We do not know of an accuracy figure we can cite. Hanas's own website says a nam
 
 ### Does Hanas transfer calls to a person?
 
-Not stated on its website. It describes sending booking requests and callback requests to staff, and the owner chooses whether bookings need staff approval or are confirmed automatically. If live transfer matters to you, ask before you start the free trial. See [the setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) for how escalation rules are set.
+Not stated on its website. It describes sending booking requests and callback requests to staff, and every booking needs staff approval. If live transfer matters to you, ask before you start the free trial. See [the setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) for how escalation rules are set.
 
 ### What should staff say when they cannot understand a caller?
 
@@ -217,4 +217,4 @@ Product names and trademarks belong to their owners.
 
 Re-checked on 13 December 2026: the GOV.UK pages on [types of discrimination](https://www.gov.uk/discrimination-your-rights/types-of-discrimination) and the [disability quick start guide](https://www.gov.uk/government/publications/equality-act-guidance/disability-quick-start-guide-for-service-providers-html), and the VisitBritain [annual UK page](https://www.visitbritain.org/research-insights/inbound-visits-and-spend-annual-uk) (revised 2024 estimates released 4 September 2026; 40.8m UK visits and 278.2m nights in 2025). The market table above is still from the earlier 2024 release.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

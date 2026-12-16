@@ -15,7 +15,15 @@ draft: false
 
 To handle a booking change by phone, find the right booking, check who is calling, understand exactly what they want to change, check availability and the rate, agree any price difference or terms, then repeat the new details back and write them on the booking. The steps are simple; the mistakes come from skipping one when the desk is busy.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not run a hotel front desk, so the checklist is general practice for you to adapt, not a report from our own experience.**Key Takeaways**Find and verify the booking before you discuss any change.Check availability and the rate first; do not promise a change while you are still looking.Say the price difference and any terms out loud, then repeat the new details back.Write the change on the booking straight away, with the date, time and who agreed it.Decide in advance which changes staff can make on the spot and which need a manager.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not run a hotel front desk, so the checklist is general practice for you to adapt, not a report from our own experience.
+
+> **Key Takeaways**
+>
+> - Find and verify the booking before you discuss any change.
+> - Check availability and the rate first; do not promise a change while you are still looking.
+> - Say the price difference and any terms out loud, then repeat the new details back.
+> - Write the change on the booking straight away, with the date, time and who agreed it.
+> - Decide in advance which changes staff can make on the spot and which need a manager.
 
 ## Contents
 

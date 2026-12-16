@@ -4,6 +4,7 @@ description: 'A calm, step-by-step script for handling a guest complaint by phon
 cover: /blog/images/what-to-say-when-a-hotel-guest-complains-by-phone-a-calm-script-for-small-hotels.jpg
 coverAlt: AI-generated illustration of a calm, smiling hotel receptionist at a desk in a dark teal and violet setting
 date: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -14,7 +15,14 @@ draft: false
 
 When a guest rings to complain, listen first, say sorry for the experience, ask what would help, agree one concrete next step and then do it. Do not argue the facts on the first call, and do not promise what you cannot deliver. A calm, structured response settles most complaints faster than a clever one. This guide gives small hotels a short script, a "say this, not that" table and a follow-up routine. It is general good practice, not legal advice, and it quotes no figures because we have none to cite.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not handled complaints for a hotel ourselves, so the script is general practice for you to adapt to your own voice and policies.**Key Takeaways**Let the guest finish, apologise for how they feel without admitting fault you have not checked, and ask what would put it right.Promise only what you can do, say when you will do it, and then do it.Write the complaint down while you are on the call and follow up in writing the same day.Decide in advance who can offer what (a refund, a room move, a gesture) so the person on the phone is not guessing.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not handled complaints for a hotel ourselves, so the script is general practice for you to adapt to your own voice and policies.
+
+> **Key Takeaways**
+>
+> - Let the guest finish, apologise for how they feel without admitting fault you have not checked, and ask what would put it right.
+> - Promise only what you can do, say when you will do it, and then do it.
+> - Write the complaint down while you are on the call and follow up in writing the same day.
+> - Decide in advance who can offer what (a refund, a room move, a gesture) so the person on the phone is not guessing.
 
 ## Why the first minute matters
 
@@ -102,7 +110,7 @@ A script helps, but it has limits worth saying plainly.
 
 A complaint that goes to voicemail is a complaint that grows. An unhappy guest who cannot reach you may write a review instead. Think about who answers when the team is busy or the front desk is closed, and how you will return the call. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) covers that side of it.
 
-An AI receptionist such as Hanas can answer calls and messages at any hour, take the details of a complaint, and pass them to you quickly. The owner chooses how much it does on its own and how much goes to a person; for a sensitive call like a complaint, many owners will want it passed straight to staff. Hanas is a new product, so check what it does today on our site rather than assuming it from this guide.
+An AI receptionist such as Hanas answers calls at any hour (WhatsApp, Instagram and SMS are coming soon), takes the details of a complaint and passes them to your staff quickly. Hanas is a new product, so check what it does today on our site rather than assuming it from this guide.
 
 ## Frequently asked questions
 
@@ -141,4 +149,4 @@ It can answer, stay polite and record the details, then pass the call or a summa
 
 Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We give general guidance, not legal advice, and we disclose that we make Hanas. We have not tested any product for this guide, and we do not claim figures about complaint handling. More about us: [About Hanas](https://gethanas.com/about).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

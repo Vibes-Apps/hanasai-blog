@@ -4,7 +4,7 @@ description: 'What an AI receptionist can and cannot do for a UK B&B or guest ho
 cover: /blog/images/ai-receptionist-bb-guest-house-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a clock and a bell, for an AI receptionist at a B&B.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,14 @@ draft: false
 
 An AI receptionist can answer your phone when you are cooking breakfast, changing beds or out of the house. It can answer routine questions from a profile you have reviewed, take booking requests, take messages and talk to callers in other languages. It cannot be in the building, deal with a guest standing at the door, handle an emergency or make judgement calls. For a B&B or guest house where the owner does everything, it is a way to stop missing calls, not a replacement for you.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas facts in this article come from gethanas.com, read on 17 November 2026. Hanas is a new product, so we have no customer reviews or case studies to show. We did not test any other vendor's product, and we say where Hanas is the weaker choice.**Key Takeaways**An AI receptionist suits B&Bs best as cover for calls you cannot answer: routine questions, booking requests, messages and callers who speak other languages.It cannot be in the house, help a guest in person, handle an emergency or make a judgement call. You stay the person who decides.Before you start, write down what the profile says, when the AI answers, who approves requests and how quickly.Hanas is the weaker choice if you need bookings written into a booking system today.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas facts in this article come from gethanas.com, read on 17 November 2026. Hanas is a new product, so we have no customer reviews or case studies to show. We did not test any other vendor's product, and we say where Hanas is the weaker choice.
+
+> **Key Takeaways**
+>
+> - An AI receptionist suits B&Bs best as cover for calls you cannot answer: routine questions, booking requests, messages and callers who speak other languages.
+> - It cannot be in the house, help a guest in person, handle an emergency or make a judgement call. You stay the person who decides.
+> - Before you start, write down what the profile says, when the AI answers, who approves requests and how quickly.
+> - Hanas is the weaker choice if you need bookings written into a booking system today.
 
 ## Why calls get missed at a B&B
 
@@ -41,7 +48,7 @@ An AI receptionist answers calls using a profile of your property. It does not k
 
 **Answer routine questions from a profile.** Check-in and check-out times, breakfast hours, parking, dogs, directions, room types, whether rooms are en suite, and your cancellation policy. These are the questions that fill a B&B's phone, and the answers rarely change. With Hanas, the AI drafts a hotel profile from your website and your team reviews it. The site says missing details are flagged, not guessed.
 
-**Take booking requests.** The AI collects dates, number of guests, room preference, a name and a contact number, then either sends a request to you or confirms it, depending on how you set it. On Hanas, requests arrive by email and in a dashboard, and you or your staff approve or decline them when you keep approval with you. You can also set Hanas to confirm automatically. For rates, you paste them in, and the receptionist quotes only those. If no rate applies, it takes details and asks you to call back.
+**Take booking requests.** The AI collects dates, number of guests, room preference, a name and a contact number, then sends a request to you. On Hanas, requests arrive by email and in a dashboard, and you or your staff approve or decline them. Hanas never confirms a booking itself. For rates, you paste them in, and the receptionist quotes only those. If no rate applies, it takes details and asks you to call back.
 
 **Answer in other languages.** Hanas lists demo calls in English, German, French, Spanish, Italian, Russian and Arabic, and says it can switch to other languages when a caller changes language. It also says no language is guaranteed and that details are read back before a request is sent. Our article on [handling foreign-language callers](https://gethanas.com/blog/how-to-handle-foreign-language-callers-at-a-small-uk-hotel) goes into this in more detail.
 
@@ -139,7 +146,7 @@ If you go over, the receptionist keeps answering and you get emails at 80% and 1
 Decide in this order, and stop when a question rules a product out.
 
 - **Is the problem missed calls, or live availability?** If you mainly lose calls while you work in the house, an AI that takes requests fits. If you need it to read availability on the call, compare PMS-connected products in [our seven-product comparison](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
-- **How much should it decide?** Keeping approval with you is the safest start. Automatic confirmation suits owners who trust their rates and rules. [Request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) explains what each promises the guest.
+- **Who confirms the booking?** On Hanas you always do: it sends a request, and nothing is confirmed to the guest until you approve. Some other products confirm on the call. [Request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) explains what each promises the guest.
 - **When should it answer?** All calls, or only breakfast, cleaning hours and evenings. [Our out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) helps you list them.
 - **Do you already use a booking system?** If so, expect to enter confirmed bookings twice for now; see [working without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system).
 - **Does the price fit your minutes?** You will not know until you measure, so use a trial.
@@ -173,7 +180,7 @@ Decide in this order, and stop when a question rules a product out.
 ## What this will not do (the risk nobody mentions)
 
 - It repeats what your profile says. Out-of-date breakfast hours or rates will be passed on confidently, so reviewing the profile is a recurring job, not a one-off.
-- It cannot see your calendar. Hanas has no booking-system connection today, so a request can be for a night that is already taken. If you set it to confirm automatically, that risk is larger, which is why many owners keep approval until they have reviewed a few weeks of calls.
+- It cannot see your calendar. Hanas has no booking-system connection today, so a request can be for a night that is already taken. Because you approve every request, you can check the night is free before you say yes.
 - It does not remove your data-protection duties. Callers' voices and details are personal data; start with [the UK GDPR checks for hotels](https://gethanas.com/blog/is-an-ai-receptionist-gdpr-compliant-what-a-uk-hotel-should-check).
 - It will not handle an emergency or a guest at the door. For inns with a bar as well as rooms, see [pubs with rooms](https://gethanas.com/blog/ai-receptionist-for-pubs-with-rooms-and-inns-covering-the-phone-while-the-bar-is).
 
@@ -185,7 +192,7 @@ No. It covers calls you cannot take: it answers routine questions from your prof
 
 ### Can it take a booking and confirm it?
 
-On Hanas that is your setting. If you keep approval with you, it sends a request and nothing is confirmed to the guest until you approve it. You can also set it to confirm automatically. Other vendors work differently, so check their pages. Our guide to [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) covers the trade-offs.
+Hanas takes the booking details and sends a request, and nothing is confirmed to the guest until you approve it. It never confirms a booking itself. Other vendors work differently, so check their pages. Our guide to [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) covers the trade-offs.
 
 ### What if a guest calls with an emergency?
 
@@ -220,4 +227,4 @@ Page read on 17 November 2026: [Hanas](https://gethanas.com/), plus [Hanas for b
 
 External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: 'Which fits a small UK hotel: an AI voice agent, an answering servi
 cover: /blog/images/ai-voice-agent-vs-answering-service-vs-night-porter-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a service bell and a shield on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - comparisons
@@ -17,7 +17,14 @@ draft: false
 
 It depends on what you need covered, and when. A night porter is the only option that is physically in the building, so it is the only one that deals with a guest at the door, a locked-out guest or an emergency on site. A human answering service is a good fit if you only want calls answered and messages passed on, at any hour. An AI voice agent suits properties that want calls answered in several languages, with questions answered from your own information and a booking request logged for staff to approve. Many small hotels combine two. Detailed price workings are in [our cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
-> **Disclosure.** We make Hanas, an AI voice receptionist, so we have a stake in one of the three options. We say below where an AI agent, and Hanas in particular, is the weaker choice. We have not tested any answering service. What we say about them comes from their own public pages, read on 17 November 2026. This is not legal advice.**Key Takeaways**The three options do different jobs. Only a night porter is on site. A human answering service takes messages and, depending on your script, answers set questions. An AI voice agent answers calls in several languages and logs requests for your staff.Cost is rarely the deciding factor. On published prices, 300 call minutes a month is about £94 with Hanas, about £373 with TTNC and about £398 on Posh's Elegant plan. One overnight shift every night is roughly £42,000 to £45,000 a year (our estimate).If anyone could arrive, be locked out or fall ill overnight, a phone service of any kind does not replace someone on site. Check your fire risk assessment before changing night cover.The best fit is often a mix: staff on site when guests need them, and an AI or human call service for the hours and the overflow when nobody can pick up.
+> **Disclosure.** We make Hanas, an AI voice receptionist, so we have a stake in one of the three options. We say below where an AI agent, and Hanas in particular, is the weaker choice. We have not tested any answering service. What we say about them comes from their own public pages, read on 17 November 2026. This is not legal advice.
+
+> **Key Takeaways**
+>
+> - The three options do different jobs. Only a night porter is on site. A human answering service takes messages and, depending on your script, answers set questions. An AI voice agent answers calls in several languages and logs requests for your staff.
+> - Cost is rarely the deciding factor. On published prices, 300 call minutes a month is about £94 with Hanas, about £373 with TTNC and about £398 on Posh's Elegant plan. One overnight shift every night is roughly £42,000 to £45,000 a year (our estimate).
+> - If anyone could arrive, be locked out or fall ill overnight, a phone service of any kind does not replace someone on site. Check your fire risk assessment before changing night cover.
+> - The best fit is often a mix: staff on site when guests need them, and an AI or human call service for the hours and the overflow when nobody can pick up.
 
 ## Start with the question that matters: what must be covered?
 
@@ -36,7 +43,7 @@ The table compares the functions that decide most purchases. "Depends" means the
 | Answers calls out of hours | Yes, 24/7 per the Hanas site | Yes. TTNC and Posh both say 24/7 | Only on the shift |
 | Takes a message | Yes, as a callback request for staff | Yes, its core job | Yes |
 | Answers questions | From the information you give it. If it cannot answer, it offers to pass the question on | Depends on your script and the provider | Yes, with local knowledge |
-| Takes a booking | Logs a request for staff to approve, or confirms it automatically, as the owner sets | Depends. TTNC says it can take orders and book appointments from your script | Yes, and can use your system |
+| Takes a booking | Logs a request for staff to approve; never confirms a booking itself | Depends. TTNC says it can take orders and book appointments from your script | Yes, and can use your system |
 | Handles an emergency | Not stated on the Hanas site. Do not rely on it | Depends. Ask how urgent calls reach you | Yes, if trained, and can act in person |
 | Several languages | Seven on the Hanas site, with a warning that quality varies by language | Not stated on the TTNC or Posh pages we read | Whatever your staff speak |
 | Deals with guests in the building | No | No | Yes |
@@ -50,7 +57,7 @@ Two rows are worth a longer look.
 
 ## The AI voice agent: who it suits, and when it is the weaker choice
 
-An AI voice agent is software that answers a phone call and holds a conversation. Hanas answers in the guest's language, tells the caller it is an assistant and that the call is recorded, and passes bookings and callback requests to your staff to approve, or confirms bookings automatically if the owner sets it that way.
+An AI voice agent is software that answers a phone call and holds a conversation. Hanas answers in the guest's language, tells the caller it is an assistant and that the call is recorded, and passes bookings and callback requests to your staff to approve. It never confirms a booking itself.
 
 **It suits** properties where:
 
@@ -62,7 +69,7 @@ An AI voice agent is software that answers a phone call and holds a conversation
 **It is the weaker choice** when:
 
 - **A caller needs judgement or empathy.** Complaints, weddings and group bookings suit a person.
-- **You need the booking written into your PMS on the call.** Hanas can confirm a booking itself if the owner sets it to, but it does not yet connect to a PMS, so staff enter bookings themselves. Other vendors do offer PMS-connected booking, which we cover in our [comparison of seven AI receptionists](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
+- **You need the booking written into your PMS on the call.** Hanas does not confirm bookings on the call and does not yet connect to a PMS, so staff approve and enter bookings themselves. Other vendors do offer PMS-connected booking, which we cover in our [comparison of seven AI receptionists](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
 - **Data location matters to you.** Hanas stores transcripts in Ireland and deletes them after 30 days by default, but its speech provider processes calls in the US. It is also a new product with no published customer case studies yet.
 
 ## The human answering service: who it suits
@@ -186,4 +193,4 @@ Our own workings: [What an AI receptionist costs in the UK](https://gethanas.com
 
 Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: vendor claims come from the vendor's own page and carry the date we read it, we label estimates, we say where Hanas is the weaker choice and we disclose that we make Hanas. We correct errors promptly. Prices were checked on 17 November 2026 and may change. More about us: [About Hanas](https://gethanas.com/about).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

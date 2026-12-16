@@ -4,7 +4,7 @@ description: 'A day-by-day plan for a small hotel: decide the hours, check your 
 cover: /blog/images/setup-week-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a calendar, phone, check mark and document on a dark teal and violet background
 date: 2026-11-24
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -14,7 +14,15 @@ draft: false
 
 A small hotel can get an AI receptionist ready in about a week if most of the time goes on decisions rather than software: which calls it handles, what it may say, and what your team does with the result. This plan spreads those decisions over seven days. It is a general plan that works for any vendor; the timings are our suggestion, not a promise from any product.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in this topic. Where we mention Hanas, we say what its site says and when we read it. Hanas is new, so check the current state of any product before you plan around it.**Key Takeaways**Most of the work is deciding things: opening windows, what the AI may quote, what it hands to a person and how fast your team replies.Check your own information first. An AI can only repeat accurate rates, check-in times and policies.Test with real questions, including awkward ones, before any guest hears it.Brief the team on what lands in their inbox and who owns it each morning.Treat week one as a pilot. Read the calls, then adjust.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in this topic. Where we mention Hanas, we say what its site says and when we read it. Hanas is new, so check the current state of any product before you plan around it.
+
+> **Key Takeaways**
+>
+> - Most of the work is deciding things: opening windows, what the AI may quote, what it hands to a person and how fast your team replies.
+> - Check your own information first. An AI can only repeat accurate rates, check-in times and policies.
+> - Test with real questions, including awkward ones, before any guest hears it.
+> - Brief the team on what lands in their inbox and who owns it each morning.
+> - Treat week one as a pilot. Read the calls, then adjust.
 
 ## Day 1: Decide what you want it to do
 
@@ -22,7 +30,7 @@ Write one page, in plain words, answering four questions:
 
 1. **When should it answer?** Overnight only, busy periods only, or every call. Our [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) helps you define those windows.
 2. **Which channels?** Phone is the usual starting point. Some products also handle messages or other channels; start with one so you can judge it.
-3. **What may it do?** Answer questions, quote rates you have entered, take details for a booking request. Decide whether a booking is confirmed by a person or automatically, and make that a deliberate choice. Our guide to [booking requests versus confirmed bookings](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) explains the difference in wording.
+3. **What may it do?** Answer questions, quote rates you have entered, take details for a booking request. Decide who confirms a booking. With Hanas a person always does; with other products, make it a deliberate choice. Our guide to [booking requests versus confirmed bookings](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) explains the difference in wording.
 4. **What must always go to a person?** Complaints, safety worries, group bookings, anything unusual.
 
 ![Seven-day plan for setting up an AI receptionist: decide scope, gather facts, configure and review, test calls, brief the team, limited go-live, review and adjust](/blog/images/setup-week-plan.png)
@@ -180,4 +188,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT; 14-day trial with up to 60 minutes of calls) and the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data (the ICO notes the guidance is under review following the Data (Use and Access) Act).
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

@@ -4,7 +4,7 @@ description: A hotel booking engine lets guests book direct on your website. Wha
 cover: /blog/images/what-is-a-hotel-booking-engine-a-uk-guide-for-small-hotels-cover.jpg
 coverAlt: Glass icons for a clock, a check mark, a document and a phone on a dark teal and violet background
 date: 2026-11-27
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -14,7 +14,14 @@ draft: false
 
 A hotel booking engine is the software on your own website that lets guests check availability, pick a room and rate, and book without phoning or emailing you. It is your direct sales channel. For a small hotel, the useful question is not "which engine is best" but "what do I need it to do, and what does it need to connect to". This guide explains the parts, gives a checklist of questions for vendors, and covers two UK rules that affect how an engine shows prices and cancellations. It is general information, not legal advice.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We do not sell a booking engine and this guide does not recommend one. Descriptions are general; features, names and prices change, so check each vendor's own pages.**Key Takeaways**A booking engine takes direct bookings on your website. It is not the same as a channel manager or a PMS, although vendors often bundle them.The jobs that matter: showing live availability, taking the booking, handling payment or a card guarantee, and passing the booking to your PMS so you do not double-book.UK pricing rules: the price a guest first sees must include mandatory charges, and the legal right to cancel an online purchase does not generally apply to accommodation booked for a specific date.Ask every vendor what is included, what costs extra, and what it connects to.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We do not sell a booking engine and this guide does not recommend one. Descriptions are general; features, names and prices change, so check each vendor's own pages.
+
+> **Key Takeaways**
+>
+> - A booking engine takes direct bookings on your website. It is not the same as a channel manager or a PMS, although vendors often bundle them.
+> - The jobs that matter: showing live availability, taking the booking, handling payment or a card guarantee, and passing the booking to your PMS so you do not double-book.
+> - UK pricing rules: the price a guest first sees must include mandatory charges, and the legal right to cancel an online purchase does not generally apply to accommodation booked for a specific date.
+> - Ask every vendor what is included, what costs extra, and what it connects to.
 
 ## What a booking engine does
 
@@ -86,7 +93,7 @@ _What to check in your own booking flow_
 
 Not every guest books online. Some ring, some send a message on Instagram or WhatsApp, and some start on the website and then call with a question. A booking engine covers the website only. If those other enquiries are handled by hand, they are the ones most likely to be missed when the team is busy or the hotel is closed.
 
-That is the gap an AI receptionist like Hanas is built for: it can answer calls and messages around the clock, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+That is the gap an AI receptionist like Hanas is built for: it answers calls around the clock (WhatsApp, Instagram and SMS are coming soon) and passes every booking request to staff to approve. Hanas does not connect to a PMS yet, so check our site for the current position rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ## How to choose: a simple way to decide
 
@@ -159,4 +166,4 @@ GOV.UK, [Data protection and your business](https://www.gov.uk/data-protection-y
 
 Re-checked on 13 December 2026: the CMA guidance (drip pricing, applies from 6 April 2025) and regulation 28 (exception for accommodation with a specific date or period) still read as described above.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

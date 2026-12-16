@@ -4,7 +4,7 @@ description: An AI receptionist answers a hotel's phone with a synthetic voice a
 cover: /blog/images/what-is-ai-receptionist-hotels-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for phone, chat bubble, clock and shield
 date: 2026-11-19
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,14 @@ draft: false
 
 An AI receptionist for hotels is software that answers the hotel's phone with a synthetic voice, understands what the caller says, replies in conversation and passes the outcome to staff. It is not a person, and a good one says so at the start of the call. What differs between products is what happens after the conversation: some only take a message, some send a booking request for a human to approve, and some say they can write a booking straight into your property management system (PMS) or take a card payment.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This is a general explainer, but we use Hanas as the example where we need one, and we say what it does not do. We did not test other products for this article.**Key Takeaways**An AI receptionist is a voice agent on your phone line: it listens, talks back, answers from information you gave it and hands off to staff.The useful question is not "is it AI?" but "what can it do at the end of the call?": take a message, send a request, confirm a booking or take payment.It is not a chatbot, a phone menu or an answering service, though it can replace parts of all three.Check five things before choosing: PMS connection, a published price, setup effort, where call data is stored and how calls reach a person.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This is a general explainer, but we use Hanas as the example where we need one, and we say what it does not do. We did not test other products for this article.
+
+> **Key Takeaways**
+>
+> - An AI receptionist is a voice agent on your phone line: it listens, talks back, answers from information you gave it and hands off to staff.
+> - The useful question is not "is it AI?" but "what can it do at the end of the call?": take a message, send a request, confirm a booking or take payment.
+> - It is not a chatbot, a phone menu or an answering service, though it can replace parts of all three.
+> - Check five things before choosing: PMS connection, a published price, setup effort, where call data is stored and how calls reach a person.
 
 ## The short definition
 
@@ -104,7 +111,7 @@ Start from the problem you are solving, not the feature list.
 
 ## An example: how Hanas does it
 
-Hanas is the product we make, so treat this as an example from one vendor, not a standard. As of 24 November 2026, it answers the phone in the caller's language, quotes only the prices the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. The owner also sets when it answers: nights only, days only or always. It does not connect to a PMS yet, and staff enter bookings themselves. Setup starts from a website link: it drafts a profile of rooms, hours and policies, and the team reviews it before anything goes live. Transcripts are stored in Ireland, and its speech provider processes calls in the US. Voice is one channel: Hanas is built to cover DMs, WhatsApp, Instagram, Facebook and a CRM too, with messaging channels coming soon. It has no customer reviews yet.
+Hanas is the product we make, so treat this as an example from one vendor, not a standard. As of 24 November 2026, it answers the phone in the caller's language, quotes only the prices the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. You decide when calls reach it through call forwarding with your phone provider, for example all calls or only when nobody answers (see our [call forwarding guide](https://gethanas.com/help/call-forwarding)). It does not connect to a PMS yet, and staff enter bookings themselves. Setup starts from a website link: it drafts a profile of rooms, hours and policies, and the team reviews it before anything goes live. Transcripts are stored in Ireland, and its speech provider processes calls in the US. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. It has no customer reviews yet.
 
 If you need bookings written into your PMS today, other products describe that feature. Our [comparison of AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) sets them out.
 
@@ -124,7 +131,7 @@ They should. A well-set-up agent says so in its first sentence, and the same ope
 
 ### Can an AI receptionist take bookings and payments?
 
-Some vendors say their agents can create bookings in a PMS or take a card payment on the call. Others take details and send a request for staff to approve. Hanas lets the owner choose between approval and automatic confirmation. Ask every vendor exactly what happens at the end of the call.
+Some vendors say their agents can create bookings in a PMS or take a card payment on the call. Others take details and send a request for staff to approve. Hanas always sends a request for staff to approve. Ask every vendor exactly what happens at the end of the call.
 
 ### Do I need a PMS connection?
 
@@ -151,4 +158,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We des
 
 Added on 13 December 2026: [ICO, The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), read on 13 December 2026.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

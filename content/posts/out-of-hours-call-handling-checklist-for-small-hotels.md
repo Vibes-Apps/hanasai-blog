@@ -4,7 +4,7 @@ description: 'A practical checklist for small hotels: who answers when the desk 
 cover: /blog/images/out-of-hours-call-handling-checklist-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for a clock, phone, check mark and document on a dark teal and violet background
 date: 2026-11-21
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -15,7 +15,14 @@ draft: false
 
 A small hotel handles out-of-hours calls well when it has decided five things in advance: when "out of hours" starts and ends, who answers, how an urgent call reaches a person, what every other caller is told, and who follows up in the morning. This checklist walks through each one so you can fill it in for your own property in about half an hour.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in how this topic is handled. The checklist works for any set-up: voicemail, an answering service, a night porter, a mobile on the bedside table or an AI receptionist. This is general guidance, not legal advice.**Key Takeaways**Decide the hours first. "Out of hours" is whenever nobody at the property is free to take a call, which often includes busy check-in and breakfast periods, not just nights.Separate urgent calls (a guest in the building needs help) from everything else. Only the first needs to wake someone.Tell callers what will happen next, in one sentence, and then do it. Silence after a message is what loses the booking.Assign the morning follow-up to a named person with a time. A taken message nobody reads is the same as a missed call.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in how this topic is handled. The checklist works for any set-up: voicemail, an answering service, a night porter, a mobile on the bedside table or an AI receptionist. This is general guidance, not legal advice.
+
+> **Key Takeaways**
+>
+> - Decide the hours first. "Out of hours" is whenever nobody at the property is free to take a call, which often includes busy check-in and breakfast periods, not just nights.
+> - Separate urgent calls (a guest in the building needs help) from everything else. Only the first needs to wake someone.
+> - Tell callers what will happen next, in one sentence, and then do it. Silence after a message is what loses the booking.
+> - Assign the morning follow-up to a named person with a time. A taken message nobody reads is the same as a missed call.
 
 ## Step 1: Define what "out of hours" means for you
 
@@ -93,7 +100,7 @@ This is the step most small hotels skip. Decide:
 - **How** staff reply: phone, email or both, in the caller's language where you can.
 - **What happens** to a request nobody answers, and who is alerted.
 
-If you use an AI receptionist that sends requests for staff approval, the follow-up step is where the booking is won or lost. According to its own site (read 21 November 2026), Hanas sends a request by email with an approve or decline button and keeps it in a dashboard. Whether it waits for staff or confirms automatically is the owner's setting, so decide that before you go live.
+If you use an AI receptionist that sends requests for staff approval, the follow-up step is where the booking is won or lost. According to its own site (read 21 November 2026), Hanas sends a request by email with an approve or decline button and keeps it in a dashboard. It never confirms a booking itself, so decide before you go live who checks requests each morning, and by when.
 
 ## Out-of-hours options at a glance
 
@@ -182,4 +189,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Added and re-checked on 13 December 2026: the three GOV.UK pages above. The Hanas page is unchanged from 21 November.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

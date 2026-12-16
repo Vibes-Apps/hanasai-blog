@@ -15,7 +15,15 @@ draft: false
 
 A property management system, or PMS, is the software a hotel uses to run its day-to-day operations: it holds the reservations, the room inventory and the guest records, and it is where the front desk checks guests in and out. This guide explains what a PMS typically does, what it often does not, and what to check when you want other tools, such as an AI receptionist, to work alongside it.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in how PMS integrations are discussed. The definitions below are general and not drawn from any single vendor. Products differ, so treat this as a map, not a specification.**Key Takeaways**A PMS is the hotel's operational record: reservations, rooms, guests, and usually billing and housekeeping.It is not the same as a booking engine or a channel manager, though some products bundle all three.Small hotels sometimes run on a spreadsheet, a diary or a simple tool, and that can work.Before connecting anything, ask what data flows which way, and who enters what by hand.A tool that does not connect to your PMS can still help, as long as your team has a clear hand-off.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, so we have a stake in how PMS integrations are discussed. The definitions below are general and not drawn from any single vendor. Products differ, so treat this as a map, not a specification.
+
+> **Key Takeaways**
+>
+> - A PMS is the hotel's operational record: reservations, rooms, guests, and usually billing and housekeeping.
+> - It is not the same as a booking engine or a channel manager, though some products bundle all three.
+> - Small hotels sometimes run on a spreadsheet, a diary or a simple tool, and that can work.
+> - Before connecting anything, ask what data flows which way, and who enters what by hand.
+> - A tool that does not connect to your PMS can still help, as long as your team has a clear hand-off.
 
 ## What a PMS does
 
