@@ -197,8 +197,31 @@ ${body}`,
   );
 }
 
+// İçindekiler (VIB-153): gövdedeki h2'ler, yazının başında; JavaScript yok, her satır başlığın kimliğine link.
+// Numarasız liste: kimi başlık zaten numaralı ("1. Hanas: ..."), <ol> "4. 1. Hanas" gösterirdi.
+// Kısa yazıda gürültü olmasın diye en az TOC_MIN_SECTIONS bölüm varsa çıkar. Sabit üst çubuğun altında kalmayı
+// sitenin `scroll-padding-top`'ı sağlar (vendor/site/site.css).
+export const TOC_MIN_SECTIONS = 3;
+
+// Yazar gövdeye kendi içindekiler listesini koyduysa (ör. "## Contents") otomatik kutu çıkmaz: aynı liste iki kez görünmesin.
+// O listenin #linkleri başlık kimlikleriyle çalışır (src/markdown.ts headingSlug).
+const OWN_TOC_RE = /^(contents|table of contents|in this article|on this page)$/i;
+
+export function tocHtml(p: Post): string {
+  const sections = p.headings.filter((h) => h.level === 2);
+  if (sections.length < TOC_MIN_SECTIONS || sections.some((h) => OWN_TOC_RE.test(h.text))) return "";
+  return `<nav class="toc" aria-labelledby="toc-h">
+<h2 id="toc-h">In this article</h2>
+<ul>
+${sections.map((h) => `<li><a href="#${esc(h.id)}">${esc(h.text)}</a></li>`).join("\n")}
+</ul>
+</nav>
+`;
+}
+
 export function postPage(p: Post, related: Post[], ctx: Ctx): string {
-  const updated = p.updated && p.updated !== p.date ? `<span aria-hidden="true"> · </span>Updated ${time(p.updated)}` : "";
+  // "Last updated" yalnızca yayın tarihinden farklıysa; kaynağı JSON-LD'deki dateModified ile aynı (`updated`).
+  const updated = p.updated && p.updated !== p.date ? `<span aria-hidden="true"> · </span>Last updated ${time(p.updated)}` : "";
   const rel = related.length
     ? `<nav class="related doc-sec" aria-labelledby="related-h">
 <h2 id="related-h">Related posts</h2>
@@ -226,7 +249,7 @@ ${topicPills(p.tags)}
 <h1>${esc(p.title)}</h1>
 <p class="post-meta">${time(p.date)}${updated}<span aria-hidden="true"> · </span>By ${esc(p.author)}<span aria-hidden="true"> · </span>${minutes(p)}</p>
 </header>
-${p.cover ? `<figure class="post-cover">${coverImg(p, "cover", true)}</figure>\n` : ""}<div class="prose">
+${p.cover ? `<figure class="post-cover">${coverImg(p, "cover", true)}</figure>\n` : ""}${tocHtml(p)}<div class="prose">
 ${p.html}</div>
 </article>
 <aside class="post-cta" aria-labelledby="cta-h">

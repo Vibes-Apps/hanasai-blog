@@ -73,13 +73,48 @@ describe("derleme çıktısı", () => {
     expect(html).toContain('<meta property="article:published_time" content="2026-11-10">');
     expect(html).toContain('<meta property="article:modified_time" content="2026-11-12">');
     expect(html).toContain('<meta name="twitter:card" content="summary">');
-    expect(html).toContain('Updated <time datetime="2026-11-12">12 November 2026</time>');
+    // VIB-153'te bilerek değişti: "Updated" → "Last updated".
+    expect(html).toContain('Last updated <time datetime="2026-11-12">12 November 2026</time>');
     expect(html).toContain("By The Hanas team");
     expect(html).toContain('<a class="btn btn--primary" href="/#start">Start free trial</a>');
     const related = html.slice(html.indexOf('id="related-h"'));
     expect(related.indexOf("/blog/late-arrivals")).toBeGreaterThan(-1);
     expect(related.indexOf("/blog/breakfast")).toBeGreaterThan(-1);
     expect(related).not.toContain('href="/blog/guest-calls"');
+  });
+
+  it("içindekiler: en az 3 h2 varsa yazının başında, sırayla, başlık kimliklerine link (VIB-153)", () => {
+    const body = "Intro.\n\n## First part\n\nA.\n\n### Detail\n\nB.\n\n## What's the cost?\n\nC.\n\n## First part\n\nD.";
+    const { out: o } = site({ "toc.md": post({ title: "With sections" }, body), "short.md": post({ title: "Short" }, "Intro.\n\n## One\n\nA.\n\n## Two\n\nB.") });
+    const html = read(o, "toc.html");
+    const toc = html.slice(html.indexOf('<nav class="toc"'), html.indexOf("</nav>", html.indexOf('<nav class="toc"')));
+    expect(toc).toContain('<h2 id="toc-h">In this article</h2>');
+    expect([...toc.matchAll(/<li><a href="#([^"]+)">([^<]+)<\/a><\/li>/g)].map((m) => [m[1], m[2]])).toEqual([
+      ["first-part", "First part"],
+      ["what-s-the-cost", "What\u2019s the cost?"],
+      ["first-part-2", "First part"],
+    ]);
+    // h3 içindekilerde yok ama kimliği var; her link sayfadaki bir başlığa gider.
+    expect(toc).not.toContain("Detail");
+    expect(html).toContain('<h3 id="detail">Detail</h3>');
+    for (const id of ["first-part", "what-s-the-cost", "first-part-2"]) expect(html).toContain(`<h2 id="${id}">`);
+    // Kutu kapaktan sonra, gövdeden önce.
+    expect(html.indexOf('<nav class="toc"')).toBeLessThan(html.indexOf('<div class="prose">'));
+    // İki bölümlük kısa yazıda kutu yok, başlıklar yine kimlikli.
+    const short = read(o, "short.html");
+    expect(short).not.toContain('class="toc"');
+    expect(short).toContain('<h2 id="one">One</h2>');
+  });
+
+  it("içindekiler: yazarın kendi listesi (## Contents) varsa otomatik kutu çıkmaz, listenin #linkleri başlıklara gider", () => {
+    const body = "## Contents\n\n1. [Part A](#part-a)\n2. [Part B: why](#part-b-why)\n\n## Part A\n\nA.\n\n## Part B: why\n\nB.";
+    const { out: o } = site({ "own.md": post({ title: "Own contents" }, body) });
+    const html = read(o, "own.html");
+    expect(html).not.toContain('class="toc"');
+    for (const id of ["part-a", "part-b-why"]) {
+      expect(html).toContain(`href="#${id}"`);
+      expect(html).toContain(`<h2 id="${id}">`);
+    }
   });
 
   // VIB-157'de bilerek değişti: önceden "JSON-LD dışında script yok" ve CSP'de script-src yoktu.

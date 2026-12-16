@@ -2,7 +2,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { parse as parseYaml } from "yaml";
 import { BASE, SITE_URL, WORDS_PER_MINUTE } from "./config.js";
-import { renderMarkdown } from "./markdown.js";
+import { renderMarkdown, type Heading } from "./markdown.js";
 import { coverFile, formatIssues, frontmatterSchema, isOwnBlogUrl, ownBlogSlug, SLUG_RE, type Frontmatter } from "./schema.js";
 import { TAGS } from "./tags.js";
 
@@ -23,6 +23,8 @@ export interface Post extends Frontmatter {
   selfCanonical: boolean;
   file: string;
   html: string;
+  // Gövdedeki h2 ve h3 başlıkları (kimlikleriyle); yazı sayfasındaki içindekiler bunlardan (VIB-153).
+  headings: Heading[];
   words: number;
   readingMinutes: number;
   warnings: string[];
@@ -89,6 +91,7 @@ export function parsePost(file: string, src: string): Post {
     selfCanonical: !external,
     file: where,
     html: r.html,
+    headings: r.headings,
     words: r.words,
     readingMinutes: readingMinutes(r.words),
     warnings: r.warnings.map((m) => `${where}: ${m}`),
