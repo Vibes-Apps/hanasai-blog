@@ -138,7 +138,7 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
 | Site CSS'i, font, favicon | `site/style.css`, `site/fonts/`, `site/static/favicon.svg` | `vendor/site/site.css`, `assets/`, `favicon.svg` (sayfadaki SVG ikon linkinden) | `npm run sync-site` |
 | Güvenlik başlıkları | `site/static/_headers` | `public/_headers` (daha katı: `default-src 'none'`, script yalnızca `'self'` ve GTM, Turnstile yok) | elle |
 | Çerez bandı ve analitik | `site/client/consent.ts` (derlenmiş `/assets/consent-*.js`) | `vendor/site/consent.js` | `npm run sync-site` |
-| CTA metni | landing "Early access" bölümü | `src/pages.ts` `postPage` | elle |
+| CTA metni ve adresi | landing "Start free trial", kayıt sayfası `/signup` | `src/pages.ts` `postPage`, `CTA_URL` (`src/config.ts`) | elle |
 | Blog linki (footer) | `BLOG_LIVE`, 2026-11-18'den beri açık | her zaman | çekirdek repo |
 | Marka ve Organization | `BRAND`, JSON-LD `Organization` (`@id https://gethanas.com/#org`, `/logo-512.png`) | `BRAND`, `ORG_ID`, `ORG_LOGO` (`src/config.ts`) | elle |
 | `robots.txt` | `Sitemap: https://gethanas.com/blog/sitemap.xml` | — | çekirdek repo |

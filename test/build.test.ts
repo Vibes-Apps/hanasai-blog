@@ -76,7 +76,8 @@ describe("derleme çıktısı", () => {
     // VIB-153'te bilerek değişti: "Updated" → "Last updated".
     expect(html).toContain('Last updated <time datetime="2026-11-12">12 November 2026</time>');
     expect(html).toContain("By The Hanas team");
-    expect(html).toContain('<a class="btn btn--primary" href="/#start">Start free trial</a>');
+    // VIB-149'da bilerek değişti: CTA doğrudan kayıt sayfasına (/#start çapası sitede /signup'a yönleniyordu).
+    expect(html).toContain('<a class="btn btn--primary" href="/signup">Start free trial</a>');
     const related = html.slice(html.indexOf('id="related-h"'));
     expect(related.indexOf("/blog/late-arrivals")).toBeGreaterThan(-1);
     expect(related.indexOf("/blog/breakfast")).toBeGreaterThan(-1);
