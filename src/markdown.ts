@@ -47,8 +47,16 @@ export function isOwnImage(src: string): boolean {
   return host !== null && OWN_HOSTS.includes(host);
 }
 
+// Gövdedeki h2 ve h3 başlıkları: içindekiler (TOC) ve başlığa doğrudan link için (VIB-153).
+export interface Heading {
+  level: 2 | 3;
+  id: string;
+  text: string;
+}
+
 export interface RenderResult {
   html: string;
+  headings: Heading[];
   // Derlemeyi durduran sorunlar (görsel kuralları).
   problems: string[];
   // Derlemeyi durdurmayan uyarılar (etkisizleştirilen link, gövdedeki h1).
@@ -59,6 +67,7 @@ export interface RenderResult {
 interface Env extends MdEnv {
   problems: string[];
   warnings: string[];
+  headings: Heading[];
 }
 const envOf = (env: MdEnv | undefined): Env => env as Env;
 const attr = (v: string | number | null): string => (v === null ? "" : String(v));
@@ -120,6 +129,46 @@ md.core.ruler.push("demote_h1", (state) => {
   }
 });
 
+// Sayfa şablonunun kendi kimlikleri (src/pages.ts, vendor/site/header.html): gövde başlığı bunları alamaz.
+export const RESERVED_IDS = new Set(["topbar", "toc-h", "cta-h", "related-h"]);
+
+// Başlık metninden adres parçası: "What does it cost?" → "what-does-it-cost". Yalnızca a-z, 0-9 ve tire.
+export function headingSlug(text: string): string {
+  const s = text
+    .normalize("NFKD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80)
+    .replace(/-+$/, "");
+  return s || "section";
+}
+
+// h2 ve h3'e kimlik verir ve listeye ekler. Aynı metin ikinci kez geçerse "-2", "-3" eki alır.
+// Kural en sonda çalışır: metin typographer'dan (akıllı tırnak) geçmiş hâliyle okunur.
+md.core.ruler.push("heading_ids", (state) => {
+  const env = envOf(state.env);
+  const used = new Set(RESERVED_IDS);
+  const tokens = state.tokens;
+  for (let i = 0; i < tokens.length; i++) {
+    const t = tokens[i]!;
+    if (t.type !== "heading_open" || (t.tag !== "h2" && t.tag !== "h3")) continue;
+    const inline = tokens[i + 1];
+    const text = (inline?.children ?? [])
+      .map((c) => (c.type === "text" || c.type === "code_inline" ? c.content : c.type === "softbreak" ? " " : ""))
+      .join("")
+      .replace(/\s+/g, " ")
+      .trim();
+    const base = headingSlug(text);
+    let id = base;
+    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
+    used.add(id);
+    t.attrSet("id", id);
+    env.headings.push({ level: t.tag === "h2" ? 2 : 3, id, text });
+  }
+});
+
 const ENTITY: Record<string, string> = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'" };
 
 export function countWords(html: string): number {
@@ -128,9 +177,9 @@ export function countWords(html: string): number {
 }
 
 export function renderMarkdown(src: string): RenderResult {
-  const env: Env = { problems: [], warnings: [] };
+  const env: Env = { problems: [], warnings: [], headings: [] };
   rejectedLinks = [];
   const html = md.render(src, env);
   for (const url of new Set(rejectedLinks)) env.warnings.push(`izin verilmeyen link düz metin olarak bırakıldı: ${url}`);
-  return { html, problems: env.problems, warnings: env.warnings, words: countWords(html) };
+  return { html, headings: env.headings, problems: env.problems, warnings: env.warnings, words: countWords(html) };
 }

@@ -52,6 +52,12 @@ scripts/               tarayıcı kontrolleri (blog-check, cms-check), sync-site
   etiketler `keywords`) + `BreadcrumbList` (Home › Blog › yazı). `/blog/` ve etiket sayfaları: `BreadcrumbList` + yazıların `ItemList`'i.
   noindex sayfalarda (boş etiket, 404) yok. Veri bloğu çalıştırılmaz: CSP'nin `script-src`'si onu engellemez (`npm run check`, ihlal
   yok). Liste yazılarının ("7 best …") içeriğinden `ItemList` üretmek kapsam dışı.
+- **İçindekiler ve başlık kimlikleri (VIB-153):** gövdedeki her h2 ve h3 kimlik alır (`src/markdown.ts` `headingSlug`: küçük
+  harf, aksan sadeleşir, a-z/0-9 dışı tire; tekrar eden başlık `-2`, `-3`; şablonun kendi kimlikleri `RESERVED_IDS` alınmaz).
+  Yazı sayfasında en az 3 h2 varsa kapaktan sonra "In this article" kutusu (`src/pages.ts` `tocHtml`; numarasız liste, çünkü kimi
+  başlık zaten numaralı). Gövdede yazarın kendi listesi ("## Contents" vb.) varsa kutu çıkmaz. Sabit üst çubuğun altında kalmamayı
+  sitenin `scroll-padding-top`'ı sağlar. Meta satırında "Last updated" (`updated`, JSON-LD `dateModified` ile aynı kaynak).
+  Yazıların çoğunda gövdede elle yazılmış "## Related reads" var; şablonun otomatik listesi bu yüzden "Related posts" adında kalır.
 - **Marka:** şablonda "Hanas" (`BRAND`, `src/config.ts`): `og:site_name`, başlıklar, RSS başlığı, varsayılan yazar "The Hanas team".
   Logodaki yazı (`vendor/site`) çekirdekle aynı kalır. Yazıların içeriği (ör. `author` alanı) editörün.
 

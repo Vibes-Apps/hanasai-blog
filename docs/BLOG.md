@@ -67,6 +67,13 @@ Legal & Compliance · Integrations & PMS · Product News
 Okuma süresi (dakikada yaklaşık 200 kelime), yazı sonundaki "Get early access" kutusu ve ilgili yazılar (önce ortak etiketli,
 sonra en yeni yazılar) kendiliğinden eklenir.
 
+**İçindekiler (In this article)** de kendiliğinden eklenir: yazıda en az 3 bölüm başlığı (Heading 2) varsa kapaktan sonra, yazının
+başında çıkar ve her satır o bölüme gider. Başlıklar kısa ve açık olsun; kutuya olduğu gibi girerler. Gövdeye ayrıca "Contents"
+listesi yazmanıza gerek yok. Yazarsanız ("## Contents", "## Table of contents", "## In this article" ya da "## On this page")
+otomatik kutu o yazıda çıkmaz ve listenizdeki `#bolum-adi` linkleri çalışır. Bölümün adresi başlığın küçük harfli, tireli
+hâlidir: "What this will not do (the risk nobody mentions)" → `#what-this-will-not-do-the-risk-nobody-mentions`.
+"Last updated" tarihi bilgi bloğundaki `updated` alanından gelir ve yalnızca yayın tarihinden farklıysa görünür.
+
 ## Metin biçimi
 
 - Başlık (Title) sayfanın ana başlığıdır. Gövdede bölümler için **Heading 2**, alt bölümler için **Heading 3** kullanın.

@@ -193,8 +193,24 @@ describe("kaçış ve link filtresi", () => {
 
   it("gövdedeki h1'i h2'ye indirir ve uyarır", () => {
     const r = renderMarkdown("# Big\n\ntext");
-    expect(r.html).toContain("<h2>Big</h2>");
+    // VIB-153'te bilerek değişti: h2 artık kimlikli (içindekiler için).
+    expect(r.html).toContain('<h2 id="big">Big</h2>');
     expect(r.warnings.join()).toContain("h2'ye indirildi");
+  });
+
+  it("h2 ve h3'e kimlik verir: aksanlı harf sadeleşir, tekrar ek alır, sayfanın kendi kimlikleri kullanılmaz (VIB-153)", () => {
+    const r = renderMarkdown("## Café & *bar* `code`\n\n## Café & bar code\n\n### Related h\n\n## Cta h\n\n#### Four\n\n## ???");
+    expect(r.headings).toEqual([
+      { level: 2, id: "cafe-bar-code", text: "Café & bar code" },
+      { level: 2, id: "cafe-bar-code-2", text: "Café & bar code" },
+      { level: 3, id: "related-h-2", text: "Related h" },
+      { level: 2, id: "cta-h-2", text: "Cta h" },
+      { level: 2, id: "section", text: "???" },
+    ]);
+    expect(r.html).toContain('<h2 id="cafe-bar-code">Café &amp; <em>bar</em> <code>code</code></h2>');
+    expect(r.html).toContain("<h4>Four</h4>");
+    // Gövdedeki "# " h2'ye iner ve o da kimlik alır.
+    expect(renderMarkdown("# Big").headings).toEqual([{ level: 2, id: "big", text: "Big" }]);
   });
 
   it("isAllowedHref ve isOwnImage kuralları", () => {
@@ -253,6 +269,7 @@ describe("okuma süresi, etiketler, ilgili yazılar", () => {
       selfCanonical: true,
       file: "",
       html: "",
+      headings: [],
       words: 1,
       readingMinutes: 1,
       warnings: [],
