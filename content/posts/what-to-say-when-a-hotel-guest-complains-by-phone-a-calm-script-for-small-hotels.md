@@ -102,7 +102,7 @@ A script helps, but it has limits worth saying plainly.
 
 A complaint that goes to voicemail is a complaint that grows. An unhappy guest who cannot reach you may write a review instead. Think about who answers when the team is busy or the front desk is closed, and how you will return the call. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) covers that side of it.
 
-An AI receptionist such as Hanas can answer calls and messages at any hour, take the details of a complaint, and pass them to you quickly. The owner chooses how much it does on its own and how much goes to a person; for a sensitive call like a complaint, many owners will want it passed straight to staff. Hanas is in early access, so check what it connects to on our site rather than assuming it from this guide.
+An AI receptionist such as Hanas can answer calls and messages at any hour, take the details of a complaint, and pass them to you quickly. The owner chooses how much it does on its own and how much goes to a person; for a sensitive call like a complaint, many owners will want it passed straight to staff. Hanas is a new product, so check what it does today on our site rather than assuming it from this guide.
 
 ## Frequently asked questions
 

@@ -99,7 +99,7 @@ The agreement is only as good as the note. Put it where housekeeping and the nex
 
 Many late check-out requests arrive the evening before, when the desk is shut or busy. If nobody answers, the guest may assume the answer is yes. Decide how you will pick up the message and reply before the morning. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) covers how to avoid missed calls overnight.
 
-An AI receptionist such as Hanas can answer calls and messages at any hour, take the request details and tell the guest you will reply. The owner chooses how much it handles itself and how much goes to staff. For a late check-out, that might mean it records the request and passes it on, or it gives your standard answer where you have set one. Hanas is in early access, so check what it connects to on our site rather than assuming it from this guide.
+An AI receptionist such as Hanas can answer calls and messages at any hour, take the request details and tell the guest you will reply. The owner chooses how much it handles itself and how much goes to staff. For a late check-out, that might mean it records the request and passes it on, or it gives your standard answer where you have set one. Hanas is a new product, so check what it does today on our site rather than assuming it from this guide.
 
 ## Frequently asked questions
 

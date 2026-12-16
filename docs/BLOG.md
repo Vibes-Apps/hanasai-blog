@@ -64,7 +64,7 @@ Legal & Compliance · Integrations & PMS · Product News
 - İlgili yazılar ortak etikete göre seçilir: doğru etiket, okuru doğru yazıya götürür.
 - Yeni bir etiket gerekiyorsa geliştiriciye söyleyin (liste kodda tek yerde: `src/tags.ts`).
 
-Okuma süresi (dakikada yaklaşık 200 kelime), yazı sonundaki "Get early access" kutusu ve ilgili yazılar (önce ortak etiketli,
+Okuma süresi (dakikada yaklaşık 200 kelime), yazı sonundaki "Start free trial" kutusu ve ilgili yazılar (önce ortak etiketli,
 sonra en yeni yazılar) kendiliğinden eklenir.
 
 **İçindekiler (In this article)** de kendiliğinden eklenir: yazıda en az 3 bölüm başlığı (Heading 2) varsa kapaktan sonra, yazının

@@ -16,7 +16,7 @@ draft: false
 
 If you run a small independent hotel and are looking at Canary Technologies' AI Voice, the alternatives worth comparing are D3x (PMS-connected, public per-room price), Motel4 (self-serve, no PMS), Dextr AI and Akia (booking-focused, price on request), Conduit and HiJiffy (voice plus guest messaging) and Hanas. The right one depends on four things: whether you want a whole guest-management platform or just the phone answered, whether you want to see a price before talking to sales, how much setup you can take on, and where call data is stored.
 
-> **Disclosure.** We make Hanas, one of the alternatives below. We say where Hanas is the weaker choice. Everything about other vendors comes from their own public pages, read on 18 November 2026 for Canary and Akia and on 17 November 2026 for the rest. We did not test any other product. Where a page did not answer a question, we write "not stated".**Key Takeaways**Canary describes AI Voice as one part of a wider hospitality platform (guest management, messaging, payments, sales and catering). Its pricing page says "Get Custom Pricing", so no figure is public.Canary's own page says AI Voice can book stays, modify reservations, upsell or route calls, and sync with your PMS, CRS, CRM, booking engine and payment systems. We have not tested any of that.For a small hotel that only needs the phone answered, a narrower tool may cost less and take less setup. For a hotel that wants one system for check-in, messaging and calls, a platform may fit better.Hanas is the weaker choice if you need PMS integration today. It is in early access and has no customer reviews yet.
+> **Disclosure.** We make Hanas, one of the alternatives below. We say where Hanas is the weaker choice. Everything about other vendors comes from their own public pages, read on 18 November 2026 for Canary and Akia and on 17 November 2026 for the rest. We did not test any other product. Where a page did not answer a question, we write "not stated".**Key Takeaways**Canary describes AI Voice as one part of a wider hospitality platform (guest management, messaging, payments, sales and catering). Its pricing page says "Get Custom Pricing", so no figure is public.Canary's own page says AI Voice can book stays, modify reservations, upsell or route calls, and sync with your PMS, CRS, CRM, booking engine and payment systems. We have not tested any of that.For a small hotel that only needs the phone answered, a narrower tool may cost less and take less setup. For a hotel that wants one system for check-in, messaging and calls, a platform may fit better.Hanas is the weaker choice if you need PMS integration today. It is new and has no customer reviews yet.
 
 ## What Canary does well, and who it suits
 
@@ -66,13 +66,13 @@ Motel4's site describes a three-step setup of about 15 minutes: add property det
 
 Dextr AI says it books across calls, texts and web chat, names several PMSs and uses a seven-day guided setup; its homepage shows no price. Akia's pricing page lists Basic, Pro and Max, each with a "Talk to Sales" button, and puts AI Voice, call transfers and call summaries under Max only. Its homepage (18 November 2026) says the voice agent holds a conversation and takes payment before hanging up. Treat both as vendor claims and ask for a demo with your own PMS.
 
-### Hanas: public price, owner-set control, early access
+### Hanas: public price, owner-set control, free trial
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out during early access. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with messaging channels coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
 The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 
-**Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Canary, Dextr AI, D3x or Akia are better matches on their own claims. It has no check-in or guest-guide modules, and its messaging channels are rolling out in early access. Hanas is in early access with no customer reviews or case studies yet. See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
+**Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Canary, Dextr AI, D3x or Akia are better matches on their own claims. It has no check-in or guest-guide modules, and its messaging channels are not live yet. Hanas is new, with no customer reviews or case studies yet. You can try it on a free trial with no card: [start a free trial](https://gethanas.com/signup). See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
 ![Table card showing the published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel, while Canary, Dextr AI and Akia publish no price](/blog/images/canary-300min.png)
 
@@ -108,7 +108,7 @@ Whichever you choose, trial it on your own call types. Our post on [how many cal
 | You want one platform for check-in, messaging and calls | Canary | Phone is one part of a wider platform, on its own description | A quote for your room count, with AI Voice priced alone |
 | You need bookings written into your PMS today | Dextr AI, D3x or Akia | Each says it works with PMSs, on its own pages | Which PMS and which actions, in writing |
 | You want a price you can model | D3x, Hanas or Motel4 | Prices are published | What is excluded: VAT, set-up, overage |
-| You want to set how much the AI decides | Hanas | The owner sets approval or automatic confirmation | What is live today, as it is in early access |
+| You want to set how much the AI decides | Hanas | The owner sets approval or automatic confirmation | What is live today, as it is a new product |
 
 ## Do this week: a 14-day test
 
@@ -123,7 +123,7 @@ Whichever you choose, trial it on your own call types. Our post on [how many cal
 - We tested none of these products. Everything about other vendors comes from their own pages.
 - “Not stated” means the page did not say, not that the feature is missing.
 - Prices and features change. We plan to re-check at least every 90 days.
-- Hanas is in early access with no customer reviews yet, and we make it.
+- Hanas is new, has no customer reviews yet, and we make it.
 
 ## Frequently asked questions
 
