@@ -4,7 +4,7 @@ description: A research-based shortlist of AI phone receptionists for small inde
 cover: /blog/images/blog1-best-ai-receptionists-uk-small-hotels.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell, a bar chart and a checkmark.
 date: 2026-11-16
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -44,7 +44,7 @@ We ordered the seven by how well each matches a small independent hotel that wan
 
 | Product | Best for | Published price | Books on the call | Payment on the call | PMS named | Data location stated |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | Starter £49 a month, 150 minutes included (ex VAT; Pro £99 for 400, Premium £199 for 1,000) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Ireland, with US speech processing |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month, 150 minutes included (ex VAT; Pro £99 for 400, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Ireland, with US speech processing |
 | Motel4 | Self-serve enquiry capture | $149 to $599 a month, free 30 minutes | Captures an enquiry | Not stated | None needed | Not stated |
 | D3x | PMS-connected phone AI for independents | €5 per room a month, plus €100 a month for 5 phone hours | Looks up and confirms changes in the PMS | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Dextr AI | Bookings into a PMS and card pre-authorisation | Not published | Yes (vendor claim) | Not stated | Cloudbeds, Mews, Stayntouch and others | Not stated |
@@ -56,7 +56,7 @@ Currency is as each vendor shows it. Where a page showed "$" without a currency 
 
 ## 1. Hanas: best for small independents who want a public price and control over what the AI decides
 
-Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and either sends a booking request to staff or confirms it automatically, depending on how the owner sets it. When approval stays with staff, they approve or decline by email or in a web dashboard. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out in stages.
+Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and sends every booking request to staff, who approve or decline it by email or in a web dashboard. It never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon.
 
 **Why it fits small hotels:** setup starts from your website. Hanas drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live. The price is on the page: from £49 a month on the Starter plan with 150 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £99 for 400 minutes and Premium £199 for 1,000). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
 
@@ -152,7 +152,7 @@ A worked example, using only published prices and each vendor's own currency (no
 
 - A list like this does not test anything. We read websites, not call recordings, so a product can read well and still sound poor on the phone. Only your own test calls show that.
 - No product here replaces people for in-person guests, security or on-site emergencies. See [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) for what each option really covers.
-- An AI that confirms bookings automatically only knows what you put in its profile. If your rates or policies are out of date, it can confirm the wrong thing, so keep them current and read [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) before choosing a setting.
+- An AI that confirms bookings automatically only knows what you put in its profile. If your rates or policies are out of date, it can confirm the wrong thing, so keep them current and read [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) before choosing a product.
 - Data protection stays with you as the hotel. The ICO's [guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/) is the place to start.
 
 ## Frequently asked questions
@@ -171,7 +171,7 @@ Not entirely. It answers calls, quotes the rates you enter and takes details or,
 
 ### Can the AI confirm bookings by itself?
 
-It depends on the product and on how the owner sets it up. With Hanas the owner decides: staff approve each request, or Hanas confirms automatically within the rules you set. Other vendors on this list describe booking differently, so ask exactly what is written where. Our guide on [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) explains the trade-off.
+It depends on the product. Hanas never confirms a booking itself: it sends a request, and staff approve or decline it. Other vendors on this list describe booking differently, so ask exactly what is written where. Our guide on [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters) explains the trade-off.
 
 ### Is there a free trial?
 
@@ -202,4 +202,4 @@ Product names and trademarks belong to their owners. Hanas is not affiliated wit
 
 ***
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

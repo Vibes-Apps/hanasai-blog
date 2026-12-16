@@ -4,7 +4,7 @@ description: A night auditor checks the day's hotel accounts and covers the desk
 cover: /blog/images/aud-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a clock, a document, a check mark and a phone
 date: 2026-11-26
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -15,7 +15,15 @@ draft: false
 
 A night auditor is a hotel employee who works overnight, closes the day's accounts and looks after the front desk while most guests sleep. Larger hotels with a property management system (PMS) usually have one. Many small hotels and B&Bs do not: the owner, a live-in manager or an on-call member of staff covers the night, and the accounts are checked in the morning. Whether you need a night auditor depends on what has to happen overnight, not on the job title.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide describes the role in general terms, not from one employer's job description. We do not quote wages or staffing costs because we have not sourced them for this article. Check current figures yourself.**Key Takeaways**A night auditor does two jobs: an accounting job (checking and closing the day's transactions) and a front-desk job (arrivals, problems and the phone overnight).The accounting part is usually a PMS routine that someone must review. It can often be done by a manager in the morning in a small property.The front-desk part is the harder one to drop, because guests can need help at any hour.Small hotels cover nights with an owner on call, a live-in manager, an answering service or an AI receptionist, or a mix.List what must happen between closing the bar and breakfast, then decide who or what does each task.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide describes the role in general terms, not from one employer's job description. We do not quote wages or staffing costs because we have not sourced them for this article. Check current figures yourself.
+
+> **Key Takeaways**
+>
+> - A night auditor does two jobs: an accounting job (checking and closing the day's transactions) and a front-desk job (arrivals, problems and the phone overnight).
+> - The accounting part is usually a PMS routine that someone must review. It can often be done by a manager in the morning in a small property.
+> - The front-desk part is the harder one to drop, because guests can need help at any hour.
+> - Small hotels cover nights with an owner on call, a live-in manager, an answering service or an AI receptionist, or a mix.
+> - List what must happen between closing the bar and breakfast, then decide who or what does each task.
 
 ## What a night auditor does
 
@@ -70,7 +78,7 @@ _Five overnight tasks and who or what can cover them_
 
 An AI receptionist can cover the phone part of the night: answer questions you have given it, take details for a booking and pass urgent calls to a named person. It does not close your accounts, and it does not unlock doors.
 
-Hanas, which we make, is built so the owner chooses how much to hand over: when it picks up calls (for example only overnight, only at busy times or at all times) and what it may do, including whether a booking needs a person's approval or can be handled automatically. Some features, such as messaging channels, are rolling out in stages, so check what is live with any vendor before planning around it, and test with realistic calls first. See our [set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
+Hanas, which we make, answers the calls you forward to it: all calls, or only when nobody answers (see our [call forwarding guide](https://gethanas.com/help/call-forwarding)). Every booking it takes goes to a person to approve. Messaging channels are coming soon, so check what is live with any vendor before planning around it, and test with realistic calls first. See our [set-up guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week).
 
 If you keep a PMS, it may also have its own night-audit routine. Our guide to [what a PMS is](https://gethanas.com/blog/what-is-a-property-management-system-pms-a-guide-for-small-hotels) explains the system the accounting runs in.
 
@@ -154,4 +162,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Both pages were read on 13 December 2026. The rest of this article is general guidance and does not rely on external statistics.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

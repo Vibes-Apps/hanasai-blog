@@ -15,7 +15,14 @@ draft: false
 
 If a UK hotel records calls, the safest habit is to tell callers at the start of every call, in one short sentence, that the call is recorded. A line such as "Calls are recorded for training and quality" is typical. The legislation we read asks businesses to make all reasonable efforts to inform people that calls may be intercepted, and the ICO's guidance says customers should be informed during calls and pointed to fuller privacy information. This article explains both, gives example wording and lists the decisions behind the notice.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. According to its own site, Hanas starts every call by saying it is an AI assistant and that the call is recorded, so we have a stake in this topic. This is general information, not legal advice. We are a software company, not a law firm. Check your own position with a solicitor or the ICO.**Key Takeaways**Say it at the start. A short opening line that the call is recorded is the usual way to inform callers.Recording needs a purpose you can state, such as evidence of bookings, training or quality. The ICO says it is not usually proportionate to record call content in all cases.The opening line is not the whole story: callers should be able to find fuller privacy information, such as how long recordings are kept.If an AI answers, say that too. The same opening can cover both.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. According to its own site, Hanas starts every call by saying it is an AI assistant and that the call is recorded, so we have a stake in this topic. This is general information, not legal advice. We are a software company, not a law firm. Check your own position with a solicitor or the ICO.
+
+> **Key Takeaways**
+>
+> - Say it at the start. A short opening line that the call is recorded is the usual way to inform callers.
+> - Recording needs a purpose you can state, such as evidence of bookings, training or quality. The ICO says it is not usually proportionate to record call content in all cases.
+> - The opening line is not the whole story: callers should be able to find fuller privacy information, such as how long recordings are kept.
+> - If an AI answers, say that too. The same opening can cover both.
 
 ## What we read, and what we did not
 

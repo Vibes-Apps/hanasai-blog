@@ -4,7 +4,7 @@ description: Does an AI receptionist need to connect to your PMS? How it works w
 cover: /blog/images/ai-receptionist-without-pms-small-hotel-cover.jpg
 coverAlt: Illustration of a smiling woman in a navy blazer beside glass app tiles showing a phone, a calendar and a check mark on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,14 @@ draft: false
 
 Yes, a small hotel can use an AI receptionist that does not connect to its property management system (PMS). The AI answers the phone from a profile of your rooms, hours and policies, and passes booking requests to your staff, who check availability in the PMS and enter the booking themselves. It works, but it means double entry, and the AI cannot see live availability or rates. For many small properties that is an acceptable trade. For some it is not, and this article says which.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas does not connect to a PMS today, so this topic touches our own weak point. Claims about other vendors come from their own public pages, read on 17 November 2026 and attributed below. Where a page did not say, we write "not stated". We did not test any other vendor's product.**Key Takeaways**Without integration, an AI receptionist can answer questions and take booking requests. A person still checks availability and creates the booking in your PMS.The real costs are double entry, answers that may be out of date, and no live rates. A written daily routine reduces all three but does not remove them.Integration can add live availability lookups and bookings written into the PMS. "Integrates" covers very different things, so ask whether it reads, writes, or creates bookings.Hanas has no PMS integration today. If you need bookings written into your PMS now, it is the weaker choice.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, B&Bs and inns. Hanas does not connect to a PMS today, so this topic touches our own weak point. Claims about other vendors come from their own public pages, read on 17 November 2026 and attributed below. Where a page did not say, we write "not stated". We did not test any other vendor's product.
+
+> **Key Takeaways**
+>
+> - Without integration, an AI receptionist can answer questions and take booking requests. A person still checks availability and creates the booking in your PMS.
+> - The real costs are double entry, answers that may be out of date, and no live rates. A written daily routine reduces all three but does not remove them.
+> - Integration can add live availability lookups and bookings written into the PMS. "Integrates" covers very different things, so ask whether it reads, writes, or creates bookings.
+> - Hanas has no PMS integration today. If you need bookings written into your PMS now, it is the weaker choice.
 
 ## What a PMS and a channel manager do
 
@@ -35,7 +42,7 @@ Without a PMS connection, the AI works from information you give it. The useful 
 
 **Answering questions from a profile.** Opening times, check-in and check-out, parking, pets, breakfast, directions, room types, cancellation policy and which languages you cover. These answers change rarely, so a reviewed profile serves them well. Hanas builds a draft profile from your website and your team reviews it before anything goes live.
 
-**Taking booking requests.** The AI collects dates, party size, room preference, a name and a contact number, and sends a request to staff. In Hanas, if you keep approval with staff, they approve or decline by email or in a web dashboard and nothing is confirmed to the guest until they do. The owner can instead set Hanas to confirm automatically.
+**Taking booking requests.** The AI collects dates, party size, room preference, a name and a contact number, and sends a request to staff. In Hanas, staff approve or decline by email or in a web dashboard, and nothing is confirmed to the guest until they do.
 
 **Taking messages and covering the hours you cannot answer.** Evenings, early mornings and busy check-in times are when small teams miss calls. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) covers how to measure your own.
 
@@ -108,7 +115,7 @@ We would rather say this directly. Hanas is the weaker choice if:
 - your rates change several times a day and you need the AI to quote them live;
 - you need live availability checked against your PMS on the call today.
 
-Hanas is more likely to suit you if you want to decide how much it handles, including having staff approve every request, want a set-up that starts from your website with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is a new product, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+Hanas is more likely to suit you if you want staff to approve every request, want a set-up that starts from your website with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is a new product, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
 
 ## How to choose
 
@@ -154,7 +161,7 @@ If an answer is "not stated" on the website, ask by email and keep the reply. It
 ## What this will not do (the risk nobody mentions)
 
 - It will not remove double entry. Every accepted request still goes into your PMS by hand.
-- It will not know live availability. If you set Hanas to confirm automatically without a PMS link, it confirms on the rules you gave it, not on live availability, so keeping staff approval on is the safer choice until a connection exists. See [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+- It will not know live availability. That is why Hanas never confirms a booking itself: staff check the PMS before they approve. See [whether an AI should confirm bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 - It will not fix a wrong profile. Out-of-date rates are repeated as confidently as correct ones.
 - It will not stay enough as you grow. PMS connections are on the Hanas roadmap with no dates, so revisit the decision if your phone bookings climb.
 
@@ -166,7 +173,7 @@ Yes. The AI works from a profile you review and sends requests to staff, who com
 
 ### Will the AI double-book a room if it cannot see availability?
 
-Not if staff approve each request, because they check availability in the PMS first. The risk then is a slower reply, not a double booking. If you set the AI to confirm automatically without a PMS link, it works from your rules, not live availability, so keeping staff approval on is the safer choice until a connection exists.
+Not with Hanas, because staff approve each request and check availability in the PMS first. The risk then is a slower reply, not a double booking. An AI that confirmed on the call without a PMS link would be working from your rules, not live availability.
 
 ### Which PMS does Hanas support?
 
@@ -203,4 +210,4 @@ Re-checked on 13 December 2026: the [D3x AI hotel receptionist page](https://www
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

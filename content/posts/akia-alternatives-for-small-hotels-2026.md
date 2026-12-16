@@ -4,7 +4,7 @@ description: Akia sells guest messaging with an AI Voice add-on on its top tier.
 cover: /blog/images/akia-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -14,7 +14,7 @@ tags:
 draft: false
 ---
 
-If you run a small hotel and are looking at Akia for phone answering, the alternatives worth comparing are Canary Technologies (a wider platform with AI Voice), Dextr AI (booking across channels), D3x (PMS-connected, public per-room price), Motel4 (self-serve, no PMS) and Hanas (public price, owner-set control). Which one fits depends on whether you want the phone bundled with a messaging suite, whether you want to see a price before talking to sales, how much setup you can take on, and where call data is stored.
+If you run a small hotel and are looking at Akia for phone answering, the alternatives worth comparing are Canary Technologies (a wider platform with AI Voice), Dextr AI (booking across channels), D3x (PMS-connected, public per-room price), Motel4 (self-serve, no PMS) and Hanas (public price, staff approval on every booking). Which one fits depends on whether you want the phone bundled with a messaging suite, whether you want to see a price before talking to sales, how much setup you can take on, and where call data is stored.
 
 > **Disclosure.** We make Hanas, one of the alternatives below. We say where Hanas is the weaker choice. Everything about other vendors comes from their own public pages, read on 18 November 2026 for Akia and Canary and on 17 November 2026 for the rest; the Akia and D3x pricing pages and the Akia security page were re-read on 13 December 2026. We did not test any other product. Where a page did not answer a question, we write “not stated”.
 
@@ -56,7 +56,7 @@ _The five questions that separate these products_
 | Dextr AI | Multi-channel booking into a PMS | Not stated on the homepage (17 Nov) | Yes (vendor claim) | Pre-authorisation shown in an example | Cloudbeds, Hostaway, Mews, ResNexus, Stayntouch, Track PMS | Not stated |
 | D3x | Independents wanting PMS-connected phone AI | €5 per room a month, plus €100 a month for 5 phone hours (17 Nov) | Looks up and confirms changes in the PMS (new bookings not stated) | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | Self-serve enquiry capture, no PMS | Free 30 minutes; $149, $299, $599 a month (17 Nov) | Captures an enquiry | Not stated | None needed | Not stated |
-| Hanas | Small independents wanting a public price, self-onboarding and owner-set control | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Owner sets it: staff approve, or Hanas confirms automatically | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas. Conduit and HiJiffy, which combine voice and messaging, are covered in our [Conduit alternatives article](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026).
 
@@ -78,9 +78,9 @@ D3x publishes an "Independent & SMB" tier at €5 per room a month for messaging
 
 Motel4's site describes a three-step setup of about 15 minutes: add property details, forward the front-desk line, go live. It says no PMS integration or new hardware is needed and that it captures booking enquiries with the caller's number. Pricing is a free 30 minutes a month, then $149, $299 and $599 a month, with a 30-day money-back guarantee. The minutes in each paid tier, and data location, are not stated.
 
-### Hanas: public price, owner-set control
+### Hanas: public price, staff approval on every booking
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and either sends a booking request to staff to approve or confirms it automatically, depending on how the owner sets it. Hanas is built as an orchestrator: beyond calls it is designed to handle DMs, WhatsApp, Instagram, Facebook and a CRM, with channels rolling out in stages. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
 The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT; Pro is £99 for 400 minutes and Premium £199 for 1,000), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 
@@ -109,7 +109,7 @@ _A simple way to narrow the field_
 - **You want messaging, check-in and phone together:** Akia or Canary, on their own descriptions. Ask each for a quote at your room count.
 - **You need bookings written into your PMS:** Akia, Canary, Dextr AI or D3x, according to their own claims. Confirm exactly which PMS and which actions.
 - **You want a price you can model and a quick start:** D3x, Hanas or Motel4, depending on whether you need PMS connection.
-- **You want to choose how much the AI decides:** Hanas lets the owner set whether staff approve each booking or it confirms automatically. Others may offer similar controls; not stated on the pages we read.
+- **You want a person to approve every booking:** Hanas never confirms a booking itself; staff approve or decline each request. Others may offer similar controls; not stated on the pages we read.
 
 Whichever you choose, trial it on your own call types. Our post on [how many calls a small hotel misses](https://gethanas.com/blog/how-many-calls-does-a-small-hotel-miss-what-it-costs) shows how to measure first.
 
@@ -126,7 +126,7 @@ Whichever you choose, trial it on your own call types. Our post on [how many cal
 
 - A comparison like this does not test anything. We read websites, not call recordings, so a product can read well and still sound poor on the phone. Only your own test calls show that.
 - A bundle is only good value if you switch on the parts you pay for. Price the modules you will really use, not the whole suite.
-- An AI that confirms bookings automatically only knows what is in its profile. If your rates or policies are out of date it can confirm the wrong thing, so read [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) before choosing a setting.
+- An AI that confirms bookings automatically only knows what is in its profile. If your rates or policies are out of date it can confirm the wrong thing, so read [request versus confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference) before choosing a product.
 - No AI replaces people for in-person guests, security or on-site emergencies. See [AI voice agent vs answering service vs night porter](https://gethanas.com/blog/ai-voice-agent-vs-answering-service-vs-night-porter-which-fits-a-small-uk-hotel) and our [out-of-hours checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels).
 
 ## Frequently asked questions
@@ -174,4 +174,4 @@ Re-checked on 13 December 2026: [Akia pricing](https://www.akia.com/pricing) (pr
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

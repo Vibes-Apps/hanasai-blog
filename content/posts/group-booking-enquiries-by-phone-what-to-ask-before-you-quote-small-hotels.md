@@ -4,7 +4,7 @@ description: A group enquiry can fill several rooms in one call. The questions a
 cover: /blog/images/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist at a desk in a dark teal and violet setting
 date: 2026-12-12
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,14 @@ draft: false
 
 When a group rings to ask about rooms, do not quote on the spot. Ask a short, fixed set of questions first: dates, how many people and rooms, room types, extras, terms and who decides. Then confirm availability and send the quote in writing. A rushed price given over the phone is hard to take back, and a vague enquiry can turn into a dispute about what was agreed. This guide gives small hotels a checklist and a call script. It is general guidance, not legal advice, and it quotes no prices because yours depend on your hotel.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not run group bookings for a hotel, so the checklist is general practice for you to adapt.**Key Takeaways**Ask the same questions every time, write the answers down, and quote only once you have checked availability.Put the quote, what it includes and your terms in writing, and say how long the offer stands.Decide your own definition of a "group" and your own terms (deposit, cancellation, names list) before the phone rings.A group enquiry is an easy one to lose if the call goes unanswered, so decide who takes it and when you ring back.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is useful whether or not you use one. We have not run group bookings for a hotel, so the checklist is general practice for you to adapt.
+
+> **Key Takeaways**
+>
+> - Ask the same questions every time, write the answers down, and quote only once you have checked availability.
+> - Put the quote, what it includes and your terms in writing, and say how long the offer stands.
+> - Decide your own definition of a "group" and your own terms (deposit, cancellation, names list) before the phone rings.
+> - A group enquiry is an easy one to lose if the call goes unanswered, so decide who takes it and when you ring back.
 
 ## What counts as a group
 
@@ -90,7 +97,7 @@ Many group enquiries are lost not because the price was wrong but because nobody
 
 A group enquiry is often made by one organiser who is ringing several hotels. If your phone goes to voicemail, they may simply try the next one. Think through who covers the phone when the team is busy with check-ins or the hotel is closed, and how you will return missed calls. For any call you cannot take, ring back the same day and note the details.
 
-This is one of the problems an AI receptionist like Hanas is designed for. It can answer calls and messages around the clock, ask your standard questions and record the answers, and the owner decides how much it handles on its own, including whether a booking is confirmed automatically or passed to staff. Hanas is new, and what it connects to is something to check on our site or with us rather than assume from this guide.
+This is one of the problems an AI receptionist like Hanas is designed for. It answers calls around the clock (WhatsApp, Instagram and SMS are coming soon), asks your standard questions and records the answers, and passes every booking request to staff to approve. Hanas is new, and what it connects to is something to check on our site or with us rather than assume from this guide.
 
 ## How to decide what to do with a group enquiry
 
@@ -158,4 +165,4 @@ Written and checked by the Hanas team at Vibesapps, the company behind Hanas. We
 
 Checked on 13 December 2026: [Consumer Rights Act 2015, section 62 (requirement for contract terms and notices to be fair)](https://www.legislation.gov.uk/ukpga/2015/15/section/62), which says an unfair term of a consumer contract is not binding on the consumer, and the GOV.UK guide [Data protection and your business](https://www.gov.uk/data-protection-your-business), which says you must tell people who you are and how you will use their information when you collect personal data, such as an organiser's name and phone number. Neither is legal advice.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

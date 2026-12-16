@@ -4,7 +4,7 @@ description: 'Three hotel systems people mix up: the booking engine sells rooms,
 cover: /blog/images/bec-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a document, a clock, a check mark and a phone
 date: 2026-11-24
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -15,7 +15,15 @@ draft: false
 
 A booking engine sells your rooms to guests on your own website, a channel manager keeps your availability and rates in step across online travel agents and other sales channels, and a property management system (PMS) runs the hotel's day-to-day operations. Many products bundle two or all three, which is why the terms get mixed up. This guide separates the jobs.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels, which is a fourth kind of tool and none of the three below. The definitions are general, not taken from one vendor. Product names and features change, so check each vendor's own pages.**Key Takeaways**Booking engine: takes direct bookings on your website. Channel manager: syncs availability and rates to other channels. PMS: holds reservations and runs operations.Products often bundle them; the job is what matters, not the label.Keeping the three in sync is what prevents double bookings.A tool that answers calls, such as an AI receptionist, is a different job again and may or may not connect to these systems.Ask each vendor what is included, what is extra and what connects to what.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels, which is a fourth kind of tool and none of the three below. The definitions are general, not taken from one vendor. Product names and features change, so check each vendor's own pages.
+
+> **Key Takeaways**
+>
+> - Booking engine: takes direct bookings on your website. Channel manager: syncs availability and rates to other channels. PMS: holds reservations and runs operations.
+> - Products often bundle them; the job is what matters, not the label.
+> - Keeping the three in sync is what prevents double bookings.
+> - A tool that answers calls, such as an AI receptionist, is a different job again and may or may not connect to these systems.
+> - Ask each vendor what is included, what is extra and what connects to what.
 
 ## The three jobs in one sentence each
 
@@ -77,7 +85,7 @@ A tool that answers calls is separate from all three. It talks to callers; the t
 - It may work from rates you enter and pass a request to your team.
 - It may write straight into your PMS, if it has that connection.
 
-Hanas works from rates the hotel enters, passes a booking to staff for approval or confirms it automatically depending on how the owner sets it, and does not connect to a PMS yet; PMS integrations are on its roadmap. Check its site for the current position. Our guide to [working without a PMS connection](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) describes the hand-off. For a broader definition of the tool itself, see [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide). If you are comparing products, see the [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
+Hanas works from rates the hotel enters, passes every booking to staff for approval, and does not connect to a PMS yet; PMS integrations are on its roadmap. Check its site for the current position. Our guide to [working without a PMS connection](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system) describes the hand-off. For a broader definition of the tool itself, see [what an AI receptionist is](https://gethanas.com/blog/what-is-an-ai-receptionist-for-hotels-a-plain-english-guide). If you are comparing products, see the [7 best AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
 
 ![Icons for the booking engine, the channel manager, the property management system and the phone line](/blog/images/bec-three-systems-tiles.png)
 
@@ -159,4 +167,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 [Hanas](https://gethanas.com/), read on 24 November 2026, and [Hanas pricing](https://gethanas.com/pricing), re-checked on 13 December 2026. Added on 13 December 2026: [CMA, online hotel booking case](https://www.gov.uk/cma-cases/online-hotel-booking) (consumer-law case on hotel booking sites, closed with undertakings in 2019). The definitions in this post are general and not taken from a single source. Related Hanas posts are linked above.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

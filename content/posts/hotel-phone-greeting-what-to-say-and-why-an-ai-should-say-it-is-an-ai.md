@@ -4,7 +4,7 @@ description: 'How to greet callers at a small hotel: the four things a good open
 cover: /blog/images/greeting-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for a phone, a document, a check mark and a shield
 date: 2026-11-24
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -15,7 +15,15 @@ draft: false
 
 A good hotel phone greeting does four jobs in about ten seconds: it says where the caller has reached, who or what is speaking, anything they need to know about the call, and how you can help. When an AI answers, we think the greeting should also say it is an AI. This post gives sample wording and the reasoning, and it is general guidance, not legal advice.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. According to its own site (read 24 November 2026), Hanas starts every call by saying it is an AI assistant and that the call is recorded. That is a design choice we agree with, so weigh our view accordingly.**Key Takeaways**Say the hotel name first, then who is speaking, then how you can help. Keep it short enough to say calmly.If an AI is answering, say so in the first sentence. Callers who find out later tend to feel misled; we have no measured figure and will not invent one.If calls are recorded, say that too. Our recording-notice guide covers the details.Do not promise what the answerer cannot deliver, such as a confirmed room.Test the greeting by listening to it as a stranger would.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. According to its own site (read 24 November 2026), Hanas starts every call by saying it is an AI assistant and that the call is recorded. That is a design choice we agree with, so weigh our view accordingly.
+
+> **Key Takeaways**
+>
+> - Say the hotel name first, then who is speaking, then how you can help. Keep it short enough to say calmly.
+> - If an AI is answering, say so in the first sentence. Callers who find out later tend to feel misled; we have no measured figure and will not invent one.
+> - If calls are recorded, say that too. Our recording-notice guide covers the details.
+> - Do not promise what the answerer cannot deliver, such as a confirmed room.
+> - Test the greeting by listening to it as a stranger would.
 
 ## What a greeting needs to do
 
@@ -119,7 +127,7 @@ _Four parts of a greeting_
 
 - It does not settle the law. We have not found a settled rule for every hotel call and do not present the advice as a legal requirement. See [is it legal to use an AI receptionist at a UK hotel](https://gethanas.com/blog/is-it-legal-to-use-an-ai-receptionist-at-a-uk-hotel).
 - A good greeting does not make a poor system good. If the AI cannot answer well, a clear opening only makes that obvious sooner.
-- It does not decide how much your system may do on a call. Whether it confirms bookings or hands them to staff is an owner setting; see [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
+- It does not decide how much your system may do on a call. Whether a system confirms bookings or hands them to staff is a separate design choice (Hanas always hands them to staff); see [should an AI confirm hotel bookings](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 
 ## Frequently asked questions
 
@@ -160,4 +168,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Checked on 13 December 2026: the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data and calls it a key transparency requirement (the ICO notes the guidance is under review following the Data (Use and Access) Act), and [Hanas pricing](https://gethanas.com/pricing) for plans and the 14-day trial.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

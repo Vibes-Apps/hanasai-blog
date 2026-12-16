@@ -4,7 +4,7 @@ description: 'A rate plan is a price plus its rules: meals, cancellation, paymen
 cover: /blog/images/what-is-a-rate-plan-plain-english-hotel-revenue-glossary-cover.jpg
 coverAlt: Glass icons for a document, a check mark, a clock and a phone on a dark teal and violet background
 date: 2026-11-28
-updated: 2026-12-13
+updated: 2026-12-16
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -14,7 +14,14 @@ draft: false
 
 A rate plan is a price for a room together with the rules that come with it: what is included (such as breakfast), whether the guest can cancel, and when they pay. The same room can have several rate plans, for example a flexible rate and a cheaper non-refundable one. For a small hotel, the useful idea is that a guest is not buying "a room at £X". They are buying a room under a set of conditions, and your website, your booking sites and your team all need to describe those conditions the same way. This glossary page explains the term, the common types, and how rate plans relate to room types, your PMS and your phone line.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is general information. Terms differ between hotels and software products, and we do not quote prices.**Key Takeaways**A rate plan = a price + its conditions (inclusions, cancellation terms, payment terms). A room type is the room itself; one room type can have many rate plans.Common types: a flexible rate, a non-refundable rate, a bed-and-breakfast rate, and a longer-stay rate. Names vary between hotels and systems.Rate plans only work if every channel shows the same conditions. Mismatches cause confusion and disputes.Whoever answers the phone needs to know your rate plans, including the cancellation terms of each.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. This guide is general information. Terms differ between hotels and software products, and we do not quote prices.
+
+> **Key Takeaways**
+>
+> - A rate plan = a price + its conditions (inclusions, cancellation terms, payment terms). A room type is the room itself; one room type can have many rate plans.
+> - Common types: a flexible rate, a non-refundable rate, a bed-and-breakfast rate, and a longer-stay rate. Names vary between hotels and systems.
+> - Rate plans only work if every channel shows the same conditions. Mismatches cause confusion and disputes.
+> - Whoever answers the phone needs to know your rate plans, including the cancellation terms of each.
 
 ## Rate plan in plain English
 
@@ -113,7 +120,7 @@ If you are unsure which tool holds the master list, our comparison of the [booki
 
 Guests often ring to ask which rate to choose: "what is the difference between the two prices?", "can I cancel if my plans change?". Those questions are about rate plans. A person or an AI receptionist answering needs the plans written down in plain terms, including what happens on cancellation.
 
-An AI receptionist like Hanas can answer calls and messages at any hour, and the owner decides how much it does on its own, including whether it confirms a booking or passes it to staff. Hanas has a 14-day free trial, and how it uses your rate information is something to confirm with us rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
+An AI receptionist like Hanas answers calls at any hour (WhatsApp, Instagram and SMS are coming soon) and passes every booking request to staff to approve. Hanas has a 14-day free trial, and how it uses your rate information is something to confirm with us rather than assume from this guide. For the difference between a request and a confirmed booking, see [booking request vs confirmed booking](https://gethanas.com/blog/booking-request-vs-confirmed-booking-what-is-the-difference).
 
 ## Frequently asked questions
 
@@ -159,4 +166,4 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 Added and re-checked on 13 December 2026: both pages above were opened and read that day.
 
-**Last updated: 13 December 2026**
+**Last updated: 16 December 2026**

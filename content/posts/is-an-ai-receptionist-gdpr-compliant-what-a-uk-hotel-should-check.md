@@ -15,7 +15,15 @@ draft: false
 
 An AI receptionist is not "GDPR compliant" as a label you can buy. Compliance depends on how the product is set up and on how your hotel uses it. When a hotel hands calls to a supplier, the hotel is normally the one deciding why and how callers' personal data is used, and the ICO says that organisation stays responsible for choosing a supplier that gives "sufficient guarantees" and for having the right contract in place. This guide covers that part and gives a checklist of questions to ask a vendor. It is general information, not legal advice.
 
-> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We have no special status in this article: the checklist applies to us as much as to any vendor, and you should ask us the same questions. We are not lawyers. The sources are UK ICO guidance read on 27 November 2026, which the ICO says is under review because of the Data (Use and Access) Act, so check the current version.**Key Takeaways**"GDPR compliant" is a claim to test, not a feature to tick. Ask what the vendor does and what your hotel must do.The ICO says a business that uses a processor must choose one that gives "sufficient guarantees" and must have a written contract covering the Article 28 terms.The contract must cover points such as using data only on your documented instructions, security, sub-processors, helping with individuals' rights, deleting or returning data at the end and allowing audits.Your callers should be told what happens to their data. We did not cover transparency wording here; see our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) and [recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call).For anything beyond the basics, such as lawful basis or a DPIA, ask a qualified adviser.
+> **Disclosure.** We make Hanas, an AI receptionist for small hotels. We have no special status in this article: the checklist applies to us as much as to any vendor, and you should ask us the same questions. We are not lawyers. The sources are UK ICO guidance read on 27 November 2026, which the ICO says is under review because of the Data (Use and Access) Act, so check the current version.
+
+> **Key Takeaways**
+>
+> - "GDPR compliant" is a claim to test, not a feature to tick. Ask what the vendor does and what your hotel must do.
+> - The ICO says a business that uses a processor must choose one that gives "sufficient guarantees" and must have a written contract covering the Article 28 terms.
+> - The contract must cover points such as using data only on your documented instructions, security, sub-processors, helping with individuals' rights, deleting or returning data at the end and allowing audits.
+> - Your callers should be told what happens to their data. We did not cover transparency wording here; see our [greeting guide](https://gethanas.com/blog/hotel-phone-greeting-what-to-say-and-why-an-ai-should-say-it-is-an-ai) and [recording notice guide](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call).
+> - For anything beyond the basics, such as lawful basis or a DPIA, ask a qualified adviser.
 
 ## What "GDPR compliant" can and cannot mean
 
