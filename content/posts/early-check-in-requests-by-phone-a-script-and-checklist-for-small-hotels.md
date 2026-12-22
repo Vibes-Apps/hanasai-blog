@@ -15,11 +15,12 @@ draft: false
 When a guest phones to ask for early check-in, the safest answer is to take the time they hope to arrive, say clearly that it is a request and not a promise, offer somewhere for their bags, and agree when you will let them know. Only give a firm "yes" when you can see that the room will be ready and someone has the authority to say so.
 
 > **Key Takeaways**
-> \- Treat an early check-in as a request until the room is actually available, and use that word out loud.
-> \- What you say on the phone can become part of the contract under the Consumer Rights Act 2015, so state any condition in the same breath as the answer.
-> \- If you charge for early arrival, give the amount before the guest agrees.
-> \- Always offer a fallback: a bag drop, a place to sit or a time when you will call back.
-> \- Write the request down where housekeeping and the next shift will see it.
+>
+> - Treat an early check-in as a request until the room is actually available, and use that word out loud.
+> - What you say on the phone can become part of the contract under the Consumer Rights Act 2015, so state any condition in the same breath as the answer.
+> - If you charge for early arrival, give the amount before the guest agrees.
+> - Always offer a fallback: a bag drop, a place to sit or a time when you will call back.
+> - Write the request down where housekeeping and the next shift will see it.
 
 **Disclosure.** We make Hanas, an AI receptionist for small hotels. The scripts here are general suggestions you can use with or without it. We have not run a hotel and we are not lawyers: the legal notes summarise primary sources and are not legal advice.
 
