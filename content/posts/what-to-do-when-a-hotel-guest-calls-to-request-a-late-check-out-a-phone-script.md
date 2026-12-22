@@ -4,7 +4,7 @@ description: 'How a small hotel can answer a late check-out request by phone: th
 cover: /blog/images/what-to-do-when-a-hotel-guest-calls-to-request-a-late-check-out-a-phone-script-c.jpg
 coverAlt: Dark teal and violet cover with clock, phone and check icons for a guide to late check-out requests
 date: 2026-12-13
-updated: 2026-12-16
+updated: 2026-12-22
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -108,6 +108,8 @@ The agreement is only as good as the note. Put it where housekeeping and the nex
 Many late check-out requests arrive the evening before, when the desk is shut or busy. If nobody answers, the guest may assume the answer is yes. Decide how you will pick up the message and reply before the morning. Our [out-of-hours call handling checklist](https://gethanas.com/blog/out-of-hours-call-handling-checklist-for-small-hotels) covers how to avoid missed calls overnight.
 
 An AI receptionist such as Hanas answers calls at any hour (WhatsApp, Instagram and SMS are coming soon), takes the request details and tells the guest you will reply. For a late check-out, it can give your standard policy from the hotel profile, and it passes the request to your staff to decide. Hanas is a new product, so check what it does today on our site rather than assuming it from this guide.
+
+For the other end of the stay, see our [early check-in request script](https://gethanas.com/blog/early-check-in-requests-by-phone-a-script-and-checklist-for-small-hotels).
 
 ## Frequently asked questions
 
