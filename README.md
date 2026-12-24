@@ -115,7 +115,7 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
 - **Yönetim ekranının CSP'si** (`cms/static/_headers`) blogunkinden gevşek (`style-src 'unsafe-inline'`, `api.github.com`); bu
   yüzden ayrı origin'de. Script yalnızca `'self'` (Sveltia Vite ile derlenir, dış CDN yok).
 - **Blog sayfalarının CSP'si** (`public/_headers`): `default-src 'none'`; script yalnızca `'self'`, `www.googletagmanager.com` ve
-  `static.cloudflareinsights.com`, `img-src`/`connect-src`'de Google Analytics adresleri, `connect-src`'de `cloudflareinsights.com`
+  `static.cloudflareinsights.com`, `img-src`/`connect-src`'de Google Analytics adresleri, `connect-src`'de `'self'` (otomatik eklenen beacon veriyi aynı kökene, `/cdn-cgi/rum`'a gönderir) ve `cloudflareinsights.com`
   (çekirdekteki `site/static/_headers` ile aynı Google ve Cloudflare Web Analytics adresleri, VIB-210; Turnstile ve
   `'unsafe-inline'` yok). Cloudflare Web Analytics beacon'ını Cloudflare kendisi ekler (otomatik kurulum), kaynak HTML'de yok. Sayfalardaki tek script çekirdeğin çerez onayı betiği (`/blog/assets/consent-*.js`); başka `<script>`
   (JSON-LD veri bloğu dışında) derleme testinde reddedilir. `_headers` yolları `base_path` dahil tam yolla eşleşir
