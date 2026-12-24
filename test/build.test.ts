@@ -14,11 +14,12 @@ const stripLd = (html: string): string => html.replace(LD_RE, "");
 // Sayfadaki tek çalışan script: çekirdeğin çerez onayı betiği (VIB-157). Diğer her şey script'siz kalmalı.
 const CONSENT_TAG_RE = /<script type="module" src="\/blog\/(assets\/consent-[0-9a-f]{10}\.js)"><\/script>/g;
 const stripAllowed = (html: string): string => stripLd(html).replace(CONSENT_TAG_RE, "");
-// Çekirdekteki CSP'nin Google adresleri (site/static/_headers); Turnstile ve 'unsafe-inline' yok.
+// Çekirdekteki CSP'nin Google ve Cloudflare Web Analytics adresleri (site/static/_headers, VIB-210); Turnstile ve
+// 'unsafe-inline' yok.
 const CSP =
-  "Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; " +
+  "Content-Security-Policy: default-src 'none'; script-src 'self' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self'; " +
   "img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; font-src 'self'; " +
-  "connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; " +
+  "connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://cloudflareinsights.com; " +
   "base-uri 'none'; form-action 'none'; frame-ancestors 'none'";
 type LdNode = Record<string, unknown> & { "@type": string };
 const ldGraph = (html: string): LdNode[] => [...html.matchAll(LD_RE)].flatMap((m) => JSON.parse(m[1]!)["@graph"] as LdNode[]);
