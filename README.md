@@ -114,9 +114,10 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
   Token yönetim ekranının origin'inde (`cms.gethanas.com`) localStorage'da durur; `gethanas.com`'dan okunamaz.
 - **Yönetim ekranının CSP'si** (`cms/static/_headers`) blogunkinden gevşek (`style-src 'unsafe-inline'`, `api.github.com`); bu
   yüzden ayrı origin'de. Script yalnızca `'self'` (Sveltia Vite ile derlenir, dış CDN yok).
-- **Blog sayfalarının CSP'si** (`public/_headers`): `default-src 'none'`; script yalnızca `'self'` ve `www.googletagmanager.com`,
-  `img-src`/`connect-src`'de Google Analytics adresleri (çekirdekteki `site/static/_headers` ile aynı Google adresleri; Turnstile ve
-  `'unsafe-inline'` yok). Sayfalardaki tek script çekirdeğin çerez onayı betiği (`/blog/assets/consent-*.js`); başka `<script>`
+- **Blog sayfalarının CSP'si** (`public/_headers`): `default-src 'none'`; script yalnızca `'self'`, `www.googletagmanager.com` ve
+  `static.cloudflareinsights.com`, `img-src`/`connect-src`'de Google Analytics adresleri, `connect-src`'de `cloudflareinsights.com`
+  (çekirdekteki `site/static/_headers` ile aynı Google ve Cloudflare Web Analytics adresleri, VIB-210; Turnstile ve
+  `'unsafe-inline'` yok). Cloudflare Web Analytics beacon'ını Cloudflare kendisi ekler (otomatik kurulum), kaynak HTML'de yok. Sayfalardaki tek script çekirdeğin çerez onayı betiği (`/blog/assets/consent-*.js`); başka `<script>`
   (JSON-LD veri bloğu dışında) derleme testinde reddedilir. `_headers` yolları `base_path` dahil tam yolla eşleşir
   (`/blog/assets/*`); yerelde doğrulandı.
 - **Çerez bandı ve GA4 (VIB-157, çekirdek TECH_PLAN §31):** bant, "Cookie settings" ve Google Tag Manager yalnızca çekirdeğin
@@ -136,7 +137,7 @@ npx wrangler secret put GITHUB_CLIENT_SECRET -c cms/wrangler.jsonc    # değeri 
 | --- | --- | --- | --- |
 | Üst çubuk, footer | `site/pages.ts` `headerHtml`/`footerHtml` | `vendor/site/header.html`, `footer.html` (+ Blog linki `src/shell.ts`) | `npm run sync-site` |
 | Site CSS'i, font, favicon | `site/style.css`, `site/fonts/`, `site/static/favicon.svg` | `vendor/site/site.css`, `assets/`, `favicon.svg` (sayfadaki SVG ikon linkinden) | `npm run sync-site` |
-| Güvenlik başlıkları | `site/static/_headers` | `public/_headers` (daha katı: `default-src 'none'`, script yalnızca `'self'` ve GTM, Turnstile yok) | elle |
+| Güvenlik başlıkları | `site/static/_headers` | `public/_headers` (daha katı: `default-src 'none'`, script yalnızca `'self'`, GTM ve Cloudflare beacon'ı, Turnstile yok) | elle |
 | Çerez bandı ve analitik | `site/client/consent.ts` (derlenmiş `/assets/consent-*.js`) | `vendor/site/consent.js` | `npm run sync-site` |
 | CTA metni ve adresi | landing "Start free trial", kayıt sayfası `/signup` | `src/pages.ts` `postPage`, `CTA_URL` (`src/config.ts`) | elle |
 | Blog linki (footer) | `BLOG_LIVE`, 2026-11-18'den beri açık | her zaman | çekirdek repo |

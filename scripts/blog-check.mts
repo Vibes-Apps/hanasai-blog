@@ -24,9 +24,8 @@ const WIDTHS = [390, 1280];
 const { check, failures } = checker();
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-// Canlıda Cloudflare Web Analytics her HTML sayfasına beacon ekliyor; CSP engelliyor, veri gitmiyor (çekirdek TECH_PLAN §19).
+// Canlıda Cloudflare Web Analytics her HTML sayfasına beacon ekliyor; VIB-210'dan beri CSP izin veriyor, ihlali hata sayılır.
 const live = !/^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(B);
-const known = (line: string): boolean => live && /cloudflareinsights\.com/.test(line);
 
 // Çerez onayı (çekirdek site/client/consent.ts): onay yokken Google'a tek istek bile gitmez.
 const GOOGLE = /^https:\/\/([\w-]+\.)*(googletagmanager\.com|google-analytics\.com|analytics\.google\.com)\//;
@@ -58,7 +57,7 @@ try {
       const status = page.documentStatuses().at(-1);
       check(`${label}: durum kodu`, path.includes("does-not-exist") ? status === 404 : status === 200, String(status));
       // 404 sayfasının kendisi Chrome'da ağ hatası olarak loglanır: beklenen durum, sayılmaz.
-      const errs = page.errors().filter((e) => !known(e) && !(path.includes("does-not-exist") && e.startsWith("log.network") && e.includes(path)));
+      const errs = page.errors().filter((e) => !(path.includes("does-not-exist") && e.startsWith("log.network") && e.includes(path)));
       check(`${label}: CSP ihlali / konsol hatası yok`, errs.length === 0, errs.join(" | "));
       // İlk ziyaret: bant açık (taşma kontrolü bantla birlikte yapılır), Google'a istek yok.
       check(`${label}: ilk ziyarette çerez bandı görünür`, await page.eval<boolean>(BANNER));
@@ -113,7 +112,7 @@ try {
       left.length === 0 && (await page.eval<number>(GTM_TAGS)) === 0 && !(await page.eval<boolean>(BANNER)),
       left.join(", "),
     );
-    const errs = page.errors().filter((l) => !known(l));
+    const errs = page.errors();
     check("çerez: konsol/CSP/ağ hatası yok", errs.length === 0, errs.join(" | "));
   }
 
@@ -141,7 +140,7 @@ try {
       const sent = await waitFor(async () => collect().length > 0, 15000);
       const tids = [...new Set(collect().map((u) => u.searchParams.get("tid")))].join(", ");
       check("ortak seçim: GA4 isteği blog adresiyle gider (dl)", sent, sent ? `tid ${tids}` : googleReqs(page).slice(-5).join(" | "));
-      const errs = page.errors().filter((l) => !known(l));
+      const errs = page.errors();
       check("ortak seçim: konsol/CSP/ağ hatası yok (site → blog)", errs.length === 0, errs.join(" | "));
     }
     {
