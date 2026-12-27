@@ -4,7 +4,7 @@ description: Published prices for AI phone receptionists, compared with UK night
 cover: /blog/images/blog2-ai-receptionist-hotel-cost-uk.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a pound sign, a phone, a price tag and a clock.
 date: 2026-11-16
-updated: 2026-12-13
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -13,11 +13,11 @@ tags:
 draft: false
 ---
 
-> **Disclosure.** We make Hanas, one of the products priced below. Every price is taken from the vendor's own public page on 15 November 2026 and shown in the currency the vendor uses. We have not converted currencies, and we have not tested any product. Prices change often, so check the linked page before you buy.
+> **Disclosure.** We make Hanas, one of the products priced below. Every price is taken from the vendor's own public page on 15 November 2026 (Hanas prices on 27 December 2026) and shown in the currency the vendor uses. We have not converted currencies, and we have not tested any product. Prices change often, so check the linked page before you buy.
 
 ## How much does an AI phone receptionist cost a small hotel?
 
-Published monthly prices for whole-property AI phone plans run from about $19 (CallSphere's entry plan, with usage billed on top) to $899 (Conduit's flat Startup plan). Per-unit and per-room prices start lower ($18 per unit at Conduit, €5 per room at D3x) but scale with property size. Among plans that bundle call minutes, entry prices are around £49 or $49 for 150 to 250 minutes. Several vendors publish in dollars or euros, and we do not convert them. Several hotel-focused vendors, including Dextr AI, Canary and Akia, did not show a price on the pages we could load on 15 November 2026. The honest answer for a 20-room hotel is therefore a range, and the real figure depends on call minutes, room count and whether you need your property management system (PMS) connected.
+Published monthly prices for whole-property AI phone plans run from about $19 (CallSphere's entry plan, with usage billed on top) to $899 (Conduit's flat Startup plan). Per-unit and per-room prices start lower ($18 per unit at Conduit, €5 per room at D3x) but scale with property size. Among plans that bundle call minutes, entry prices start at $49 (PolyAI, 250 minutes), $79 (My AI Front Desk, 200 minutes) and £99 (Hanas, 200 minutes). Several vendors publish in dollars or euros, and we do not convert them. Several hotel-focused vendors, including Dextr AI, Canary and Akia, did not show a price on the pages we could load on 15 November 2026. The honest answer for a 20-room hotel is therefore a range, and the real figure depends on call minutes, room count and whether you need your property management system (PMS) connected.
 
 > **Key Takeaways**
 >
@@ -32,7 +32,7 @@ All figures are from the vendor's own pricing page, checked on 15 November 2026.
 
 | Product | Published price | What the page says is included | Unit |
 | --- | --- | --- | --- |
-| [Hanas](https://gethanas.com/#pricing) | Starter: £49 a month, then £0.30 a minute | 150 minutes (Starter plan, excluding VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Flat plus per minute |
+| [Hanas](https://gethanas.com/#pricing) | Starter: £99 a month, then £0.30 a minute | 200 minutes (Starter plan, excluding VAT; Pro £199 for 600 minutes, Premium £349 for 1,200) | Flat plus per minute |
 | [PolyAI](https://poly.ai/pricing) | $49 a month (Essentials) | 250 minutes, then 30 cents a minute | Flat plus per minute |
 | [PolyAI](https://poly.ai/pricing) | $199 a month (Plus) | 1,000 minutes, then 25 cents a minute | Flat plus per minute |
 | [D3x](https://www.d3x.ai/pricing) | €5 per room a month, plus phone AI at €100 a month | 5 hours of phone AI, then €12 per extra hour | Per room plus hours |
@@ -66,11 +66,11 @@ These use only the published figures above, in the vendor's own currency. They s
 
 | Monthly call minutes | Hanas | PolyAI Essentials | My AI Front Desk (annual) |
 | --- | --- | --- | --- |
-| 150 | £49 | $49 | $79 |
-| 300 | £94 | $64 | $104 |
-| 600 | £149 | $154 | $179 |
+| 150 | £99 | $49 | $79 |
+| 300 | £129 | $64 | $104 |
+| 600 | £199 | $154 | $179 |
 
-Workings: Hanas is Starter at £49 plus £0.30 for each minute beyond 150; at 600 minutes the Pro plan (£99 for 400 minutes, then £0.25) is cheaper, so the 600-minute figure uses Pro: £99 plus 200 × £0.25 = £149. PolyAI Essentials is $49 plus $0.30 beyond 250. My AI Front Desk is $79 plus $0.25 beyond 200. Currencies differ (£, $) and are not converted, so compare the shape of each plan, not the numbers. VAT or sales tax is stated only for Hanas (excluded); for the others it is not stated.
+Workings: Hanas is Starter at £99 plus £0.30 for each minute beyond 200; at 600 minutes the Pro plan (£199 with 600 minutes included) is cheaper than Starter (£99 plus 400 × £0.30 = £219), so the 600-minute figure uses Pro. PolyAI Essentials is $49 plus $0.30 beyond 250. My AI Front Desk is $79 plus $0.25 beyond 200. Currencies differ (£, $) and are not converted, so compare the shape of each plan, not the numbers. VAT or sales tax is stated only for Hanas (excluded); for the others it is not stated.
 
 **Per-room and per-unit plans** scale with property size, not call volume. A 20-room hotel on D3x's published Independent and SMB price would pay €5 × 20 = €100 a month for the platform. Phone AI is priced separately at €100 a month for five hours. As we read the page, that is about €200 a month at five hours of calls. At ten hours it is €100 platform + €100 phone AI + 5 extra hours × €12 = €260. Confirm the total with the vendor. A 20-unit hotel on Conduit's per-unit plans would pay $360 (Messaging), $600 (Guest) or $960 (Full Suite) a month, against $899 for the flat Startup plan. How many credits a voice minute uses is not stated.
 
@@ -159,11 +159,11 @@ Ask each vendor the same five questions and write down the answers:
 
 ### Is an AI receptionist cheaper than a night porter?
 
-On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover, against £588 to £1,788 a year for the Hanas examples above. It is not like-for-like, because an AI answers calls only and does not look after guests in the building.
+On published prices, usually yes for call cover alone. Our estimate for one overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover, against £1,188 to £2,388 a year for the Hanas examples above. It is not like-for-like, because an AI answers calls only and does not look after guests in the building.
 
 ### Is the Hanas price fixed?
 
-Hanas lists three plans on its pricing page, all excluding VAT: Starter £49 a month (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20). It says it gives 30 days' notice of price changes. We re-checked the page on 13 December 2026 and will update this article if prices change.
+Hanas lists three plans on its pricing page, all excluding VAT: Starter £99 a month (200 minutes, then £0.30 a minute), Pro £199 (600 minutes, then £0.25) and Premium £349 (1,200 minutes, then £0.20). It says it gives 30 days' notice of price changes. These are the prices from 27 December 2026. We re-checked the page that day and will update this article if prices change.
 
 ### How many minutes will a small hotel use?
 
@@ -190,7 +190,7 @@ We plan to re-check prices at least every 90 days, and whenever our own pricing 
 
 ## About this article
 
-Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every price links to the vendor's own page and carries the date we read it, we label estimates and examples, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. Prices are the vendors' own published figures, read on 15 November 2026. To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: every price links to the vendor's own page and carries the date we read it, we label estimates and examples, and we disclose that we make Hanas. We correct errors promptly and show the update date at the top. Prices are the vendors' own published figures, read on 15 November 2026 (Hanas prices on 27 December 2026). To report an error, email [support@gethanas.com](mailto:support@gethanas.com). More about us: [About Hanas](https://gethanas.com/about).
 
 ## Sources
 
@@ -198,7 +198,7 @@ Vendor pricing pages, all checked 15 November 2026: [Hanas](https://gethanas.com
 
 UK pay and employer costs: GOV.UK, [National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates); GOV.UK, [Rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027); GOV.UK, [Workplace pensions](https://www.gov.uk/workplace-pensions/what-you-your-employer-and-the-government-pay); Jooble, [night porter salary page](https://uk.jooble.org/salary/night-porter), 11 November 2026.
 
-Re-checked on 13 December 2026: [GOV.UK, National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates) (£12.71 for ages 21 and over); [GOV.UK, rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) (employer National Insurance 15%); [Hanas pricing](https://gethanas.com/pricing); [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month, €12 per extra hour); [Motel4](https://motel4.ai) ($149, $299, $599); [PolyAI](https://poly.ai/pricing) ($49 a month).
+Re-checked on 13 December 2026: [GOV.UK, National Minimum Wage and National Living Wage rates](https://www.gov.uk/national-minimum-wage-rates) (£12.71 for ages 21 and over); [GOV.UK, rates and thresholds for employers 2026 to 2027](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) (employer National Insurance 15%); [Hanas pricing](https://gethanas.com/pricing) (re-checked on 27 December 2026); [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month, €12 per extra hour); [Motel4](https://motel4.ai) ($149, $299, $599); [PolyAI](https://poly.ai/pricing) ($49 a month).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 

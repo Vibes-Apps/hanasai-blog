@@ -4,7 +4,7 @@ description: 'Which fits a small UK hotel: an AI voice agent, an answering servi
 cover: /blog/images/ai-voice-agent-vs-answering-service-vs-night-porter-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a service bell and a shield on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - comparisons
@@ -22,7 +22,7 @@ It depends on what you need covered, and when. A night porter is the only option
 > **Key Takeaways**
 >
 > - The three options do different jobs. Only a night porter is on site. A human answering service takes messages and, depending on your script, answers set questions. An AI voice agent answers calls in several languages and logs requests for your staff.
-> - Cost is rarely the deciding factor. On published prices, 300 call minutes a month is about £94 with Hanas, about £373 with TTNC and about £398 on Posh's Elegant plan. One overnight shift every night is roughly £42,000 to £45,000 a year (our estimate).
+> - Cost is rarely the deciding factor. On published prices, 300 call minutes a month is about £129 with Hanas, about £373 with TTNC and about £398 on Posh's Elegant plan. One overnight shift every night is roughly £42,000 to £45,000 a year (our estimate).
 > - If anyone could arrive, be locked out or fall ill overnight, a phone service of any kind does not replace someone on site. Check your fire risk assessment before changing night cover.
 > - The best fit is often a mix: staff on site when guests need them, and an AI or human call service for the hours and the overflow when nobody can pick up.
 
@@ -96,7 +96,7 @@ A night porter is awake and on site: they check in late arrivals, answer the doo
 
 **It is the weaker choice** when nights are quiet: you pay for eight hours of presence to handle a handful of calls, and holiday and sickness cover is your problem.
 
-![Bar chart of monthly cost for 300 call minutes: Hanas 94 pounds, TTNC 372.66 pounds, Posh Elegant 398 pounds](/blog/images/ai-voice-agent-vs-answering-service-vs-night-porter-uk-cost-300-minutes-chart.png)
+![Bar chart of monthly cost for 300 call minutes: Hanas 129 pounds, TTNC 372.66 pounds, Posh Elegant 398 pounds](/blog/images/ai-voice-agent-vs-answering-service-vs-night-porter-uk-cost-300-minutes-chart.png)
 
 _Published monthly prices for 300 minutes of calls, excluding VAT_
 
@@ -104,7 +104,7 @@ _Published monthly prices for 300 minutes of calls, excluding VAT_
 
 We keep the full tables and workings in [our cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026). In summary, using each vendor's own published prices excluding VAT:
 
-- **AI voice agent.** On its Starter plan Hanas is £49 a month including 150 minutes, then £0.30 a minute, excluding VAT (Pro is £99 for 400 minutes and Premium £199 for 1,000). Hanas says it gives 30 days’ notice of any price change. At 300 minutes on Starter that is £94.
+- **AI voice agent.** On its Starter plan Hanas is £99 a month including 200 minutes, then £0.30 a minute, excluding VAT (Pro is £199 for 600 minutes and Premium £349 for 1,200). Hanas says it gives 30 days’ notice of any price change. At 300 minutes on Starter that is £129.
 - **Answering service.** TTNC publishes £12.66 a month plus £1.20 a minute, which is £372.66 for 300 minutes. Posh's Elegant plan is £128 a month with 100 minutes, then £1.35 a minute (prices effective 1 April 2026), which is £398 on our workings for 300 minutes. Minutes are counted differently by different providers.
 - **Night porter.** The National Living Wage for those aged 21 and over is [£12.71 an hour from April 2026](https://www.gov.uk/national-minimum-wage-rates). Adding employer National Insurance and a minimum employer pension, our workings in the cost article come to about £14.50 to £15.50 an hour. One overnight shift every night is roughly £42,000 to £45,000 a year before holiday cover, recruitment and training. That is our estimate, not a quote, and the Employment Allowance may reduce employer National Insurance for eligible employers.
 
@@ -158,7 +158,7 @@ That depends on the product and how you set it up. The Hanas site does not descr
 
 ### Is an answering service cheaper than an AI receptionist?
 
-On published prices, not at moderate volume. For 300 minutes a month TTNC works out at £372.66 and Posh Elegant at £398, against £94 for Hanas Starter, all excluding VAT. A human service takes messages and follows your script, so the work differs. At very low volumes the gap narrows, so measure your calls first.
+On published prices, not at moderate volume. For 300 minutes a month TTNC works out at £372.66 and Posh Elegant at £398, against £129 for Hanas Starter, all excluding VAT. A human service takes messages and follows your script, so the work differs. At low volumes a human service can cost less (below about 70 minutes a month on TTNC's prices), so measure your calls first.
 
 ### Do I need staff on site at night?
 
@@ -191,6 +191,6 @@ Our own workings: [What an AI receptionist costs in the UK](https://gethanas.com
 
 ## About this article
 
-Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: vendor claims come from the vendor's own page and carry the date we read it, we label estimates, we say where Hanas is the weaker choice and we disclose that we make Hanas. We correct errors promptly. Prices were checked on 17 November 2026 and may change. More about us: [About Hanas](https://gethanas.com/about).
+Written and checked by the Hanas team at Lapex, the company behind Hanas. Editorial standards: vendor claims come from the vendor's own page and carry the date we read it, we label estimates, we say where Hanas is the weaker choice and we disclose that we make Hanas. We correct errors promptly. Prices were checked on 17 November 2026 (Hanas prices on 27 December 2026) and may change. More about us: [About Hanas](https://gethanas.com/about).
 
 **Last updated: 16 December 2026**

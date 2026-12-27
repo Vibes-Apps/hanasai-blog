@@ -4,7 +4,7 @@ description: 'A day-by-day plan for a small hotel: decide the hours, check your 
 cover: /blog/images/setup-week-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a calendar, phone, check mark and document on a dark teal and violet background
 date: 2026-11-24
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -165,7 +165,7 @@ Yes. We recommend saying so in a short, plain sentence at the start of every cal
 
 ### How much will it cost?
 
-Prices differ by product and change, so check each vendor's own page on the day you decide. Hanas publishes three plans: Starter £49 a month with 150 minutes, Pro £99 with 400 and Premium £199 with 1,000, excluding VAT, with a 14-day trial of up to 60 minutes. See [what an AI receptionist costs](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+Prices differ by product and change, so check each vendor's own page on the day you decide. Hanas publishes three plans: Starter £99 a month with 200 minutes, Pro £199 with 600 and Premium £349 with 1,200, excluding VAT, with a 14-day trial of up to 60 minutes. See [what an AI receptionist costs](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
 ### Which setup suits a very small hotel?
 
@@ -186,6 +186,6 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. We giv
 
 [Hanas](https://gethanas.com/), read on 24 November 2026. Related Hanas posts are linked above.
 
-Re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT; 14-day trial with up to 60 minutes of calls) and the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data (the ICO notes the guidance is under review following the Data (Use and Access) Act).
+Re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026; 14-day trial with up to 60 minutes of calls) and the ICO guide [The right to be informed](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/), which says individuals have the right to be informed about the collection and use of their personal data (the ICO notes the guidance is under review following the Data (Use and Access) Act).
 
 **Last updated: 16 December 2026**

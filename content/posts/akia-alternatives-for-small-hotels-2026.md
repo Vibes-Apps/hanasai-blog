@@ -4,7 +4,7 @@ description: Akia sells guest messaging with an AI Voice add-on on its top tier.
 cover: /blog/images/akia-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -56,7 +56,7 @@ _The five questions that separate these products_
 | Dextr AI | Multi-channel booking into a PMS | Not stated on the homepage (17 Nov) | Yes (vendor claim) | Pre-authorisation shown in an example | Cloudbeds, Hostaway, Mews, ResNexus, Stayntouch, Track PMS | Not stated |
 | D3x | Independents wanting PMS-connected phone AI | €5 per room a month, plus €100 a month for 5 phone hours (17 Nov) | Looks up and confirms changes in the PMS (new bookings not stated) | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | Self-serve enquiry capture, no PMS | Free 30 minutes; $149, $299, $599 a month (17 Nov) | Captures an enquiry | Not stated | None needed | Not stated |
-| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £99 a month incl. 200 minutes, then £0.30 a minute (ex VAT; Pro £199 for 600 minutes, Premium £349 for 1,200) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas. Conduit and HiJiffy, which combine voice and messaging, are covered in our [Conduit alternatives article](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026).
 
@@ -82,11 +82,11 @@ Motel4's site describes a three-step setup of about 15 minutes: add property det
 
 Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
-The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT; Pro is £99 for 400 minutes and Premium £199 for 1,000), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
+The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT; Pro is £199 for 600 minutes and Premium £349 for 1,200), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Akia, Dextr AI, Canary or D3x are better matches on their own claims. Its phone product is the one documented on the site today; it has no check-in or guest-guide modules, and its messaging channels are rolling out in stages. Hanas is a new product with no customer reviews or case studies yet. See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
-![Table card showing the published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel, while Akia, Canary and Dextr AI publish no price](/blog/images/akia-alternatives-small-hotels-akia-alternatives-300-minutes.png)
+![Table card showing the published-price totals for 300 call minutes a month: Hanas £129 and D3x about €200 for a 20-room hotel, while Akia, Canary and Dextr AI publish no price](/blog/images/akia-alternatives-small-hotels-akia-alternatives-300-minutes.png)
 
 _300 call minutes a month on published prices (different currencies, not converted)_
 
@@ -94,7 +94,7 @@ _300 call minutes a month on published prices (different currencies, not convert
 
 Using only published prices, in each vendor's own currency:
 
-- **Hanas:** £49 includes 150 minutes. The other 150 minutes at £0.30 add £45.00, which gives £94.
+- **Hanas:** £99 includes 200 minutes. The other 100 minutes at £0.30 add £30.00, which gives £129.
 - **D3x, 20 rooms:** €5 x 20 rooms is €100, plus €100 for 5 phone hours (300 minutes), which gives about €200. This is our reading of two separate lines; confirm the total with D3x.
 - **Akia, Canary, Dextr AI:** no public price, so no total.
 
@@ -170,7 +170,7 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Every 
 
 Vendor pages read on 18 November 2026: [Akia homepage](https://www.akia.com/), [Canary Technologies](https://canarytechnologies.com/), [Canary pricing](https://canarytechnologies.com/pricing), [Canary AI Voice for hotels](https://canarytechnologies.com/products/ai-voice-hotels). Read on 17 November 2026: [Dextr AI](https://dextr.ai), [D3x AI hotel receptionist page](https://www.d3x.ai/solutions/ai-hotel-receptionist), [Motel4](https://motel4.ai), [Hanas](https://gethanas.com/).
 
-Re-checked on 13 December 2026: [Akia pricing](https://www.akia.com/pricing) (products priced per room or listing, no figures, AI Voice listed as a product, 40+ PMSs, PCI DSS and SOC 2), [Akia security](https://www.akia.com/security) (SOC 2 Type II, GDPR, no data location), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 for 5 hours, €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT).
+Re-checked on 13 December 2026: [Akia pricing](https://www.akia.com/pricing) (products priced per room or listing, no figures, AI Voice listed as a product, 40+ PMSs, PCI DSS and SOC 2), [Akia security](https://www.akia.com/security) (SOC 2 Type II, GDPR, no data location), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 for 5 hours, €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026).
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 

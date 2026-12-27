@@ -4,7 +4,7 @@ description: Looking for a Canary Technologies alternative? Compare options for 
 cover: /blog/images/canary-technologies-alternatives-independent-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist beside phone, chart, price tag and shield icons on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -55,7 +55,7 @@ _The five questions that separate these products_
 | D3x | Independents wanting PMS-connected phone AI | €5 per room a month, plus €100 a month for 5 phone hours (17 Nov) | Looks up and confirms changes in the PMS (new bookings not stated) | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | Self-serve enquiry capture, no PMS | Free 30 minutes; $149, $299, $599 a month (17 Nov) | Captures an enquiry | Not stated | None needed | Not stated |
 | Akia | Booking and payment on the call | "Talk to Sales" on every tier (18 Nov) | Yes (vendor claim) | Yes (vendor claim) | Opera, Mews, Cloudbeds, Apaleo, StayNTouch, Streamline named on its site | Not stated |
-| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £99 a month incl. 200 minutes, then £0.30 a minute (ex VAT; Pro £199 for 600 minutes, Premium £349 for 1,200) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas. Conduit and HiJiffy, which combine voice and messaging, are covered in our [Conduit alternatives article](https://gethanas.com/blog/conduit-alternatives-for-independent-hotels-2026) and our [Dextr AI alternatives article](https://gethanas.com/blog/dextr-ai-alternatives-for-small-independent-hotels-2026).
 
@@ -77,11 +77,11 @@ Dextr AI says it books across calls, texts and web chat, names several PMSs and 
 
 Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
-The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
+The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Canary, Dextr AI, D3x or Akia are better matches on their own claims. It has no check-in or guest-guide modules, and its messaging channels are not live yet. Hanas is new, with no customer reviews or case studies yet. You can try it on a free trial with no card: [start a free trial](https://gethanas.com/signup). See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
-![Table card showing the published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel, while Canary, Dextr AI and Akia publish no price](/blog/images/canary-300min.png)
+![Table card showing the published-price totals for 300 call minutes a month: Hanas £129 and D3x about €200 for a 20-room hotel, while Canary, Dextr AI and Akia publish no price](/blog/images/canary-300min.png)
 
 _300 call minutes a month on published prices (different currencies, not converted)_
 
@@ -89,13 +89,13 @@ _300 call minutes a month on published prices (different currencies, not convert
 
 Using only published prices, in each vendor's own currency:
 
-- **Hanas:** £49 includes 150 minutes. The other 150 minutes at £0.30 add £45.00, which gives £94.
+- **Hanas:** £99 includes 200 minutes. The other 100 minutes at £0.30 add £30.00, which gives £129.
 - **D3x, 20 rooms:** €5 x 20 rooms is €100, plus €100 for 5 phone hours (300 minutes), which gives about €200. This is our reading of two separate lines; confirm the total with D3x.
 - **Canary, Dextr AI, Akia:** no public price, so no total.
 
 Prices leave out VAT, setup and overage. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) shows the workings.
 
-Re-checked on 13 December 2026: Canary’s pricing page still shows “Get Custom Pricing”, with a “Get Quote” button on each tier. D3x still lists €5 per room a month for messaging and €100 a month for 5 hours of phone AI, then €12 an hour. Hanas’s pricing page now lists three plans, excluding VAT: Starter £49 (150 minutes, then £0.30 a minute), Pro £99 (400 minutes, then £0.25) and Premium £199 (1,000 minutes, then £0.20), with a free 14-day trial of up to 60 minutes of calls. It lists PMS integrations as on the roadmap and messaging as coming soon.
+Re-checked on 13 December 2026: Canary’s pricing page still shows “Get Custom Pricing”, with a “Get Quote” button on each tier. D3x still lists €5 per room a month for messaging and €100 a month for 5 hours of phone AI, then €12 an hour. Hanas’s pricing page, re-checked on 27 December 2026, lists three plans, excluding VAT: Starter £99 (200 minutes, then £0.30 a minute), Pro £199 (600 minutes, then £0.25) and Premium £349 (1,200 minutes, then £0.20), with a free 14-day trial of up to 60 minutes of calls. It lists PMS integrations as on the roadmap and messaging as coming soon.
 
 ## How to choose
 
@@ -175,6 +175,6 @@ Vendor pages read on 18 November 2026: [Canary Technologies homepage](https://ca
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-Re-checked on 13 December 2026: [Canary pricing](https://canarytechnologies.com/pricing), [D3x pricing](https://www.d3x.ai/pricing) and [Hanas pricing](https://gethanas.com/pricing).
+Re-checked on 13 December 2026: [Canary pricing](https://canarytechnologies.com/pricing), [D3x pricing](https://www.d3x.ai/pricing) and [Hanas pricing](https://gethanas.com/pricing) (Hanas again on 27 December 2026).
 
 **Last updated: 16 December 2026**
