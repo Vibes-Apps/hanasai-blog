@@ -4,7 +4,7 @@ description: 'Conduit alternatives for small independent hotels: what its credit
 cover: /blog/images/conduit-alternatives-independent-hotels-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a price tag and a check mark.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - comparisons
@@ -88,14 +88,14 @@ We used the same five checks on every vendor, and "not stated" means the page di
 | Product | Voice price on public pages | Can you calculate a month for 300 minutes? | Books on the call | PMS named on pages read | Data location stated |
 | --- | --- | --- | --- | --- | --- |
 | Conduit | Credit-based; 8 credits per AI minute | No: credits per plan and price per credit not stated | Not stated for general reservations | Opera, Mews, Cloudbeds, Apaleo, StayNTouch and others | Not stated |
-| Hanas | Starter £49 a month with 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Yes: £94 | Sends a request; staff approve every booking | None yet (roadmap) | Ireland for transcripts, US speech processing |
+| Hanas | Starter £99 a month with 200 minutes, then £0.30 a minute (ex VAT; Pro £199 for 600 minutes, Premium £349 for 1,200) | Yes: £129 | Sends a request; staff approve every booking | None yet (roadmap) | Ireland for transcripts, US speech processing |
 | D3x | €5 per room a month, plus €100 a month for 5 phone hours | Yes, for a 20-room hotel: about €200 | Looks up and confirms changes in the PMS (new bookings not stated) | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Motel4 | $149, $299 or $599 a month | No: minutes per paid tier not stated | Captures an enquiry | None needed | Not stated |
 | HiJiffy | Per-room starting prices | No: voice usage limits not stated | Not stated for voice | 100+, unnamed | Ireland (AWS), as read on 15 November |
 | Akia | Not published | No | Yes (vendor claim) | Opera, Mews, Cloudbeds and others | Not stated |
 | Dextr AI | Not published | No | Yes (vendor claim) | Cloudbeds, Mews, Stayntouch and others | Not stated |
 
-![Table card listing which vendors let a small hotel calculate the cost of 300 phone minutes a month: Hanas £94, D3x about €200 for 20 rooms, others not stated](/blog/images/conduit-alternatives-independent-hotels-voice-cost-300-min.png)
+![Table card listing which vendors let a small hotel calculate the cost of 300 phone minutes a month: Hanas £129, D3x about €200 for 20 rooms, others not stated](/blog/images/conduit-alternatives-independent-hotels-voice-cost-300-min.png)
 
 _Cost of 300 minutes a month that can be calculated from public pages, 17 November 2026. Currencies are not converted._
 
@@ -118,7 +118,7 @@ Currencies are as each vendor shows them. The D3x figure assumes 20 rooms (€5 
 |  | Conduit | Hanas |
 | --- | --- | --- |
 | What it is | Guest communication platform with voice, messaging and operations tools | Receptionist for small hotels, B&Bs and inns, phone today; WhatsApp, Instagram and SMS coming soon |
-| Voice price | Credit-based; plan allowance and credit price not stated | Starter £49 a month, 150 minutes, then £0.30 a minute (excluding VAT) |
+| Voice price | Credit-based; plan allowance and credit price not stated | Starter £99 a month, 200 minutes, then £0.30 a minute (excluding VAT) |
 | Booking | Not stated for general reservations; PMS context on calls | Sends a request; staff approve every booking |
 | Payment on calls | Not stated | Not stated |
 | PMS | Opera, Mews, Cloudbeds, Apaleo and others named | None yet; Mews, Cloudbeds, Little Hotelier, Guestline and eviivo on the roadmap |
@@ -128,7 +128,7 @@ Currencies are as each vendor shows them. The D3x figure assumes 20 rooms (€5 
 
 **Where Conduit is the stronger choice.** If you want the AI to read live reservation data, answer by text and WhatsApp as well as phone today (Hanas is rolling out those channels in stages), or hand work to housekeeping and maintenance, Conduit does far more than Hanas. It also states SOC 2 Type II. Hanas has no PMS integration yet, so your staff enter bookings themselves.
 
-**Where Hanas may be the better fit.** If your problem is unanswered calls and you want the monthly price before a sales call, Hanas states it: from £49 a month for 150 minutes on the Starter plan. Setup starts from your website link, nothing goes live until you switch it on, and staff approve every booking; it never confirms one itself. It offers a 14-day or 60-minute trial on your own number; we did not see Conduit state a trial.
+**Where Hanas may be the better fit.** If your problem is unanswered calls and you want the monthly price before a sales call, Hanas states it: from £99 a month for 200 minutes on the Starter plan. Setup starts from your website link, nothing goes live until you switch it on, and staff approve every booking; it never confirms one itself. It offers a 14-day or 60-minute trial on your own number; we did not see Conduit state a trial.
 
 **Be cautious about.** Hanas is new and its site says it gives 30 days’ notice of any price change. We make Hanas, so verify each Conduit detail with Conduit.
 
@@ -202,6 +202,6 @@ Vendor pages read on 17 November 2026: [Conduit pricing](https://www.conduit.ai/
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-Re-checked on 13 December 2026: [Conduit docs: How credits work](https://docs.conduit.ai/admin/credits) (Voice AI at 8 credits per minute), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month for 5 hours, then €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT). Other vendor details are as read on 17 November 2026 and were not re-checked.
+Re-checked on 13 December 2026: [Conduit docs: How credits work](https://docs.conduit.ai/admin/credits) (Voice AI at 8 credits per minute), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 a month for 5 hours, then €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026). Other vendor details are as read on 17 November 2026 and were not re-checked.
 
 **Last updated: 16 December 2026**

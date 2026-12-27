@@ -4,7 +4,7 @@ description: Dextr AI is built for broad hospitality. Here are alternatives for 
 cover: /blog/images/dextr-ai-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of a smiling hotel receptionist beside glass app tiles showing a phone, a price tag, a shield and a chart on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -21,7 +21,7 @@ If you run a small independent hotel, B&B or inn and are looking at Dextr AI, th
 >
 > - Dextr AI is a broad hospitality platform that, according to its own site, books across calls, texts and web chat, syncs with several PMSs and uses a seven-day, kickoff-led setup. It publishes no price on the page we could read.
 > - Alternatives differ mainly on three points: PMS write-back, a public price, and setup effort. No single product wins on all three for every hotel.
-> - On published prices and 300 call minutes a month, Hanas comes to £94 and D3x to about €200 for a 20-room hotel. The others publish no price or no minutes per tier.
+> - On published prices and 300 call minutes a month, Hanas comes to £129 and D3x to about €200 for a 20-room hotel. The others publish no price or no minutes per tier.
 > - Hanas is the weaker choice if you need PMS integration today. It is new and has no customer reviews yet.
 
 ## What Dextr AI does well, and who it suits
@@ -55,7 +55,7 @@ _The five questions that separate these products_
 | Conduit | Voice and guest messaging together | $18, $30, $48 per unit a month; $899 flat for 0 to 25 units | Not stated | Not stated | None named | Not stated |
 | Akia | Booking and payment on the call | Not published | Yes (vendor claim, read 15 Nov) | Yes (vendor claim, read 15 Nov) | Opera, Mews, Cloudbeds and others (read 15 Nov) | Not stated |
 | HiJiffy | Voice plus chat, EU hosting | Per room, from £99 a month (Basic); voice listed under Pro | Not stated for voice | Not stated | 100+ unnamed | Ireland (AWS) |
-| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month incl. 150 minutes, then £0.30 a minute (ex VAT; Pro £99 for 400 minutes, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £99 a month incl. 200 minutes, then £0.30 a minute (ex VAT; Pro £199 for 600 minutes, Premium £349 for 1,200) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Transcripts in Ireland; speech processing in the US |
 
 Currencies are as each vendor shows them. VAT treatment is stated only for Hanas.
 
@@ -85,11 +85,11 @@ HiJiffy's pricing is per room (per bed for hostels), shown as starting prices. B
 
 Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
 
-The price is on the page: the Starter plan is £49 a month with 150 minutes, then £0.30 a minute (excluding VAT). Pro is £99 for 400 minutes and Premium £199 for 1,000, and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic, which is seven languages.
+The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT). Pro is £199 for 600 minutes and Premium £349 for 1,200, and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic, which is seven languages.
 
 **Where Hanas is the weaker choice.** It has no PMS integration yet, so staff enter bookings themselves (Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap, with no dates). If you need PMS-written bookings today, Dextr AI, D3x or Akia are better matches on their own claims. Hanas is new, with no customer reviews or case studies yet. Transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. See the [privacy notice](https://gethanas.com/privacy) and [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
-![Table card showing the two published-price totals for 300 call minutes a month: Hanas £94 and D3x about €200 for a 20-room hotel](/blog/images/dextr-ai-alternatives-small-hotels-dextr-alternatives-300-minutes.png)
+![Table card showing the two published-price totals for 300 call minutes a month: Hanas £129 and D3x about €200 for a 20-room hotel](/blog/images/dextr-ai-alternatives-small-hotels-dextr-alternatives-300-minutes.png)
 
 _300 call minutes a month on published prices (different currencies, not converted)_
 
@@ -97,7 +97,7 @@ _300 call minutes a month on published prices (different currencies, not convert
 
 Using only published prices, in each vendor's own currency:
 
-- **Hanas:** £49 includes 150 minutes. The other 150 minutes at £0.30 add £45.00, which gives £94.
+- **Hanas:** £99 includes 200 minutes. The other 100 minutes at £0.30 add £30.00, which gives £129.
 - **D3x, 20 rooms:** €5 x 20 rooms is €100, plus €100 for 5 phone hours (300 minutes), which gives about €200. This is our reading of two separate lines; confirm the total with D3x.
 - **Others:** Dextr AI and Akia publish no price. Motel4, Conduit and HiJiffy publish prices but not the voice minutes per tier in a way that lets us compute 300 minutes.
 
@@ -181,6 +181,6 @@ Vendor pages read on 17 November 2026: [Dextr AI homepage](https://dextr.ai) (it
 
 Product names and trademarks belong to their owners. Hanas is not affiliated with any other vendor named here.
 
-Re-checked on 13 December 2026: [Dextr AI homepage](https://dextr.ai) (seven-day plan, AI Reservations, SOC 2 listed as in progress; still no price), [Motel4](https://motel4.ai) (free 30 minutes, paid plans from $149 with 500 included minutes, 15-minute setup), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 for 5 hours, then €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT). Other vendor details are as read on 17 November 2026 and were not re-checked.
+Re-checked on 13 December 2026: [Dextr AI homepage](https://dextr.ai) (seven-day plan, AI Reservations, SOC 2 listed as in progress; still no price), [Motel4](https://motel4.ai) (free 30 minutes, paid plans from $149 with 500 included minutes, 15-minute setup), [D3x pricing](https://www.d3x.ai/pricing) (€5 per room, phone AI €100 for 5 hours, then €12 per extra hour) and [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026). Other vendor details are as read on 17 November 2026 and were not re-checked.
 
 **Last updated: 16 December 2026**

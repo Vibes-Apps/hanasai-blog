@@ -4,7 +4,7 @@ description: 'What an AI receptionist can and cannot do for a UK B&B or guest ho
 cover: /blog/images/ai-receptionist-bb-guest-house-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a clock and a bell, for an AI receptionist at a B&B.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -131,13 +131,13 @@ Hanas lists three plans, with prices excluding VAT, and says it gives 30 days’
 
 | Plan | Per month | Minutes included | Extra minutes |
 | --- | --- | --- | --- |
-| Starter | £49 | 150 | £0.30 |
-| Pro | £99 | 400 | £0.25 |
-| Premium | £199 | 1,000 | £0.20 |
+| Starter | £99 | 200 | £0.30 |
+| Pro | £199 | 600 | £0.25 |
+| Premium | £349 | 1,200 | £0.20 |
 
-![Bar chart of Hanas monthly prices excluding VAT: Starter 49 pounds, Pro 99 pounds, Premium 199 pounds](/blog/images/ai-receptionist-bb-guest-house-uk-hanas-plan-prices-chart.png)
+![Bar chart of Hanas monthly prices excluding VAT: Starter 99 pounds, Pro 199 pounds, Premium 349 pounds](/blog/images/ai-receptionist-bb-guest-house-uk-hanas-plan-prices-chart.png)
 
-_Hanas plans, per month excluding VAT, re-checked 13 December 2026_
+_Hanas plans, per month excluding VAT, re-checked 27 December 2026_
 
 If you go over, the receptionist keeps answering and you get emails at 80% and 100% of usage. We cannot tell you how many minutes your property will use, because we have no reliable call-volume figure for B&Bs. The free trial is the way to find out. For wider price comparisons see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) and [seven AI receptionists compared](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026).
 
@@ -204,7 +204,7 @@ Hanas says transcripts and requests are stored in Ireland, that transcripts are 
 
 ### How much does it cost for a B&B?
 
-Hanas lists Starter at £49 a month with 150 minutes, then £0.30 a minute, plus Pro and Premium plans, all excluding VAT. There is a 14-day free trial of up to 60 minutes. We cannot give a typical B&B call volume, so use the trial to measure yours. See [what it costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+Hanas lists Starter at £99 a month with 200 minutes, then £0.30 a minute, plus Pro and Premium plans, all excluding VAT. There is a 14-day free trial of up to 60 minutes. We cannot give a typical B&B call volume, so use the trial to measure yours. See [what it costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
 ### Do I need a booking system first?
 
@@ -225,6 +225,6 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 
 Page read on 17 November 2026: [Hanas](https://gethanas.com/), plus [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels), [About](https://gethanas.com/about) and [Privacy](https://gethanas.com/privacy). Product names and trademarks belong to their owners.
 
-External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
+External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
 
 **Last updated: 16 December 2026**

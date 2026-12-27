@@ -4,7 +4,7 @@ description: A research-based shortlist of AI phone receptionists for small inde
 cover: /blog/images/blog1-best-ai-receptionists-uk-small-hotels.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell, a bar chart and a checkmark.
 date: 2026-11-16
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -44,7 +44,7 @@ We ordered the seven by how well each matches a small independent hotel that wan
 
 | Product | Best for | Published price | Books on the call | Payment on the call | PMS named | Data location stated |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £49 a month, 150 minutes included (ex VAT; Pro £99 for 400, Premium £199 for 1,000) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Ireland, with US speech processing |
+| Hanas | Small independents wanting a public price, self-onboarding and staff approval on every booking | Starter £99 a month, 200 minutes included (ex VAT; Pro £199 for 600, Premium £349 for 1,200) | Sends a request; staff approve every booking | Not stated | None yet (roadmap) | Ireland, with US speech processing |
 | Motel4 | Self-serve enquiry capture | $149 to $599 a month, free 30 minutes | Captures an enquiry | Not stated | None needed | Not stated |
 | D3x | PMS-connected phone AI for independents | €5 per room a month, plus €100 a month for 5 phone hours | Looks up and confirms changes in the PMS | Not stated | Mews, Opera, Cloudbeds, Apaleo and others | Not stated |
 | Dextr AI | Bookings into a PMS and card pre-authorisation | Not published | Yes (vendor claim) | Not stated | Cloudbeds, Mews, Stayntouch and others | Not stated |
@@ -58,11 +58,11 @@ Currency is as each vendor shows it. Where a page showed "$" without a currency 
 
 Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and sends every booking request to staff, who approve or decline it by email or in a web dashboard. It never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon.
 
-**Why it fits small hotels:** setup starts from your website. Hanas drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live. The price is on the page: from £49 a month on the Starter plan with 150 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £99 for 400 minutes and Premium £199 for 1,000). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
+**Why it fits small hotels:** setup starts from your website. Hanas drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live. The price is on the page: from £99 a month on the Starter plan with 200 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £199 for 600 minutes and Premium £349 for 1,200). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
 
 **Limits, plainly:** Hanas does not connect to a PMS yet, so staff enter bookings themselves. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap. If you need PMS write-back today, Hanas is the weaker choice. It is a new product, so there are no customer reviews or case studies yet. As stated in the [privacy and security section of the Hanas website](https://gethanas.com/#trust), call transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. The Hanas [privacy notice](https://gethanas.com/privacy) covers the detail.
 
-**Pricing:** the [Hanas pricing section](https://gethanas.com/#pricing) lists three plans from £49 a month, excluding VAT. See also [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
+**Pricing:** the [Hanas pricing section](https://gethanas.com/#pricing) lists three plans from £99 a month, excluding VAT. See also [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels).
 
 ## 2. Motel4: best for self-serve setup with no PMS
 
@@ -137,7 +137,7 @@ If a PMS link is the sticking point, read [AI receptionist without a PMS](https:
 
 ## What 300 minutes a month costs on published prices
 
-A worked example, using only published prices and each vendor's own currency (not converted). At 300 minutes of calls a month, Hanas comes to £94 (£49 plus 150 extra minutes at £0.30). For a 20-room hotel, D3x's published prices come to about €200 a month as we read them (€5 × 20 rooms plus €100 for 5 phone hours, which is 300 minutes). The other products either publish no price or do not state minutes per tier, so we cannot compute them. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) sets out the workings and what a price leaves out.
+A worked example, using only published prices and each vendor's own currency (not converted). At 300 minutes of calls a month, Hanas comes to £129 (£99 plus 100 extra minutes at £0.30). For a 20-room hotel, D3x's published prices come to about €200 a month as we read them (€5 × 20 rooms plus €100 for 5 phone hours, which is 300 minutes). The other products either publish no price or do not state minutes per tier, so we cannot compute them. Our [cost article](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026) sets out the workings and what a price leaves out.
 
 ## Do this week
 
@@ -179,7 +179,7 @@ Hanas offers a 14-day free trial that includes 60 minutes of calls, and Motel4 s
 
 ### How often is this list updated?
 
-We plan to re-check prices and features at least every 90 days and update the date at the top. On 13 December 2026 we re-checked the published prices for Hanas, D3x, Motel4 and PolyAI; other details are as read on 15 November 2026. If something is wrong, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
+We plan to re-check prices and features at least every 90 days and update the date at the top. On 13 December 2026 we re-checked the published prices for D3x, Motel4 and PolyAI, and on 27 December 2026 we updated the Hanas prices; other details are as read on 15 November 2026. If something is wrong, email [support@gethanas.com](mailto:support@gethanas.com) and we will correct it.
 
 ## Related reads
 

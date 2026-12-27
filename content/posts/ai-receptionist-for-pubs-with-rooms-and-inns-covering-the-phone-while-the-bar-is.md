@@ -4,7 +4,7 @@ description: Can an AI receptionist cover the phone at a UK pub with rooms or in
 cover: /blog/images/ai-receptionist-pub-with-rooms-inn-uk-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a calendar and a bell icon.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-27
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -104,19 +104,19 @@ _Five steps before you go live_
 
 ## Cost
 
-Prices below come from gethanas.com, re-checked on 13 December 2026. They exclude VAT, and the site says it gives 30 days’ notice of any price change.
+Prices below come from gethanas.com, re-checked on 27 December 2026. They exclude VAT, and the site says it gives 30 days’ notice of any price change.
 
 | Plan | Monthly price | Included minutes | Extra minutes |
 | --- | --- | --- | --- |
-| Starter | £49 | 150 | £0.30 |
-| Pro | £99 | 400 | £0.25 |
-| Premium | £199 | 1,000 | £0.20 |
+| Starter | £99 | 200 | £0.30 |
+| Pro | £199 | 600 | £0.25 |
+| Premium | £349 | 1,200 | £0.20 |
 
 Hanas states that minutes count only calls answered on your phone number, and that you are emailed at 80% and 100% usage. Table and event calls also use minutes if the AI answers them. For other vendors' prices see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
-![Table card listing the three Hanas plans: Starter £49 with 150 minutes, Pro £99 with 400 minutes and Premium £199 with 1,000 minutes, prices excluding VAT](/blog/images/ai-receptionist-pub-with-rooms-inn-uk-hanas-plan-prices-chart.png)
+![Table card listing the three Hanas plans: Starter £99 with 200 minutes, Pro £199 with 600 minutes and Premium £349 with 1,200 minutes, prices excluding VAT](/blog/images/ai-receptionist-pub-with-rooms-inn-uk-hanas-plan-prices-chart.png)
 
-_Hanas plans, per month excluding VAT, 13 December 2026_
+_Hanas plans, per month excluding VAT, 27 December 2026_
 
 ## Questions to ask any vendor
 
@@ -198,7 +198,7 @@ Hanas says it tells callers it is an AI and that the call is recorded. The legal
 
 ### What does it cost for a pub with rooms?
 
-Hanas lists Starter at £49 a month (150 minutes, then £0.30 a minute), Pro at £99 and Premium at £199, all excluding VAT, with a 14-day free trial of up to 60 minutes. Table and event calls use minutes too if the AI answers them, so test your own mix. See [what it costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
+Hanas lists Starter at £99 a month (200 minutes, then £0.30 a minute), Pro at £199 and Premium at £349, all excluding VAT, with a 14-day free trial of up to 60 minutes. Table and event calls use minutes too if the AI answers them, so test your own mix. See [what it costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026).
 
 ### Do I need a PMS?
 
@@ -219,6 +219,6 @@ Written and checked by the Hanas team at Lapex, the company behind Hanas. Editor
 
 Pages read on 17 November 2026: [Hanas](https://gethanas.com), [Hanas for boutique hotels](https://gethanas.com/for/boutique-hotels), [About Hanas](https://gethanas.com/about), [Hanas privacy notice](https://gethanas.com/privacy).
 
-External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £49, Pro £99, Premium £199, excluding VAT); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
+External sources re-checked on 13 December 2026: [Hanas pricing](https://gethanas.com/pricing) (Starter £99, Pro £199, Premium £349, excluding VAT; re-checked on 27 December 2026); [ICO, guidance on AI and data protection](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/); [ICO, what are controllers and processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/controllers-and-processors/controllers-and-processors/what-are-controllers-and-processors/).
 
 **Last updated: 16 December 2026**
