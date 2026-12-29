@@ -4,7 +4,7 @@ description: An AI receptionist answers a hotel's phone with a synthetic voice a
 cover: /blog/images/what-is-ai-receptionist-hotels-cover.jpg
 coverAlt: Dark background with teal and violet accents and glass icons for phone, chat bubble, clock and shield
 date: 2026-11-19
-updated: 2026-12-16
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -111,7 +111,7 @@ Start from the problem you are solving, not the feature list.
 
 ## An example: how Hanas does it
 
-Hanas is the product we make, so treat this as an example from one vendor, not a standard. As of 24 November 2026, it answers the phone in the caller's language, quotes only the prices the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. You decide when calls reach it through call forwarding with your phone provider, for example all calls or only when nobody answers (see our [call forwarding guide](https://gethanas.com/help/call-forwarding)). It does not connect to a PMS yet, and staff enter bookings themselves. Setup starts from a website link: it drafts a profile of rooms, hours and policies, and the team reviews it before anything goes live. Transcripts are stored in Ireland, and its speech provider processes calls in the US. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. It has no customer reviews yet.
+Hanas is the product we make, so treat this as an example from one vendor, not a standard. As of 24 November 2026, it answers the phone in the caller's language, quotes only the prices the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. You decide when calls reach it through call forwarding with your phone provider, for example all calls or only when nobody answers (see our [call forwarding guide](https://gethanas.com/help/call-forwarding)). It does not connect to a PMS yet, and staff enter bookings themselves. Setup is five short steps in the dashboard: the hotel enters its rooms, rates and languages, and can test it before anything goes live. Transcripts are stored in Ireland, and its speech provider processes calls in the US. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. It has no customer reviews yet.
 
 If you need bookings written into your PMS today, other products describe that feature. Our [comparison of AI receptionists for UK small hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026) sets them out.
 

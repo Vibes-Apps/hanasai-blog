@@ -4,7 +4,7 @@ description: Can an AI receptionist cover the phone at a UK pub with rooms or in
 cover: /blog/images/ai-receptionist-pub-with-rooms-inn-uk-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a calendar and a bell icon.
 date: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -43,7 +43,7 @@ _One phone number, three kinds of call_
 
 ## What an AI receptionist can do for the room side
 
-**Answer routine room questions from a profile.** You paste your website link and the AI drafts a profile of rooms, hours and policies. Your team reviews it before anything goes live. For a pub: check-in times, parking, dogs, breakfast, whether the bar is the reception, and rates. Hanas quotes only the rates you enter. If no rate applies, it takes details and asks staff to call back.
+**Answer routine room questions from a profile.** You enter your rooms, hours and policies in the dashboard, and you can test the answers before anything goes live. For a pub: check-in times, parking, dogs, breakfast, whether the bar is the reception, and rates. Hanas quotes only the rates you enter. If no rate applies, it takes details and asks staff to call back.
 
 **Take room-booking requests.** The AI collects the details and sends a request to staff. On Hanas, staff approve or decline each request by email, with a single approval button, or in a web dashboard, and nothing is confirmed to the guest until staff say yes. See [why staff approval matters](https://gethanas.com/blog/should-an-ai-confirm-hotel-bookings-why-staff-approval-matters).
 
@@ -94,7 +94,7 @@ _A late-arrival process that does not depend on the AI_
 _Five steps before you go live_
 
 1. **Decide what the AI is for.** Write down which call types it answers and which it passes on.
-2. **Write the room facts.** Room types, rates you will quote, check-in times, parking, dogs, breakfast, accessibility, cancellation policy. Hanas drafts a profile from your website, then you correct it.
+2. **Write the room facts.** Room types, rates you will quote, check-in times, parking, dogs, breakfast, accessibility, cancellation policy. In Hanas, you enter these in the dashboard.
 3. **Add only stable pub facts.** Opening and food service hours, yes. Specials and allergens, no.
 4. **Write the late-arrival and key rules** into the profile word for word.
 5. **Name who approves requests,** with a cover and a response target.

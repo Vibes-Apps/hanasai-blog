@@ -4,7 +4,7 @@ description: PolyAI is an enterprise voice AI platform with a hotel page. Here a
 cover: /blog/images/polyai-alternatives-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling man in a dark blazer beside glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-19
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -81,7 +81,7 @@ Motel4's site describes a three-step setup of about 15 minutes: add property det
 
 ### Hanas: public price, staff approval on every booking, free trial
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website link: it drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup is five short steps in the dashboard: you enter your rooms, rates and languages, and you can test it before anything goes live.
 
 The prices are on the page, all excluding VAT, with 30 days’ notice of any price change according to the site: Starter £99 a month with 200 minutes then £0.30 a minute; Pro £199 with 600 minutes then £0.25; Premium £349 with 1,200 minutes then £0.20. A 14-day or 60-minute free trial runs on your own number, whichever comes first.
 

@@ -4,7 +4,7 @@ description: 'Conduit alternatives for small independent hotels: what its credit
 cover: /blog/images/conduit-alternatives-independent-hotels-cover.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a price tag and a check mark.
 date: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - comparisons
@@ -128,7 +128,7 @@ Currencies are as each vendor shows them. The D3x figure assumes 20 rooms (€5 
 
 **Where Conduit is the stronger choice.** If you want the AI to read live reservation data, answer by text and WhatsApp as well as phone today (Hanas is rolling out those channels in stages), or hand work to housekeeping and maintenance, Conduit does far more than Hanas. It also states SOC 2 Type II. Hanas has no PMS integration yet, so your staff enter bookings themselves.
 
-**Where Hanas may be the better fit.** If your problem is unanswered calls and you want the monthly price before a sales call, Hanas states it: from £99 a month for 200 minutes on the Starter plan. Setup starts from your website link, nothing goes live until you switch it on, and staff approve every booking; it never confirms one itself. It offers a 14-day or 60-minute trial on your own number; we did not see Conduit state a trial.
+**Where Hanas may be the better fit.** If your problem is unanswered calls and you want the monthly price before a sales call, Hanas states it: from £99 a month for 200 minutes on the Starter plan. Setup is five short steps in the dashboard, nothing goes live until you switch it on, and staff approve every booking; it never confirms one itself. It offers a 14-day or 60-minute trial on your own number; we did not see Conduit state a trial.
 
 **Be cautious about.** Hanas is new and its site says it gives 30 days’ notice of any price change. We make Hanas, so verify each Conduit detail with Conduit.
 

@@ -4,7 +4,7 @@ description: A research-based shortlist of AI phone receptionists for small inde
 cover: /blog/images/blog1-best-ai-receptionists-uk-small-hotels.jpg
 coverAlt: Glass app tiles on a dark violet and teal background showing a phone, a service bell, a bar chart and a checkmark.
 date: 2026-11-16
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -58,7 +58,7 @@ Currency is as each vendor shows it. Where a page showed "$" without a currency 
 
 Hanas answers the phone around the clock in the caller's language (from the seven it supports), says that it is an AI and that the call is recorded, quotes only the rates the hotel enters, and sends every booking request to staff, who approve or decline it by email or in a web dashboard. It never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon.
 
-**Why it fits small hotels:** setup starts from your website. Hanas drafts a profile of rooms, hours and policies, and your team reviews it before anything goes live. The price is on the page: from £99 a month on the Starter plan with 200 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £199 for 600 minutes and Premium £349 for 1,200). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
+**Why it fits small hotels:** setup is five short steps in the dashboard. You enter your rooms, rates and languages, and you can test it before anything goes live. The price is on the page: from £99 a month on the Starter plan with 200 minutes of calls, then £0.30 a minute (excluding VAT; Pro is £199 for 600 minutes and Premium £349 for 1,200). New hotels get a free trial of 14 days or 60 minutes of calls. Callers can use English, German, French, Spanish, Italian, Russian or Arabic.
 
 **Limits, plainly:** Hanas does not connect to a PMS yet, so staff enter bookings themselves. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the roadmap. If you need PMS write-back today, Hanas is the weaker choice. It is a new product, so there are no customer reviews or case studies yet. As stated in the [privacy and security section of the Hanas website](https://gethanas.com/#trust), call transcripts are stored in Ireland and deleted after 30 days by default, but the speech provider processes calls in the US. The Hanas [privacy notice](https://gethanas.com/privacy) covers the detail.
 

@@ -4,7 +4,7 @@ description: Akia sells guest messaging with an AI Voice add-on on its top tier.
 cover: /blog/images/akia-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of glass icons for phone, price tag, chart and shield on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -80,7 +80,7 @@ Motel4's site describes a three-step setup of about 15 minutes: add property det
 
 ### Hanas: public price, staff approval on every booking
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup is five short steps in the dashboard: you enter your rooms, rates and languages, and you can test it before anything goes live.
 
 The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT; Pro is £199 for 600 minutes and Premium £349 for 1,200), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 
