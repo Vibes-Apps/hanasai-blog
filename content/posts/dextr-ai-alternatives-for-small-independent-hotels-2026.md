@@ -4,7 +4,7 @@ description: Dextr AI is built for broad hospitality. Here are alternatives for 
 cover: /blog/images/dextr-ai-alternatives-small-hotels-cover.jpg
 coverAlt: Illustration of a smiling hotel receptionist beside glass app tiles showing a phone, a price tag, a shield and a chart on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -83,7 +83,7 @@ HiJiffy's pricing is per room (per bed for hostels), shown as starting prices. B
 
 ### Hanas: public price, staff approval on every booking
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup is five short steps in the dashboard: you enter your rooms, rates and languages, and you can test it before anything goes live.
 
 The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT). Pro is £199 for 600 minutes and Premium £349 for 1,200, and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic, which is seven languages.
 
@@ -162,7 +162,7 @@ Among these, only HiJiffy (Ireland) and Hanas (transcripts in Ireland, speech pr
 
 ### How long does it take to switch on an AI receptionist?
 
-It varies by vendor. Dextr AI describes a seven-day guided plan, D3x a demo-led rollout of two to three weeks, and Motel4 about 15 minutes, all by their own pages. Hanas starts from your website link with a free trial. Our [one-week setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows a realistic plan.
+It varies by vendor. Dextr AI describes a seven-day guided plan, D3x a demo-led rollout of two to three weeks, and Motel4 about 15 minutes, all by their own pages. Hanas has five short set-up steps you do yourself, then a free trial. Our [one-week setup guide](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows a realistic plan.
 
 ## Related reads
 

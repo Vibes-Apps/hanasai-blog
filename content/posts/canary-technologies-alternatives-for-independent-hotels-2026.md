@@ -4,7 +4,7 @@ description: Looking for a Canary Technologies alternative? Compare options for 
 cover: /blog/images/canary-technologies-alternatives-independent-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist beside phone, chart, price tag and shield icons on a dark teal and violet background
 date: 2026-11-18
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -75,7 +75,7 @@ Dextr AI says it books across calls, texts and web chat, names several PMSs and 
 
 ### Hanas: public price, staff approval on every booking, free trial
 
-Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup starts from your website: it drafts a profile, and your team reviews it before anything goes live.
+Hanas answers the phone at any hour in the caller's language, says it is an AI, quotes only the rates the hotel enters, and sends every booking request to staff to approve; it never confirms a booking itself. Today it answers calls; WhatsApp, Instagram and SMS are coming soon. Setup is five short steps in the dashboard: you enter your rooms, rates and languages, and you can test it before anything goes live.
 
 The price is on the page: the Starter plan is £99 a month with 200 minutes, then £0.30 a minute (excluding VAT), and the site says it gives 30 days’ notice of any price change. The demo offers English, German, French, Spanish, Italian, Russian and Arabic.
 

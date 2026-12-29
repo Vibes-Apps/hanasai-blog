@@ -4,7 +4,7 @@ description: 'What an AI receptionist can and cannot do for a UK B&B or guest ho
 cover: /blog/images/ai-receptionist-bb-guest-house-uk-cover.jpg
 coverAlt: Illustration of a smiling man in a dark suit beside glass app tiles showing a phone, a clock and a bell, for an AI receptionist at a B&B.
 date: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -46,7 +46,7 @@ _When the phone goes unanswered at a B&B_
 
 An AI receptionist answers calls using a profile of your property. It does not know anything you have not told it. That is a strength and a limit.
 
-**Answer routine questions from a profile.** Check-in and check-out times, breakfast hours, parking, dogs, directions, room types, whether rooms are en suite, and your cancellation policy. These are the questions that fill a B&B's phone, and the answers rarely change. With Hanas, the AI drafts a hotel profile from your website and your team reviews it. The site says missing details are flagged, not guessed.
+**Answer routine questions from a profile.** Check-in and check-out times, breakfast hours, parking, dogs, directions, room types, whether rooms are en suite, and your cancellation policy. These are the questions that fill a B&B's phone, and the answers rarely change. With Hanas, you enter these details yourself in the dashboard, and you can test the answers before you go live.
 
 **Take booking requests.** The AI collects dates, number of guests, room preference, a name and a contact number, then sends a request to you. On Hanas, requests arrive by email and in a dashboard, and you or your staff approve or decline them. Hanas never confirms a booking itself. For rates, you paste them in, and the receptionist quotes only those. If no rate applies, it takes details and asks you to call back.
 

@@ -4,7 +4,7 @@ description: 'A day-by-day plan for a small hotel: decide the hours, check your 
 cover: /blog/images/setup-week-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a calendar, phone, check mark and document on a dark teal and violet background
 date: 2026-11-24
-updated: 2026-12-27
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -46,7 +46,7 @@ An AI receptionist is only as accurate as what it is given. Collect:
 - Cancellation and deposit policy, worded exactly as it appears on your website.
 - Phone number and email for requests, and who reads them.
 
-If your website already holds most of this, good: some tools draft a profile from your website. According to its own site (read 24 November 2026), Hanas does this and asks your team to review the profile before anything goes live, flagging missing details instead of guessing. Whichever product you use, read the draft line by line. A wrong check-in time repeated to fifty callers is worse than a missed call.
+If your website already holds most of this, good: some tools draft a profile from your website. Hanas does not: you enter your rooms, rates and languages yourself in five short steps. Whichever product you use, read the profile line by line. A wrong check-in time repeated to fifty callers is worse than a missed call.
 
 ## Day 3: Configure and review
 

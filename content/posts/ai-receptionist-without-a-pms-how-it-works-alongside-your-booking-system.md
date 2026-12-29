@@ -4,7 +4,7 @@ description: Does an AI receptionist need to connect to your PMS? How it works w
 cover: /blog/images/ai-receptionist-without-pms-small-hotel-cover.jpg
 coverAlt: Illustration of a smiling woman in a navy blazer beside glass app tiles showing a phone, a calendar and a check mark on a dark violet and teal background.
 date: 2026-11-17
-updated: 2026-12-16
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -40,7 +40,7 @@ _What each system does in a small hotel_
 
 Without a PMS connection, the AI works from information you give it. The useful jobs fall into three groups.
 
-**Answering questions from a profile.** Opening times, check-in and check-out, parking, pets, breakfast, directions, room types, cancellation policy and which languages you cover. These answers change rarely, so a reviewed profile serves them well. Hanas builds a draft profile from your website and your team reviews it before anything goes live.
+**Answering questions from a profile.** Opening times, check-in and check-out, parking, pets, breakfast, directions, room types, cancellation policy and which languages you cover. These answers change rarely, so a reviewed profile serves them well. With Hanas, you enter the profile in the dashboard and check it before anything goes live.
 
 **Taking booking requests.** The AI collects dates, party size, room preference, a name and a contact number, and sends a request to staff. In Hanas, staff approve or decline by email or in a web dashboard, and nothing is confirmed to the guest until they do.
 
@@ -115,7 +115,7 @@ We would rather say this directly. Hanas is the weaker choice if:
 - your rates change several times a day and you need the AI to quote them live;
 - you need live availability checked against your PMS on the call today.
 
-Hanas is more likely to suit you if you want staff to approve every request, want a set-up that starts from your website with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is a new product, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
+Hanas is more likely to suit you if you want staff to approve every request, want a short set-up you can do yourself, with no project, and are content with a short manual step. Mews, Cloudbeds, Little Hotelier, Guestline and eviivo are on the Hanas roadmap, with no dates yet. Hanas is a new product, so there are no customer reviews or case studies to show you. For published prices across vendors, see [what an AI receptionist costs in the UK](https://gethanas.com/blog/ai-receptionist-for-hotels-what-it-costs-in-the-uk-2026), and for a wider comparison see [the best AI receptionists for small UK hotels](https://gethanas.com/blog/7-best-ai-receptionists-for-uk-small-hotels-and-b-bs-2026). There is also a page for [boutique hotels](https://gethanas.com/for/boutique-hotels).
 
 ## How to choose
 
@@ -189,7 +189,7 @@ It varies and is often not published. Some vendors place PMS integration in a hi
 
 ### How long does set-up take without a PMS?
 
-Hanas drafts a profile from your website and your team reviews it before anything goes live, and the free trial lasts 14 days or 60 minutes. Plan about a week to review the profile, run test calls and agree who approves requests. Our [one-week plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows the order.
+You enter your hotel's details in five short steps in the Hanas dashboard, and the free trial lasts 14 days or 60 minutes. Plan about a week to review the profile, run test calls and agree who approves requests. Our [one-week plan](https://gethanas.com/blog/how-to-set-up-an-ai-receptionist-at-a-small-hotel-in-one-week) shows the order.
 
 ## Related reads
 
