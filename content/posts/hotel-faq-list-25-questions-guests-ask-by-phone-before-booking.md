@@ -14,7 +14,13 @@ draft: false
 
 A useful hotel FAQ list answers five things before a guest asks twice: dates and price, the room, arrival and departure, what is on site, and the rules. The 25 questions below cover those five groups, with what to have ready for each, a sample answer and a note on who should decide.
 
-> **Key Takeaways**Write one answer sheet and use it for the phone, your website and every new member of staff.Sort each question into "answer now", "check first" or "a person decides", so nobody guesses.Quote the total price, including any charge the guest cannot avoid.Never promise a specific room, an early arrival or a waiver unless someone with authority has agreed it.Review the list every month against the calls you actually received.
+> **Key Takeaways**
+>
+> - Write one answer sheet and use it for the phone, your website and every new member of staff.
+> - Sort each question into “answer now”, “check first” or “a person decides”, so nobody guesses.
+> - Quote the total price, including any charge the guest cannot avoid.
+> - Never promise a specific room, an early arrival or a waiver unless someone with authority has agreed it.
+> - Review the list every month against the calls you actually received.
 
 **Disclosure.** We make Hanas, an AI receptionist for small hotels. This list works with or without it. The questions are a general starting point, not survey results, and we have not run a hotel. Legal notes summarise primary sources and are not legal advice.
 
