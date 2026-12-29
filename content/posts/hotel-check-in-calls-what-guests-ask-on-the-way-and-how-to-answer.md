@@ -4,7 +4,7 @@ description: Guests ring from the car or station before they arrive. Here are th
 cover: /blog/images/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman in a dark blazer beside glass icons for a phone, a clock, a check mark and a document on a dark teal and violet background
 date: 2026-11-26
-updated: 2026-12-16
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -171,6 +171,7 @@ Slow down, use short sentences, and confirm the key facts (arrival time, name, a
 - [Group booking enquiries by phone: what to ask before you quote](https://gethanas.com/blog/group-booking-enquiries-by-phone-what-to-ask-before-you-quote-small-hotels)
 - [Call recording notice for hotels](https://gethanas.com/blog/call-recording-notice-for-hotels-what-to-say-at-the-start-of-a-call)
 - [AI receptionist without a PMS](https://gethanas.com/blog/ai-receptionist-without-a-pms-how-it-works-alongside-your-booking-system)
+- [Hotel FAQ list: 25 questions guests ask before booking](https://gethanas.com/blog/hotel-faq-list-25-questions-guests-ask-by-phone-before-booking)
 
 ## About this article
 
