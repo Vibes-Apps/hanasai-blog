@@ -4,6 +4,7 @@ description: 'How to answer an early check-in request by phone without over-prom
 cover: /blog/images/eci-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist beside clock, phone, calendar and check icons on a dark teal and violet background
 date: 2026-12-22
+updated: 2026-12-29
 author: Hanas.ai
 tags:
   - ai-receptionist
@@ -227,6 +228,7 @@ It can answer the call, collect the name, date and arrival time, and explain tha
 - [Check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
 - [Booking changes by phone: a checklist](https://gethanas.com/blog/handling-booking-changes-by-phone-a-checklist-for-small-hotels)
 - [Hotel no-show policy: what to write and say](https://gethanas.com/blog/hotel-no-show-policy-what-to-write-and-what-to-say-on-the-phone-uk)
+- [Hotel FAQ list: 25 questions guests ask before booking](https://gethanas.com/blog/hotel-faq-list-25-questions-guests-ask-by-phone-before-booking)
 
 ## Sources
 
