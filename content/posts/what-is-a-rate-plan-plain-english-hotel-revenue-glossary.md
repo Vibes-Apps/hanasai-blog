@@ -1,6 +1,6 @@
 ---
-title: What Is a Rate Plan? Plain-English Hotel Revenue Glossary
-description: 'A rate plan is a price plus its rules: meals, cancellation, payment. Plain-English guide for small hotels: common types and how they differ from room types.'
+title: What Is a Hotel Rate Plan? Types and Examples in Plain English
+description: A rate plan is a price plus its rules on meals, cancellation and payment. See the common types, how they differ from room types, and how small hotels use them.
 cover: /blog/images/what-is-a-rate-plan-plain-english-hotel-revenue-glossary-cover.jpg
 coverAlt: Glass icons for a document, a check mark, a clock and a phone on a dark teal and violet background
 date: 2026-11-28
