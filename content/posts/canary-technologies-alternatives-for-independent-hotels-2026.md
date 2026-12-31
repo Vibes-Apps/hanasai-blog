@@ -1,6 +1,6 @@
 ---
-title: Canary Technologies Alternatives for Small Independent Hotels (2026)
-description: Looking for a Canary Technologies alternative? Compare options for small independent hotels on price, setup, PMS links and data, plus vendor questions.
+title: 'Canary Technologies Alternatives for Small Hotels: What to Compare (2026)'
+description: 'Compare Canary Technologies alternatives for a small independent hotel: price, setup, PMS links and data handling, plus the questions to ask each vendor.'
 cover: /blog/images/canary-technologies-alternatives-independent-hotels-cover.jpg
 coverAlt: AI-generated illustration of a smiling hotel receptionist beside phone, chart, price tag and shield icons on a dark teal and violet background
 date: 2026-11-18
