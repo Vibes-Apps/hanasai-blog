@@ -1,6 +1,6 @@
 ---
-title: 'What to Do When a Hotel Guest Calls to Request a Late Check-Out: A Phone Script'
-description: 'How a small hotel can answer a late check-out request by phone: the checks to run, a short script, and how to record the agreement.'
+title: 'Late Check-Out Requests: A Phone Script for Small Hotels'
+description: 'What to say when a guest phones for a late check-out: the checks to run first, a short script, and how to record what you agreed.'
 cover: /blog/images/what-to-do-when-a-hotel-guest-calls-to-request-a-late-check-out-a-phone-script-c.jpg
 coverAlt: Dark teal and violet cover with clock, phone and check icons for a guide to late check-out requests
 date: 2026-12-13
