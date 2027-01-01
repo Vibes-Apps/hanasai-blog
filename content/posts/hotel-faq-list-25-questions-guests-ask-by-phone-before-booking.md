@@ -4,6 +4,7 @@ description: A hotel FAQ list of 25 pre-booking phone questions, with what to ha
 cover: /blog/images/faq-cover.jpg
 coverAlt: AI-generated illustration of a smiling woman at a hotel reception beside phone, question, calendar and check icons on a dark teal and violet background
 date: 2026-12-29
+updated: 2027-01-01
 author: Hanas.ai
 tags:
   - hotels-and-bbs
@@ -196,6 +197,7 @@ An AI receptionist can give answers you have supplied, such as times, rules and 
 - [Hotel check-in calls: what guests ask on the way](https://gethanas.com/blog/hotel-check-in-calls-what-guests-ask-on-the-way-and-how-to-answer)
 - [Hotel cancellation policy wording](https://gethanas.com/blog/what-is-a-hotel-cancellation-policy-a-plain-english-guide-for-small-uk-hotels)
 - [Accessible room enquiries by phone](https://gethanas.com/blog/accessible-room-enquiries-by-phone-what-to-ask-and-what-to-say-small-uk-hotels)
+- [Dog-friendly hotel calls: a script and policy checklist](https://gethanas.com/blog/dog-friendly-hotel-calls-a-script-and-policy-checklist-for-small-hotels)
 
 ## Sources
 
