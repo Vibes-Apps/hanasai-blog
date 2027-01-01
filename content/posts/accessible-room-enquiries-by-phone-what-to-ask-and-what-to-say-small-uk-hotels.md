@@ -4,6 +4,8 @@ description: How a small UK hotel can answer an accessible room enquiry by phone
 cover: /blog/images/access-cover.png
 coverAlt: Dark teal and violet cover with bed, phone, document and check icons for a guide to accessible room enquiries at small hotels
 date: 2026-12-27
+updated: 2027-01-01
+author: The hanas.ai team
 tags:
   - hotels-and-bbs
   - missed-calls
@@ -213,3 +215,4 @@ It can give facts that you have entered and take a message at any hour. It shoul
 - [Early check-in requests by phone](https://gethanas.com/blog/early-check-in-requests-by-phone-a-script-and-checklist-for-small-hotels)
 - [Double-booked room: what to do and what to say](https://gethanas.com/blog/double-booked-room-what-to-do-and-what-to-say-to-the-guest-small-hotels)
 - [Handling booking changes by phone](https://gethanas.com/blog/handling-booking-changes-by-phone-a-checklist-for-small-hotels)
+- [Dog-friendly hotel calls: a script and policy checklist](https://gethanas.com/blog/dog-friendly-hotel-calls-a-script-and-policy-checklist-for-small-hotels)
